@@ -1,0 +1,2462 @@
+[
+{
+"t": "Design as Research in Landscape Architecture",
+"y": 2019,
+"doi": "https://doi.org/10.3368/lj.38.1-2.87",
+"topic": "Urban Planning and Landscape Design"
+},
+{
+"t": "Adaptive Reuse Architecture Documentation and Analysis",
+"y": 2017,
+"doi": "https://doi.org/10.4172/2168-9717.1000172",
+"topic": "Cultural Heritage Management and Preservation"
+},
+{
+"t": "Architectural form finding in arboreal supporting structure optimisation",
+"y": 2020,
+"doi": "https://doi.org/10.1016/j.asej.2020.08.022",
+"topic": "Architecture and Computational Design"
+},
+{
+"t": "Eggshell: Ultra-Thin Three-Dimensional Printed Formwork for Concrete Structures",
+"y": 2020,
+"doi": "https://doi.org/10.1089/3dp.2019.0197",
+"topic": "Innovations in Concrete and Construction Materials"
+},
+{
+"t": "Elastic Constants of Architectural Fabrics for Design Purposes",
+"y": 2016,
+"doi": "https://doi.org/10.2370/9783844044492",
+"topic": "Structural Analysis and Optimization"
+},
+{
+"t": "An Overview of Structural and Aesthetic Developments in Tall Buildings Using Exterior Bracing and Diagrid Systems",
+"y": 2016,
+"doi": "https://doi.org/10.21022/ijhrb.2016.5.4.271",
+"topic": "Seismic and Structural Analysis of Tall Buildings"
+},
+{
+"t": "The damped outrigger concept for tall buildings",
+"y": 2007,
+"doi": "https://doi.org/10.1002/tal.413",
+"topic": "Seismic and Structural Analysis of Tall Buildings"
+},
+{
+"t": "Study on wind aerodynamic and flow characteristics of triangular-shaped tall buildings and CFD simulation in order to assess drag coefficient",
+"y": 2019,
+"doi": "https://doi.org/10.1016/j.asej.2018.08.008",
+"topic": "Wind and Air Flow Studies"
+},
+{
+"t": "Wind-Induced Vibration Mitigation in Tall Buildings Using the Tuned Mass-Damper-Inerter",
+"y": 2017,
+"doi": "https://doi.org/10.1061/(asce)st.1943-541x.0001863",
+"topic": "Vibration Control and Rheological Fluids"
+},
+{
+"t": "A Review of the Performance and Benefits of Mass Timber as an Alternative to Concrete and Steel for Improving the Sustainability of Structures",
+"y": 2022,
+"doi": "https://doi.org/10.3390/su14095570",
+"topic": "Wood Treatment and Properties"
+},
+{
+"t": "Design and modeling of bamboo biomorphic structure for in-plane energy absorption improvement",
+"y": 2021,
+"doi": "https://doi.org/10.1016/j.matdes.2021.109736",
+"topic": "Cellular and Composite Structures"
+},
+{
+"t": "Experimental Exploration of Metal Cable as Reinforcement in 3D Printed Concrete",
+"y": 2017,
+"doi": "https://doi.org/10.3390/ma10111314",
+"topic": "Innovations in Concrete and Construction Materials"
+},
+{
+"t": "Circular economy strategies for adaptive reuse of cultural heritage buildings to reduce environmental impacts",
+"y": 2019,
+"doi": "https://doi.org/10.1016/j.resconrec.2019.104507",
+"topic": "Sustainable Building Design and Assessment"
+},
+{
+"t": "Vernacular Heritage and Earthen Architecture",
+"y": 2013,
+"doi": "https://doi.org/10.1201/b15685",
+"topic": "Architecture and Cultural Influences"
+},
+{
+"t": "Windcatchers and their applications in contemporary architecture",
+"y": 2020,
+"doi": "https://doi.org/10.1016/j.enbenv.2020.10.005",
+"topic": "Wind and Air Flow Studies"
+},
+{
+"t": "Research on the influence of courtyard space layout on building microclimate and its optimal design",
+"y": 2023,
+"doi": "https://doi.org/10.1016/j.enbuild.2023.113035",
+"topic": "Urban Heat Island Mitigation"
+},
+{
+"t": "Thermal performance of atria: An overview of natural ventilation effective designs",
+"y": 2014,
+"doi": "https://doi.org/10.1016/j.rser.2014.02.035",
+"topic": "Building Energy and Comfort Optimization"
+},
+{
+"t": "Developing a method and simulation model for evaluating the overall energy performance of a ventilated semi‐transparent photovoltaic double‐skin facade",
+"y": 2015,
+"doi": "https://doi.org/10.1002/pip.2727",
+"topic": "Building Energy and Comfort Optimization"
+},
+{
+"t": "Flectofold—a biomimetic compliant shading device for complex free form facades",
+"y": 2017,
+"doi": "https://doi.org/10.1088/1361-665x/aa9c2f",
+"topic": "Advanced Materials and Mechanics"
+},
+{
+"t": "Daylight Design of Office Buildings: Optimisation of External Solar Shadings by Using Combined Simulation Methods",
+"y": 2015,
+"doi": "https://doi.org/10.3390/buildings5020560",
+"topic": "Building Energy and Comfort Optimization"
+},
+{
+"t": "Plant selection for green roofs and their impact on carbon sequestration and the building carbon footprint",
+"y": 2021,
+"doi": "https://doi.org/10.1016/j.envc.2021.100119",
+"topic": "Urban Heat Island Mitigation"
+},
+{
+"t": "Vertical Greenery Systems (VGS) for energy saving in buildings: A review",
+"y": 2014,
+"doi": "https://doi.org/10.1016/j.rser.2014.07.055",
+"topic": "Urban Heat Island Mitigation"
+},
+{
+"t": "Urban pluvial flooding and stormwater management: A contemporary review of China’s challenges and “sponge cities” strategy",
+"y": 2017,
+"doi": "https://doi.org/10.1016/j.envsci.2017.11.016",
+"topic": "Urban Stormwater Management Solutions"
+},
+{
+"t": "Estimation and Minimization of Embodied Carbon of Buildings: A Review",
+"y": 2017,
+"doi": "https://doi.org/10.3390/buildings7010005",
+"topic": "Environmental Impact and Sustainability"
+},
+{
+"t": "Strategies for Applying the Circular Economy to Prefabricated Buildings",
+"y": 2018,
+"doi": "https://doi.org/10.3390/buildings8090125",
+"topic": "BIM and Construction Integration"
+},
+{
+"t": "Integrating modular and prefabricated construction techniques in affordable housing: Architectural design considerations and benefits",
+"y": 2024,
+"doi": "https://doi.org/10.57219/crrst.2024.2.1.0030",
+"topic": "BIM and Construction Integration"
+},
+{
+"t": "Computational design in architecture: Defining parametric, generative, and algorithmic design",
+"y": 2020,
+"doi": "https://doi.org/10.1016/j.foar.2019.12.008",
+"topic": "Architecture and Computational Design"
+},
+{
+"t": "Paneling architectural freeform surfaces",
+"y": 2010,
+"doi": "https://doi.org/10.1145/1778765.1778782",
+"topic": "Architecture and Computational Design"
+},
+{
+"t": "Building information modelling (BIM): now and beyond",
+"y": 2015,
+"doi": "https://doi.org/10.5130/ajceb.v12i4.3032",
+"topic": "BIM and Construction Integration"
+},
+{
+"t": "In-between spaces and social interaction: a morphological analysis of Izmir using space syntax",
+"y": 2015,
+"doi": "https://doi.org/10.1007/s10901-015-9442-9",
+"topic": "Urban Design and Spatial Analysis"
+},
+{
+"t": "EVALUATING SPATIAL LEGIBILITY AND WAYFINDING EFFICIENCY IN LAGOS HEALTHCARE FACILITIES: A MULTI-METHOD ARCHITECTURAL ASSESSMENT",
+"y": 2026,
+"doi": "https://doi.org/10.70382/mejedir.v13i4.095",
+"topic": "Spatial Cognition and Navigation"
+},
+{
+"t": "A Review of Psychological Literature on the Health and Wellbeing Benefits of Biophilic Design",
+"y": 2015,
+"doi": "https://doi.org/10.3390/buildings5030948",
+"topic": "Urban Green Space and Health"
+},
+{
+"t": "Senses of place: architectural design for the multisensory mind",
+"y": 2020,
+"doi": "https://doi.org/10.1186/s41235-020-00243-4",
+"topic": "Multisensory perception and integration"
+},
+{
+"t": "Designing for human wellbeing: The integration of neuroarchitecture in design – A systematic review",
+"y": 2023,
+"doi": "https://doi.org/10.1016/j.asej.2022.102102",
+"topic": "Facilities and Workplace Management"
+},
+{
+"t": "Investigation of auditory distance perception and preferences in concert halls by using virtual acoustics",
+"y": 2015,
+"doi": "https://doi.org/10.1121/1.4935388",
+"topic": "Neuroscience and Music Perception"
+},
+{
+"t": "Effects of the long-term behaviour of isolation devices on the seismic response of base-isolated buildings",
+"y": 2019,
+"doi": "https://doi.org/10.1002/stc.2331",
+"topic": "Seismic Performance and Analysis"
+},
+{
+"t": "Evaluation of the existing piled foundation based on piled–raft design philosophy",
+"y": 2016,
+"doi": "https://doi.org/10.1007/s41062-016-0018-7",
+"topic": "Geotechnical Engineering and Soil Mechanics"
+},
+{
+"t": "Fire evacuation in high-rise buildings: a review of human behaviour and modelling research",
+"y": 2013,
+"doi": "https://doi.org/10.1186/2193-0414-2-7",
+"topic": "Evacuation and Crowd Dynamics"
+},
+{
+"t": "Designing Collective Access: A Feminist Disability Theory of Universal Design",
+"y": 2013,
+"doi": "https://doi.org/10.18061/dsq.v33i4.3871",
+"topic": "Disability Rights and Representation"
+},
+{
+"t": "Making feedback and post-occupancy evaluation routine 2: Soft landings – involving design and building teams in improving performance",
+"y": 2005,
+"doi": "https://doi.org/10.1080/09613210500162008",
+"topic": "Sustainable Building Design and Assessment"
+},
+{
+"t": "Social infrastructure and the public life of cities: Studying urban sociality and public spaces",
+"y": 2019,
+"doi": "https://doi.org/10.1111/gec3.12444",
+"topic": "Urban and sociocultural dynamics"
+},
+{
+"t": "Pedestrian-level wind conditions around buildings: Review of wind-tunnel and CFD techniques and their accuracy for wind comfort assessment",
+"y": 2016,
+"doi": "https://doi.org/10.1016/j.buildenv.2016.02.004",
+"topic": "Wind and Air Flow Studies"
+},
+{
+"t": "Concept evolution in architectural design: an octonary framework",
+"y": 2018,
+"doi": "https://doi.org/10.1016/j.foar.2018.01.003",
+"topic": "Design Education and Practice"
+},
+{
+"t": "Comparative precedents on the study of urban morphology",
+"y": 2009,
+"doi": null,
+"topic": "Urban Design and Spatial Analysis"
+},
+{
+"t": "Model-based formfinding processes: free forms in structural and architectural design",
+"y": 2000,
+"doi": "https://doi.org/10.18419/opus-9",
+"topic": "Architecture and Computational Design"
+},
+{
+"t": "Penalty partial reduced selective integration: a new method to solve locking phenomena in thin shell steel and concrete structures",
+"y": 2022,
+"doi": "https://doi.org/10.1515/cls-2022-0027",
+"topic": "Advanced Numerical Methods in Computational Mathematics"
+},
+{
+"t": "Irradiation Analysis of Tensile Membrane Structures for Building-Integrated Photovoltaics",
+"y": 2023,
+"doi": "https://doi.org/10.3390/en16165945",
+"topic": "Solar Thermal and Photovoltaic Systems"
+},
+{
+"t": "New Trends Towards Enhanced Structural Efficiency and Aesthetic Potential in Tall Buildings: The Case of Diagrids",
+"y": 2020,
+"doi": "https://doi.org/10.3390/app10113917",
+"topic": "Seismic and Structural Analysis of Tall Buildings"
+},
+{
+"t": "Advances in Structural Systems for Tall Buildings: Emerging Developments for Contemporary Urban Giants",
+"y": 2018,
+"doi": "https://doi.org/10.3390/buildings8080104",
+"topic": "Seismic and Structural Analysis of Tall Buildings"
+},
+{
+"t": "Tall Buildings with Dynamic Facade Under Winds",
+"y": 2020,
+"doi": "https://doi.org/10.1016/j.eng.2020.07.020",
+"topic": "Seismic and Structural Analysis of Tall Buildings"
+},
+{
+"t": "Top-Story Softening for Enhanced Mitigation of Vortex Shedding-Induced Vibrations in Wind-Excited Tuned Mass Damper Inerter-Equipped Tall Buildings",
+"y": 2020,
+"doi": "https://doi.org/10.1061/(asce)st.1943-541x.0002838",
+"topic": "Vibration Control and Rheological Fluids"
+},
+{
+"t": "Mass timber – the emergence of a modern construction material",
+"y": 2017,
+"doi": "https://doi.org/10.1080/24705314.2017.1354156",
+"topic": "Wood Treatment and Properties"
+},
+{
+"t": "Educational Tour of The Bamboo Village of Telagah With Ecological Architecture",
+"y": 2023,
+"doi": "https://doi.org/10.32734/ijau.v7i2.13489",
+"topic": "Community-based Tourism Development and Sustainability"
+},
+{
+"t": "3D Printed Formwork for Concrete: State-of-the-Art, Opportunities, Challenges, and Applications",
+"y": 2022,
+"doi": "https://doi.org/10.1089/3dp.2021.0024",
+"topic": "Innovations in Concrete and Construction Materials"
+},
+{
+"t": "Adaptive reuse of heritage buildings; a systematic literature review of success factors",
+"y": 2023,
+"doi": "https://doi.org/10.1016/j.habitatint.2023.102926",
+"topic": "Cultural Heritage Management and Preservation"
+},
+{
+"t": "Tradition and Sustainability in Vernacular Architecture of Southeast Morocco",
+"y": 2021,
+"doi": "https://doi.org/10.3390/su13020684",
+"topic": "Architecture and Cultural Influences"
+},
+{
+"t": "Evaluating windcatchers in UAE heritage architecture: A pathway to zero-energy cooling solutions",
+"y": 2024,
+"doi": "https://doi.org/10.1016/j.asej.2024.102936",
+"topic": "Wind and Air Flow Studies"
+},
+{
+"t": "Numerical investigation of evaporative cooling strategies on the aero-thermal performance of courtyard buildings in hot-dry climates",
+"y": 2024,
+"doi": "https://doi.org/10.1016/j.buildenv.2024.111588",
+"topic": "Wind and Air Flow Studies"
+},
+{
+"t": "Effects of sea-breeze natural ventilation on thermal comfort in low-rise buildings with diverse atrium roof shapes in BWh regions",
+"y": 2022,
+"doi": "https://doi.org/10.1016/j.csite.2022.102638",
+"topic": "Wind and Air Flow Studies"
+},
+{
+"t": "The Use of Double-Skin Façades to Improve the Energy Consumption of High-Rise Office Buildings in a Mediterranean Climate (Csa)",
+"y": 2022,
+"doi": "https://doi.org/10.3390/su14106004",
+"topic": "Building Energy and Comfort Optimization"
+},
+{
+"t": "Adaptive biomimetic facades: Enhancing energy efficiency of highly glazed buildings",
+"y": 2019,
+"doi": "https://doi.org/10.1016/j.foar.2019.06.001",
+"topic": "Building Energy and Comfort Optimization"
+},
+{
+"t": "Implementing natural ventilation and daylighting strategies for thermal comfort and energy efficiency in office buildings in Burkina Faso",
+"y": 2023,
+"doi": "https://doi.org/10.1016/j.egyr.2023.02.017",
+"topic": "Building Energy and Comfort Optimization"
+},
+{
+"t": "Simulation of the Energy Performance of a Building with Green Roofs and Green Walls in a Tropical Climate",
+"y": 2023,
+"doi": "https://doi.org/10.3390/su15032006",
+"topic": "Urban Heat Island Mitigation"
+},
+{
+"t": "Global technological advancement and challenges of glazed window, facade system and vertical greenery-based energy savings in buildings: A comprehensive review",
+"y": 2021,
+"doi": "https://doi.org/10.1016/j.enbenv.2021.11.003",
+"topic": "Building Energy and Comfort Optimization"
+},
+{
+"t": "Addressing Challenges of Urban Water Management in Chinese Sponge Cities via Nature-Based Solutions",
+"y": 2020,
+"doi": "https://doi.org/10.3390/w12102788",
+"topic": "Urban Stormwater Management Solutions"
+},
+{
+"t": "A Conceptual Framework for Estimating Building Embodied Carbon Based on Digital Twin Technology and Life Cycle Assessment",
+"y": 2021,
+"doi": "https://doi.org/10.3390/su132413875",
+"topic": "BIM and Construction Integration"
+},
+{
+"t": "Disassembly and deconstruction analytics system (D-DAS) for construction in a circular economy",
+"y": 2019,
+"doi": "https://doi.org/10.1016/j.jclepro.2019.03.172",
+"topic": "BIM and Construction Integration"
+},
+{
+"t": "Bibliometric Review of Prefabricated and Modular Timber Construction from 1990 to 2023: Evolution, Trends, and Current Challenges",
+"y": 2024,
+"doi": "https://doi.org/10.3390/su16052134",
+"topic": "BIM and Construction Integration"
+},
+{
+"t": "Creative Design Exploration By Parametric Generative Systems In Architecture",
+"y": 2012,
+"doi": "https://doi.org/10.4305/metu.jfa.2012.1.12",
+"topic": "Architecture and Computational Design"
+},
+{
+"t": "Case Study of Concrete Surface Design and Construction Method for Freeform Building Based on BIM -Focused on Tri-Bowl, Korea-",
+"y": 2012,
+"doi": "https://doi.org/10.5345/jkibc.2012.12.3.347",
+"topic": "Architecture and Computational Design"
+},
+{
+"t": "Critical success factors for implementing building information modelling (BIM): A longitudinal review",
+"y": 2018,
+"doi": "https://doi.org/10.1016/j.autcon.2018.03.010",
+"topic": "BIM and Construction Integration"
+},
+{
+"t": "The Application of Space Syntax to Enhance Sociability in Public Urban Spaces: A Systematic Review",
+"y": 2024,
+"doi": "https://doi.org/10.3390/ijgi13070227",
+"topic": "Urban Design and Spatial Analysis"
+},
+{
+"t": "A Proposed Architectural Spatial Legibility Framework for Age-Friendly Wayfinding in Two Malaysian Traditional Marketplaces",
+"y": 2026,
+"doi": "https://doi.org/10.3390/buildings16245115",
+"topic": "Urban Design and Spatial Analysis"
+},
+{
+"t": "Biophilic Design for Restorative University Learning Environments: A Critical Review of Literature and Design Recommendations",
+"y": 2020,
+"doi": "https://doi.org/10.3390/su12177064",
+"topic": "Urban Green Space and Health"
+},
+{
+"t": "Multisensory Design in Educational Environments: The Influence of Architecture in Enhancing the Learning Experience.",
+"y": 2026,
+"doi": "https://doi.org/10.56294/la2026299",
+"topic": "Educational Environments and Student Outcomes"
+},
+{
+"t": "Neuroarchitecture: How the Perception of Our Surroundings Impacts the Brain",
+"y": 2024,
+"doi": "https://doi.org/10.3390/biology13040220",
+"topic": "Spatial Cognition and Navigation"
+},
+{
+"t": "STAGE ACOUSTICS IN CONCERT HALLS - EARLY INVESTIGATIONS",
+"y": 2006,
+"doi": null,
+"topic": "Music Technology and Sound Studies"
+},
+{
+"t": "Base Isolation for Seismic Retrofitting of a Multiple Building Structure: Design, Construction, and Assessment",
+"y": 2017,
+"doi": "https://doi.org/10.1155/2017/4645834",
+"topic": "Seismic Performance and Analysis"
+},
+{
+"t": "Influence of Variable Rigidity Design of Piled Raft Foundation on Seismic Performance of Buildings",
+"y": 2020,
+"doi": "https://doi.org/10.1155/2020/1780197",
+"topic": "Geotechnical Engineering and Underground Structures"
+},
+{
+"t": "Study on Evacuation Strategy of Commercial High-Rise Building under Fire Based on FDS and Pathfinder",
+"y": 2024,
+"doi": "https://doi.org/10.32604/cmes.2023.030023",
+"topic": "Evacuation and Crowd Dynamics"
+},
+{
+"t": "Inclusion, diversity, equity and accessibility in the built environment: A study of architectural design practice",
+"y": 2021,
+"doi": "https://doi.org/10.1016/j.buildenv.2021.108352",
+"topic": "Sustainable Building Design and Assessment"
+},
+{
+"t": "Post-occupancy evaluation in residential buildings: A systematic literature review of current practices in the EU",
+"y": 2023,
+"doi": "https://doi.org/10.1016/j.buildenv.2023.110307",
+"topic": "Building Energy and Comfort Optimization"
+},
+{
+"t": "Understanding the Relationship between Urban Public Space and Social Cohesion: A Systematic Review",
+"y": 2024,
+"doi": "https://doi.org/10.1007/s42413-024-00204-5",
+"topic": "Place Attachment and Urban Studies"
+},
+{
+"t": "Heat-Mitigation Strategies to Improve Pedestrian Thermal Comfort in Urban Environments: A Review",
+"y": 2020,
+"doi": "https://doi.org/10.3390/su122310000",
+"topic": "Urban Heat Island Mitigation"
+},
+{
+"t": "Architectural Multispecies Building Design: Concepts, Challenges, and Design Process",
+"y": 2023,
+"doi": "https://doi.org/10.3390/su152115480",
+"topic": "Architecture, Modernity, and Design"
+},
+{
+"t": "Computational Precedent-Based Instruction (CPBI): Integrating Precedents and BIM-Based Parametric Modeling in Architectural Design Studio",
+"y": 2025,
+"doi": "https://doi.org/10.3390/buildings15081287",
+"topic": "Architecture and Computational Design"
+},
+{
+"t": "Topology optimization of shell structures in architectural design",
+"y": 2023,
+"doi": "https://doi.org/10.1007/s44223-023-00042-z",
+"topic": "Topology Optimization in Engineering"
+},
+{
+"t": "Concrete shells – towards efficient structures: construction of an ellipsoidal concrete shell in Switzerland",
+"y": 2013,
+"doi": "https://doi.org/10.1002/suco.201200058",
+"topic": "Structural Behavior of Reinforced Concrete"
+},
+{
+"t": "Photovoltaic Technology Integration with Tensile Membrane Structures - a Critical Review",
+"y": 2022,
+"doi": "https://doi.org/10.17559/tv-20201122151410",
+"topic": "Structural Analysis and Optimization"
+},
+{
+"t": "Ultimate Capacity of Diagrid Systems for Tall Buildings in Nominal Configuration and Damaged State",
+"y": 2015,
+"doi": "https://doi.org/10.3311/ppci.7795",
+"topic": "Seismic and Structural Analysis of Tall Buildings"
+},
+{
+"t": "Belt Trusses and Basements as Virtual; Outriggers for Tall Buildings",
+"y": 1998,
+"doi": "https://doi.org/10.62913/engj.v35i4.710",
+"topic": "Seismic and Structural Analysis of Tall Buildings"
+},
+{
+"t": "Experimental Study of Aerodynamic Damping of Typical Tall Buildings",
+"y": 2013,
+"doi": "https://doi.org/10.1155/2013/731572",
+"topic": "Fluid Dynamics and Vibration Analysis"
+},
+{
+"t": "Seismic Control of Tall Buildings Using Distributed Multiple Tuned Mass Dampers",
+"y": 2019,
+"doi": "https://doi.org/10.1155/2019/6480384",
+"topic": "Vibration Control and Rheological Fluids"
+},
+{
+"t": "Comparative Life-Cycle Assessment of a High-Rise Mass Timber Building with an Equivalent Reinforced Concrete Alternative Using the Athena Impact Estimator for Buildings",
+"y": 2020,
+"doi": "https://doi.org/10.3390/su12114708",
+"topic": "Environmental Impact and Sustainability"
+},
+{
+"t": "Sustainable and Renewable Bio-Based Natural Fibres and Its Application for 3D Printed Concrete: A Review",
+"y": 2020,
+"doi": "https://doi.org/10.3390/su122410485",
+"topic": "Innovative concrete reinforcement materials"
+},
+{
+"t": "Adaptive Reuse of Heritage Buildings: From a Literature Review to a Model of Practice",
+"y": 2022,
+"doi": "https://doi.org/10.1080/17567505.2022.2058551",
+"topic": "Cultural Heritage Management and Preservation"
+},
+{
+"t": "Literature review on earthen vernacular heritage: contributions to a referential framework",
+"y": 2022,
+"doi": "https://doi.org/10.1186/s43238-022-00061-1",
+"topic": "Cultural Heritage Management and Preservation"
+},
+{
+"t": "Optimizing Windcatcher Designs for Effective Passive Cooling Strategies in Vienna’s Urban Environment",
+"y": 2024,
+"doi": "https://doi.org/10.3390/buildings14030765",
+"topic": "Building Energy and Comfort Optimization"
+},
+{
+"t": "Numerical Investigation of the Influence of Vegetation on the Aero-Thermal Performance of Buildings with Courtyards in Hot Climates",
+"y": 2021,
+"doi": "https://doi.org/10.3390/en14175388",
+"topic": "Wind and Air Flow Studies"
+},
+{
+"t": "Natural ventilation of residential building Atrium under fire scenario",
+"y": 2021,
+"doi": "https://doi.org/10.1016/j.csite.2021.101041",
+"topic": "Fire dynamics and safety research"
+},
+{
+"t": "Assessment of Seasonal Energy Efficiency Strategies of a Double Skin Façade in a Monsoon Climate Region",
+"y": 2013,
+"doi": "https://doi.org/10.3390/en6094352",
+"topic": "Building Energy and Comfort Optimization"
+},
+{
+"t": "Biomimetic Kinetic Shading Facade Inspired by Tree Morphology for Improving Occupant’s Daylight Performance",
+"y": 2021,
+"doi": "https://doi.org/10.15627/jd.2021.5",
+"topic": "Building Energy and Comfort Optimization"
+},
+{
+"t": "Applying a parametric design approach for optimizing daylighting and visual comfort in office buildings",
+"y": 2021,
+"doi": "https://doi.org/10.1016/j.asej.2021.02.014",
+"topic": "Building Energy and Comfort Optimization"
+},
+{
+"t": "Performance of Blue-Green Roofs in Cold Climates: A Scoping Review",
+"y": 2018,
+"doi": "https://doi.org/10.3390/buildings8040055",
+"topic": "Urban Heat Island Mitigation"
+},
+{
+"t": "The impact of vertical greenery system on building thermal performance in tropical climates",
+"y": 2021,
+"doi": "https://doi.org/10.1016/j.jobe.2021.103429",
+"topic": "Urban Heat Island Mitigation"
+},
+{
+"t": "A planning-support tool for spatial suitability assessment of green urban stormwater infrastructure",
+"y": 2019,
+"doi": "https://doi.org/10.1016/j.scitotenv.2019.06.051",
+"topic": "Urban Stormwater Management Solutions"
+},
+{
+"t": "Life Cycle Assessment of Embodied Carbon in Buildings: Background, Approaches and Advancements",
+"y": 2022,
+"doi": "https://doi.org/10.3390/buildings12111944",
+"topic": "Environmental Impact and Sustainability"
+},
+{
+"t": "Life cycle assessment of a Danish office building designed for disassembly",
+"y": 2018,
+"doi": "https://doi.org/10.1080/09613218.2018.1517458",
+"topic": "Environmental Impact and Sustainability"
+},
+{
+"t": "Optimization of Prefabricated Components in Housing Modular Construction",
+"y": 2020,
+"doi": "https://doi.org/10.3390/su122410269",
+"topic": "BIM and Construction Integration"
+},
+{
+"t": "Innovative Practice of Sustainable Landscape Architecture Education—Parametric-Aided Design and Application",
+"y": 2022,
+"doi": "https://doi.org/10.3390/su14084627",
+"topic": "Architecture and Computational Design"
+},
+{
+"t": "Characterisation of freeform, structured surfaces in T-spline spaces and its applications",
+"y": 2021,
+"doi": "https://doi.org/10.1088/2051-672x/abf408",
+"topic": "Advanced Numerical Analysis Techniques"
+},
+{
+"t": "Collaboration and Risk in Building Information Modelling (BIM): A Systematic Literature Review",
+"y": 2022,
+"doi": "https://doi.org/10.3390/buildings12050571",
+"topic": "BIM and Construction Integration"
+},
+{
+"t": "Using space syntax analysis in detecting privacy: a comparative study of traditional and modern house layouts in Erbil city, Iraq",
+"y": 2010,
+"doi": "https://doi.org/10.5539/ass.v6n8p157",
+"topic": "Urban Design and Spatial Analysis"
+},
+{
+"t": "Universal Design and Wayfinding in Art Galleries Evaluating Spatial Legibility and Visitor Experience",
+"y": 2026,
+"doi": "https://doi.org/10.64488/kwmij.v2i2.60",
+"topic": "Urban Design and Spatial Analysis"
+},
+{
+"t": "Applying the benefits of biophilic theory to hospital design",
+"y": 2018,
+"doi": "https://doi.org/10.1186/s40410-018-0077-5",
+"topic": "Healthcare Facilities Design and Sustainability"
+},
+{
+"t": "Marrakesh as a multisensory memory system: Atmosphere, Perception and the Architecture of Felt Space",
+"y": 2026,
+"doi": null,
+"topic": "Architecture and Cultural Influences"
+},
+{
+"t": "Exploring the contribution of Neuroarchitecture in learning environments design \"A review\"",
+"y": 2021,
+"doi": "https://doi.org/10.21608/ijaeur.2021.215924",
+"topic": "Educational Environments and Student Outcomes"
+},
+{
+"t": "Physiological responses to concert hall acoustics: Lateral energy versus reproduction level",
+"y": 2026,
+"doi": "https://doi.org/10.1051/aacus/2026134",
+"topic": "Neuroscience and Music Perception"
+},
+{
+"t": "Seismic response analysis of coupled building involving MR damper and elastomeric base isolation",
+"y": 2015,
+"doi": "https://doi.org/10.1016/j.asej.2014.12.007",
+"topic": "Vibration Control and Rheological Fluids"
+},
+{
+"t": "Issues on Design of Piled Raft Foundation",
+"y": 2017,
+"doi": "https://doi.org/10.9790/1684-1402013640",
+"topic": "Geotechnical Engineering and Soil Mechanics"
+},
+{
+"t": "Performance-based Fire Safety Evacuation in High-rise Building Flats in Indonesia – A Case Study in Bandung",
+"y": 2014,
+"doi": "https://doi.org/10.1016/j.proenv.2014.03.016",
+"topic": "Evacuation and Crowd Dynamics"
+},
+{
+"t": "Universal Design and the Problem of “Post-Disability” Ideology",
+"y": 2016,
+"doi": "https://doi.org/10.1080/17547075.2016.1218714",
+"topic": "Disability Rights and Representation"
+},
+{
+"t": "Post Occupancy Evaluation towards Indoor Environment Improvement in Malaysia’s Office Buildings",
+"y": 2009,
+"doi": "https://doi.org/10.5539/jsd.v2n1p186",
+"topic": "Facilities and Workplace Management"
+},
+{
+"t": "Art spaces, public space, and the link to community development",
+"y": 2009,
+"doi": "https://doi.org/10.1093/cdj/bsp018",
+"topic": "Cultural Industries and Urban Development"
+},
+{
+"t": "Computational fluid dynamics simulation of tree effects on pedestrian wind comfort in an urban area",
+"y": 2020,
+"doi": "https://doi.org/10.1016/j.scs.2020.102086",
+"topic": "Wind and Air Flow Studies"
+},
+{
+"t": "Interactive architectural approach (interactive architecture): An effective and adaptive process for architectural design",
+"y": 2016,
+"doi": "https://doi.org/10.1016/j.hbrcj.2015.01.001",
+"topic": "Architecture, Modernity, and Design"
+},
+{
+"t": "Re-interpreting the case study approach in architectural research",
+"y": 2024,
+"doi": "https://doi.org/10.30822/arteks.v9i1.3195",
+"topic": "Architecture, Modernity, and Design"
+},
+{
+"t": "Hybrid origami-linkage vaulted deployable structures: parametric development and form-finding",
+"y": 2024,
+"doi": "https://doi.org/10.1007/s11012-024-01802-5",
+"topic": "Structural Analysis and Optimization"
+},
+{
+"t": "Pioneering hypar thin shell concrete roofs in the 1930s",
+"y": 2016,
+"doi": "https://doi.org/10.1002/best.201600001",
+"topic": "Civil and Structural Engineering Research"
+},
+{
+"t": "Environmental aspects of tensile membrane enclosed spaces",
+"y": 2002,
+"doi": null,
+"topic": "Structural Analysis and Optimization"
+},
+{
+"t": "Classification of the Structural Behavior of Tall Buildings with a Diagrid Structure: A Machine Learning-Based Approach",
+"y": 2022,
+"doi": "https://doi.org/10.3390/a15100349",
+"topic": "Seismic and Structural Analysis of Tall Buildings"
+},
+{
+"t": "A Study on Static and Dynamic Behavior of Outrigger Structural System for Tall Buildings",
+"y": 2012,
+"doi": "https://doi.org/10.9756/bijiems.1655",
+"topic": "Seismic and Structural Analysis of Tall Buildings"
+},
+{
+"t": "Computational Aerodynamic Optimization of Wind-Sensitive Irregular Tall Buildings",
+"y": 2022,
+"doi": "https://doi.org/10.3390/buildings12070939",
+"topic": "Seismic and Structural Analysis of Tall Buildings"
+},
+{
+"t": "A reduced‐order modeling technique for tall buildings with active tuned mass damper",
+"y": 2001,
+"doi": "https://doi.org/10.1002/eqe.10",
+"topic": "Vibration Control and Rheological Fluids"
+},
+{
+"t": "Comparative life-cycle assessment of a mass timber building and concrete alternative",
+"y": 2020,
+"doi": "https://doi.org/10.22382/wfs-2020-019",
+"topic": "Environmental Impact and Sustainability"
+},
+{
+"t": "The incorporation of recycled brick aggregate in 3D printed concrete",
+"y": 2022,
+"doi": "https://doi.org/10.1016/j.clema.2022.100090",
+"topic": "Innovations in Concrete and Construction Materials"
+},
+{
+"t": "A Participatory Approach for “Circular” Adaptive Reuse of Cultural Heritage. Building a Heritage Community in Salerno, Italy",
+"y": 2021,
+"doi": "https://doi.org/10.3390/su13094812",
+"topic": "Cultural Heritage Management and Preservation"
+},
+{
+"t": "Vernacular heritage and earthen architecture : contributions for sustainable development",
+"y": 2014,
+"doi": null,
+"topic": "Architecture and Cultural Influences"
+},
+{
+"t": "Innovative Approaches to Windcatcher Design: A Review on Balancing Tradition Sustainability and Modern Technologies for Enhanced Performance",
+"y": 2024,
+"doi": "https://doi.org/10.3390/en17225770",
+"topic": "Solar Energy Systems and Technologies"
+},
+{
+"t": "Improving School Transition Spaces Microclimate to Make Them Liveable in Warm Climates",
+"y": 2020,
+"doi": "https://doi.org/10.3390/app10217648",
+"topic": "Urban Heat Island Mitigation"
+},
+{
+"t": "Interaction Between Wind and Buoyancy Effects in Natural Ventilation of Buildings",
+"y": 2010,
+"doi": "https://doi.org/10.2174/1874836801004010134",
+"topic": "Wind and Air Flow Studies"
+},
+{
+"t": "Use of double skin façade with building integrated solar systems for an energy renovation of an existing building in Limassol, Cyprus: Energy performance analysis",
+"y": 2022,
+"doi": "https://doi.org/10.1016/j.egyr.2022.11.088",
+"topic": "Building Energy and Comfort Optimization"
+},
+{
+"t": "Energy and Daylighting Performance of Kinetic Building-Integrated Photovoltaics (BIPV) Façade",
+"y": 2024,
+"doi": "https://doi.org/10.3390/su16229739",
+"topic": "Building Energy and Comfort Optimization"
+},
+{
+"t": "Examining the Impact of Daylighting and the Corresponding Lighting Controls to the Users of Office Buildings",
+"y": 2020,
+"doi": "https://doi.org/10.3390/en13154024",
+"topic": "Building Energy and Comfort Optimization"
+},
+{
+"t": "Impact of Green Roof and Orientation on the Energy Performance of Buildings: A Case Study from Saudi Arabia",
+"y": 2017,
+"doi": "https://doi.org/10.3390/su9040640",
+"topic": "Building Energy and Comfort Optimization"
+},
+{
+"t": "Evaluating the Impact of Vertical Greenery System on Cooling Effect on High Rise Buildings and Surroundings: A Review",
+"y": 2011,
+"doi": "https://doi.org/10.21776/ub.ruas.2011.009.02.1",
+"topic": "Urban Heat Island Mitigation"
+},
+{
+"t": "Urban stormwater management for sustainable and resilient measures and practices: a review",
+"y": 2022,
+"doi": "https://doi.org/10.2166/wst.2022.017",
+"topic": "Urban Stormwater Management Solutions"
+},
+{
+"t": "Life Cycle Assessment of Embodied Carbon and Strategies for Decarbonization of a High-Rise Residential Building",
+"y": 2022,
+"doi": "https://doi.org/10.3390/buildings12081203",
+"topic": "Environmental Impact and Sustainability"
+},
+{
+"t": "Design for adaptability, disassembly and reuse – A review of reversible timber connection systems",
+"y": 2023,
+"doi": "https://doi.org/10.1016/j.conbuildmat.2023.132823",
+"topic": "Sustainable Building Design and Assessment"
+},
+{
+"t": "Prefabricated and Modularized Residential Construction: A Review of Present Status, Opportunities, and Future Challenges",
+"y": 2025,
+"doi": "https://doi.org/10.3390/buildings15162889",
+"topic": "BIM and Construction Integration"
+},
+{
+"t": "Case Analysis and Applicability Review of Parametric Design in Landscape Architectural Design",
+"y": 2021,
+"doi": "https://doi.org/10.9715/kila.2021.49.2.001",
+"topic": "Architecture and Computational Design"
+},
+{
+"t": "MatAIRials: Isotropic Inflatable Metamaterials for Freeform Surface Design",
+"y": 2025,
+"doi": "https://doi.org/10.1111/cgf.70190",
+"topic": "Advanced Materials and Mechanics"
+},
+{
+"t": "Building information modelling: Protocols for collaborative design processes",
+"y": 2014,
+"doi": "https://doi.org/10.25405/ncl.34454004",
+"topic": "BIM and Construction Integration"
+},
+{
+"t": "Study on Courtyard Residence and Cultural Sustainability: Reading Chinese Traditional Siheyuan through Space Syntax",
+"y": 2019,
+"doi": "https://doi.org/10.3390/su11061582",
+"topic": "Urban Design and Spatial Analysis"
+},
+{
+"t": "A model for integrating wayfinding design into the architectural environment of a university",
+"y": 2026,
+"doi": "https://doi.org/10.47055/19904126_2026_2(94)_23",
+"topic": "Spatial Cognition and Navigation"
+},
+{
+"t": "Biophilic Design Applications: Putting Theory and Patterns into Built Environment Practice",
+"y": 2017,
+"doi": "https://doi.org/10.18502/keg.v2i2.596",
+"topic": "Urban Green Space and Health"
+},
+{
+"t": "Visually Induced Multisensory Perception in Modern vs. Traditional Architecture: A Comparative Virtual simulation study",
+"y": 2026,
+"doi": "https://doi.org/10.52113/3/eng/mjet/2026-14-04-/129-141",
+"topic": "Color perception and design"
+},
+{
+"t": "Epistemological implications of neuroarchitecture",
+"y": 2018,
+"doi": "https://doi.org/10.5937/saj1802143s",
+"topic": "Architecture, Modernity, and Design"
+},
+{
+"t": "MODERN TRENDS IN THE DESIGN OF CONCERT HALLS",
+"y": 2020,
+"doi": "https://doi.org/10.33042/2522-1809-2020-1-154-192-198",
+"topic": "Architecture, Design, and Social History"
+},
+{
+"t": "Enhancing the Seismic Response of Residential RC Buildings with an Innovative Base Isolation Technique",
+"y": 2023,
+"doi": "https://doi.org/10.3390/su151511624",
+"topic": "Seismic Performance and Analysis"
+},
+{
+"t": "Investigating the behavior of piled raft foundation in core wall foundation of high-rise buildings",
+"y": 2021,
+"doi": "https://doi.org/10.5937/jaes0-30025",
+"topic": "Geotechnical Engineering and Soil Mechanics"
+},
+{
+"t": "Fire Evacuation for People with Functional Disabilities in High-Rise Buildings: A Scoping Review",
+"y": 2025,
+"doi": "https://doi.org/10.3390/buildings15040634",
+"topic": "Evacuation and Crowd Dynamics"
+},
+{
+"t": "Universal Design: A Step toward Successful Aging",
+"y": 2013,
+"doi": "https://doi.org/10.1155/2013/324624",
+"topic": "Aging, Elder Care, and Social Issues"
+},
+{
+"t": "A Review of Comprehensive Post-Occupancy Evaluation Feedback on Occupant-Centric Thermal Comfort and Building Energy Efficiency",
+"y": 2024,
+"doi": "https://doi.org/10.3390/buildings14092892",
+"topic": "Building Energy and Comfort Optimization"
+},
+{
+"t": "Robots in public spaces: implications for policy design",
+"y": 2021,
+"doi": "https://doi.org/10.1080/25741292.2021.1905342",
+"topic": "Smart Cities and Technologies"
+},
+{
+"t": "Assessing Wind Comfort in Urban Planning",
+"y": 2010,
+"doi": "https://doi.org/10.1068/b35154",
+"topic": "Wind and Air Flow Studies"
+},
+{
+"t": "Co-design in the architectural process",
+"y": 2021,
+"doi": "https://doi.org/10.1108/arch-06-2020-0105",
+"topic": "Architecture, Art, Education"
+},
+{
+"t": "Precedent Analysis in Landscape Architecture: In Search of an Analytical Framework",
+"y": 2011,
+"doi": "https://doi.org/10.5281/zenodo.22284198",
+"topic": "Urban Planning and Landscape Design"
+},
+{
+"t": "Optimal design criteria for form-finding of double-curved surfaces",
+"y": 2020,
+"doi": "https://doi.org/10.1016/j.promfg.2020.02.201",
+"topic": "Architecture and Computational Design"
+},
+{
+"t": "Efficient construction of concrete shells by Pneumatic Forming of Hardened Concrete: Construction of a concrete shell bridge in Austria by inflation",
+"y": 2019,
+"doi": "https://doi.org/10.1002/suco.201900169",
+"topic": "Civil and Structural Engineering Research"
+},
+{
+"t": "Tensile structures as the most advanced lightweight structures",
+"y": 2013,
+"doi": "https://doi.org/10.2298/fuace1303269m",
+"topic": "Structural Analysis and Optimization"
+},
+{
+"t": "Influence of the geometrical shape on the structural behavior of diagrid tall buildings under lateral and torque actions",
+"y": 2020,
+"doi": "https://doi.org/10.1016/j.dibe.2020.100009",
+"topic": "Seismic and Structural Analysis of Tall Buildings"
+},
+{
+"t": "The Evolution of Outrigger System in Tall Buildings",
+"y": 2016,
+"doi": "https://doi.org/10.21022/ijhrb.2016.5.1.21",
+"topic": "Seismic and Structural Analysis of Tall Buildings"
+},
+{
+"t": "THE ROLE OF AERODYNAMIC MODIFICATIONS IN THE FORM OF TALL BUILDINGS AGAINST WIND EXCITATION",
+"y": 2007,
+"doi": null,
+"topic": "Seismic and Structural Analysis of Tall Buildings"
+},
+{
+"t": "Study of wind-induced vibrations in tall buildings with tuned mass dampers taking into account vortices effects",
+"y": 2017,
+"doi": "https://doi.org/10.1007/s40091-017-0174-9",
+"topic": "Seismic and Structural Analysis of Tall Buildings"
+},
+{
+"t": "DURABILITY OF MASS TIMBER STRUCTURES: A REVIEW OF THE BIOLOGICAL RISKS",
+"y": 2018,
+"doi": "https://doi.org/10.22382/wfs-2018-045",
+"topic": "Wood Treatment and Properties"
+},
+{
+"t": "A review of concrete 3D printed structural members",
+"y": 2023,
+"doi": "https://doi.org/10.3389/fbuil.2022.1034020",
+"topic": "Innovations in Concrete and Construction Materials"
+},
+{
+"t": "Analysis of 19th and 20th Century Conservation Key Theories in Relation to Contemporary Adaptive Reuse of Heritage Buildings",
+"y": 2019,
+"doi": "https://doi.org/10.3390/heritage2010061",
+"topic": "Cultural Heritage Management and Preservation"
+},
+{
+"t": "Earthen architectural heritage in the international context: values, threats, conservation principles and strategies",
+"y": 2021,
+"doi": "https://doi.org/10.1108/jchmsd-06-2021-0115",
+"topic": "Cultural Heritage Management and Preservation"
+},
+{
+"t": "Improving Natural Ventilation Multi-Story Buildings within Hot and Dry Climates: A CFD Study of Windcatcher Performance",
+"y": 2024,
+"doi": "https://doi.org/10.13189/cea.2024.120225",
+"topic": "Wind and Air Flow Studies"
+},
+{
+"t": "Simulating the Thermal Efficiency of Courtyard Houses: New Architectural Insights from the Warm and Humid Climate of Tiruchirappalli City, India",
+"y": 2025,
+"doi": "https://doi.org/10.3390/architecture5020021",
+"topic": "Building Energy and Comfort Optimization"
+},
+{
+"t": "Natural Ventilation for Cooling Energy Saving: Typical Case of Public Building Design Optimization in Guangzhou, China",
+"y": 2024,
+"doi": "https://doi.org/10.3390/app14020610",
+"topic": "Building Energy and Comfort Optimization"
+},
+{
+"t": "The role of double-skin facade configurations in optimizing building energy performance in Erbil city",
+"y": 2023,
+"doi": "https://doi.org/10.1038/s41598-023-35555-0",
+"topic": "Building Energy and Comfort Optimization"
+},
+{
+"t": "The Thermal Performance of Residential Building Integrated with Adaptive Kinetic Shading System",
+"y": 2016,
+"doi": null,
+"topic": "Building Energy and Comfort Optimization"
+},
+{
+"t": "Solar radiation-based method for early design stages to balance daylight and thermal comfort in office buildings",
+"y": 2023,
+"doi": "https://doi.org/10.1016/j.foar.2023.07.001",
+"topic": "Building Energy and Comfort Optimization"
+},
+{
+"t": "Hydrological Performance of Green Roofs at Building and City Scales under Mediterranean Conditions",
+"y": 2018,
+"doi": "https://doi.org/10.3390/su10093105",
+"topic": "Urban Stormwater Management Solutions"
+},
+{
+"t": "Vertical Greenery System (VGS) Renovation for Sustainable Arcade-Housing: Building Energy Efficiency Analysis Based on Digital Twin",
+"y": 2023,
+"doi": "https://doi.org/10.3390/su15032310",
+"topic": "Urban Heat Island Mitigation"
+},
+{
+"t": "Assessment on the Effectiveness of Urban Stormwater Management",
+"y": 2020,
+"doi": "https://doi.org/10.3390/w13010004",
+"topic": "Urban Stormwater Management Solutions"
+},
+{
+"t": "The Role of Embodied Carbon Databases in the Accuracy of Life Cycle Assessment (LCA) Calculations for the Embodied Carbon of Buildings",
+"y": 2021,
+"doi": "https://doi.org/10.3390/su13147988",
+"topic": "Environmental Impact and Sustainability"
+},
+{
+"t": "Developing Buildings’ Life Cycle Assessment in Circular Economy-Comparing methods for assessing carbon footprint of reusable components",
+"y": 2021,
+"doi": "https://doi.org/10.1016/j.scs.2021.103499",
+"topic": "Environmental Impact and Sustainability"
+},
+{
+"t": "Compressive Behavior of a Fully Prefabricated Liftable Connection for Modular Steel Construction",
+"y": 2022,
+"doi": "https://doi.org/10.3390/buildings12050649",
+"topic": "Structural Load-Bearing Analysis"
+},
+{
+"t": "The Control Of Shape: Origins Of Parametric Design In Architecture In Xenakis, Gehry And Grimshaw",
+"y": 2012,
+"doi": "https://doi.org/10.4305/metu.jfa.2012.1.6",
+"topic": "Architecture and Computational Design"
+},
+{
+"t": "The Construction Technology of Freeform Surface Spatial Bending-Torsion Steel Structure",
+"y": 2022,
+"doi": "https://doi.org/10.26689/jwa.v6i4.4027",
+"topic": "Structural Engineering and Materials Analysis"
+},
+{
+"t": "Building information modeling in construction conflict management",
+"y": 2017,
+"doi": "https://doi.org/10.1177/1847979017746257",
+"topic": "BIM and Construction Integration"
+},
+{
+"t": "Socio-spatial vulnerability assessment of heritage buildings through using space syntax",
+"y": 2022,
+"doi": "https://doi.org/10.1016/j.heliyon.2022.e09133",
+"topic": "Urban Design and Spatial Analysis"
+},
+{
+"t": "Design Recommendations for Wayfinding in Sports Academies",
+"y": 2026,
+"doi": "https://doi.org/10.56201/ijemt.vol.12.no5.2026.pg176.180",
+"topic": "Architectural and Urban Studies"
+},
+{
+"t": "A systematic review of the impact of therapeutical biophilic design on health and wellbeing of patients and care providers in healthcare services settings",
+"y": 2024,
+"doi": "https://doi.org/10.3389/fbuil.2024.1467692",
+"topic": "Healthcare Facilities Design and Sustainability"
+},
+{
+"t": "LYRAISTHESIS: A Relational Architecture for Multisensory Integration in Musical Lyricism",
+"y": 2026,
+"doi": "https://doi.org/10.5281/zenodo.24642444",
+"topic": "Artistic and Creative Research"
+},
+{
+"t": "Between Objective and Subjective Architectural Experiences: Conceptualizing Refractive Neuroarchitecture Phenomenology",
+"y": 2025,
+"doi": "https://doi.org/10.17831/enqarcc.v21i2.1222",
+"topic": "Architecture, Modernity, and Design"
+},
+{
+"t": "Design and analysis of isolation effectiveness for three-dimensional base-seismic isolation of nuclear island building",
+"y": 2021,
+"doi": "https://doi.org/10.1016/j.net.2021.07.018",
+"topic": "Seismic Performance and Analysis"
+},
+{
+"t": "A BEHAVIOURAL STUDY OF DYNAMIC SOIL STRUCTURE INTERACTION FOR PILED RAFT FOUNDATION WITH VARIABLE SUB SOILS BY TIME HISTORY FEM MODEL",
+"y": 2015,
+"doi": "https://doi.org/10.21660/2015.16.4386",
+"topic": "Geotechnical Engineering and Underground Structures"
+},
+{
+"t": "A Review on Fire Safety Engineering: Key Issues for High-Rise Buildings",
+"y": 2018,
+"doi": "https://doi.org/10.21022/ijhrb.2018.7.4.265",
+"topic": "Fire dynamics and safety research"
+},
+{
+"t": "(Dis)ability and the experience of accessibility in the urban environment",
+"y": 2015,
+"doi": "https://doi.org/10.1016/j.alter.2015.11.003",
+"topic": "Disability Rights and Representation"
+},
+{
+"t": "The Inclusion, Diversity, Equity and Accessibility audit. A post-occupancy evaluation method to help design the buildings of tomorrow",
+"y": 2022,
+"doi": "https://doi.org/10.1016/j.buildenv.2022.109058",
+"topic": "Sustainable Building Design and Assessment"
+},
+{
+"t": "Social Interaction in Public Spaces and Well-Being among Elderly Women: Towards Age-Friendly Urban Environments",
+"y": 2022,
+"doi": "https://doi.org/10.3390/ijerph19020746",
+"topic": "Aging, Elder Care, and Social Issues"
+},
+{
+"t": "Sensitivity of urban morphology and the number of CFD simulated wind directions on pedestrian wind comfort and safety assessments",
+"y": 2024,
+"doi": "https://doi.org/10.1016/j.buildenv.2024.111310",
+"topic": "Wind and Air Flow Studies"
+},
+{
+"t": "How Virtual Reality Impacts the Landscape Architecture Design Process during the Phases of Analysis and Concept Development at the Master Planning Scale",
+"y": 2019,
+"doi": "https://doi.org/10.14627/537663029",
+"topic": "Architecture and Computational Design"
+},
+{
+"t": "The State of Stroke Rehabilitation Design in Australia: A Multi-Scalar Systematic Architecture Precedent Review",
+"y": 2024,
+"doi": "https://doi.org/10.3390/buildings14123968",
+"topic": "Healthcare Facilities Design and Sustainability"
+},
+{
+"t": "Form Follows Force: A theoretical framework for Structural Morphology, and Form-Finding research on shell structures",
+"y": 2018,
+"doi": "https://doi.org/10.59490/abe.2018.2.1993",
+"topic": "Structural Analysis and Optimization"
+},
+{
+"t": "Gridshell as Formwork: Proof of Concept for a New Technique for Constructing Thin Concrete Shells Supported by Gridshell as Formwork",
+"y": 2020,
+"doi": "https://doi.org/10.1061/(asce)ae.1943-5568.0000430",
+"topic": "Structural Analysis and Optimization"
+},
+{
+"t": "CFD Analysis of Tensile Conical Membrane Structures as Microclimate Modifiers in Hot Arid Regions",
+"y": 2014,
+"doi": "https://doi.org/10.13189/cea.2014.020204",
+"topic": "Wind and Air Flow Studies"
+},
+{
+"t": "Diagrid systems coupled with closed- and open-section shear walls: Optimization of geometrical characteristics in tall buildings",
+"y": 2020,
+"doi": "https://doi.org/10.1016/j.promfg.2020.02.277",
+"topic": "Seismic and Structural Analysis of Tall Buildings"
+},
+{
+"t": "Evolution of Outrigger Structural System: A State-of-the-Art Review",
+"y": 2021,
+"doi": "https://doi.org/10.1007/s13369-021-06074-9",
+"topic": "Seismic and Structural Analysis of Tall Buildings"
+},
+{
+"t": "Wind-induced Aerodynamic Instability of Super-tall Buildings with Various Cross-sectional Shapes",
+"y": 2019,
+"doi": "https://doi.org/10.21022/ijhrb.2019.8.4.303",
+"topic": "Fluid Dynamics and Vibration Analysis"
+},
+{
+"t": "Optimal Location of Multiple Tuned Mass Dampers in Regular and Irregular Tall Steel Buildings Plan",
+"y": 2020,
+"doi": "https://doi.org/10.1155/2020/9072637",
+"topic": "Vibration Control and Rheological Fluids"
+},
+{
+"t": "Environmental Life-Cycle Assessment and Life-Cycle Cost Analysis of a High-Rise Mass Timber Building: A Case Study in Pacific Northwestern United States",
+"y": 2021,
+"doi": "https://doi.org/10.3390/su13147831",
+"topic": "Environmental Impact and Sustainability"
+},
+{
+"t": "Numerical Study of Fire and Energy Performance of Innovative Light-Weight 3D Printed Concrete Wall Configurations in Modular Building System",
+"y": 2021,
+"doi": "https://doi.org/10.3390/su13042314",
+"topic": "Innovations in Concrete and Construction Materials"
+},
+{
+"t": "Key factors for revitalising heritage buildings through adaptive reuse",
+"y": 2025,
+"doi": "https://doi.org/10.5334/bc.495",
+"topic": "Cultural Heritage Management and Preservation"
+},
+{
+"t": "Principles and Sustainable Perspectives in the Preservation of Earthen Architecture from the Past Societies of the Iberian Peninsula",
+"y": 2024,
+"doi": "https://doi.org/10.3390/su16125172",
+"topic": "Cultural Heritage Management and Preservation"
+},
+{
+"t": "Construction of windcatcher and necessity of enhancing the traditional windcatcher",
+"y": 2011,
+"doi": "https://doi.org/10.5862/mce.24.8",
+"topic": "Architecture and Cultural Influences"
+},
+{
+"t": "Impact of Courtyard Microclimate on Building Thermal Performance Under Hot Weather Conditions: A Review",
+"y": 2025,
+"doi": "https://doi.org/10.3390/en18205433",
+"topic": "Urban Heat Island Mitigation"
+},
+{
+"t": "Numerical study of buoyancy-driven natural ventilation in a simple three-storey atrium building",
+"y": 2012,
+"doi": "https://doi.org/10.1016/j.ijsbe.2013.07.001",
+"topic": "Wind and Air Flow Studies"
+},
+{
+"t": "Optimizing energy-efficient building renovation: Integrating double-skin façades with solar systems in the Mediterranean landscape",
+"y": 2024,
+"doi": "https://doi.org/10.1016/j.egyr.2024.08.032",
+"topic": "Solar Energy Systems and Technologies"
+},
+{
+"t": "Reinforcement Learning-Enabled Adaptive Control for Climate-Responsive Kinetic Building Facades",
+"y": 2025,
+"doi": "https://doi.org/10.3390/buildings15162977",
+"topic": "Building Energy and Comfort Optimization"
+},
+{
+"t": "Investigating Daylight Quality In Malaysian Government Office Buildings Through Daylight Factor And Surface Luminance",
+"y": 2011,
+"doi": "https://doi.org/10.5281/zenodo.1062581",
+"topic": "Building Energy and Comfort Optimization"
+},
+{
+"t": "Comparison of thermal performance between green roofs and conventional roofs",
+"y": 2020,
+"doi": "https://doi.org/10.1016/j.csite.2020.100697",
+"topic": "Urban Heat Island Mitigation"
+},
+{
+"t": "Sustainable Design of Vertical Greenery Systems: A Comprehensive Framework",
+"y": 2024,
+"doi": "https://doi.org/10.3390/su16083249",
+"topic": "Urban Heat Island Mitigation"
+},
+{
+"t": "Are sponge cities the solution to China's growing urban flooding problems?",
+"y": 2022,
+"doi": "https://doi.org/10.1002/wat2.1613",
+"topic": "Urban Stormwater Management Solutions"
+},
+{
+"t": "Considering embodied CO2 emissions and carbon compensation cost in life cycle cost optimization of carbon-neutral building energy systems",
+"y": 2023,
+"doi": "https://doi.org/10.1016/j.eiar.2023.107100",
+"topic": "Life Cycle Costing Analysis"
+},
+{
+"t": "Design for Adaptability (DfA)—Frameworks and Assessment Models for Enhanced Circularity in Buildings",
+"y": 2022,
+"doi": "https://doi.org/10.3390/asi5010024",
+"topic": "Sustainable Building Design and Assessment"
+},
+{
+"t": "Achieving Housing Affordability in the U.S. through Sustained Use of AI and Robotic Process Automation for Prefabricated Modular Construction",
+"y": 2024,
+"doi": "https://doi.org/10.62154/53t99n63",
+"topic": "BIM and Construction Integration"
+},
+{
+"t": "A Bibliometric Analysis of Generative Design, Algorithmic Design, and Parametric Design in Architecture",
+"y": 2022,
+"doi": "https://doi.org/10.24002/jarina.v1i1.4921",
+"topic": "Architecture and Computational Design"
+},
+{
+"t": "Agent-Based Principal Strips Modeling for Freeform Surfaces in Architecture",
+"y": 2024,
+"doi": "https://doi.org/10.1007/s00004-024-00765-0",
+"topic": "Architecture and Computational Design"
+},
+{
+"t": "Using building information model (BIM) devices to improve information flow and collaboration on construction sites",
+"y": 2017,
+"doi": null,
+"topic": "BIM and Construction Integration"
+},
+{
+"t": "Visibility of nature-connectedness in school buildings: An analytical study using biophilic parameters, space syntax, and space/nature syntax",
+"y": 2022,
+"doi": "https://doi.org/10.1016/j.asej.2022.101973",
+"topic": "Urban Design and Spatial Analysis"
+},
+{
+"t": "Architectural Strategies for Wayfinding and Circulation in Cultural Art Centers: A Design-Based Study of Avbiama, Benin City",
+"y": 2026,
+"doi": "https://doi.org/10.56201/ijgem.vol.12.no7.2026.pg24.36",
+"topic": "Architecture, Modernity, and Design"
+},
+{
+"t": "Biophilic Design: How to enhance physical and psychological health and wellbeing in our built environments",
+"y": 2020,
+"doi": "https://doi.org/10.13135/2384-8677/3829",
+"topic": "Urban Green Space and Health"
+},
+{
+"t": "MULTISENSORY PERCEPTION IN PHYSICAL AND VIRTUAL EXHIBITION SPACES: A COMPARATIVE FRAMEWORK FOR DESIGN",
+"y": 2026,
+"doi": "https://doi.org/10.7456/tojdac.1797648",
+"topic": "Museums and Cultural Heritage"
+},
+{
+"t": "The architectural experience of the Kasbah of Algiers: Insights from le Corbusier’s experience and neuroarchitecture",
+"y": 2021,
+"doi": "https://doi.org/10.2298/spat2145067r",
+"topic": "Architecture, Modernity, and Design"
+},
+{
+"t": "N. Z. parliament buildings seismic protection by base isolation",
+"y": 1992,
+"doi": "https://doi.org/10.5459/bnzsee.25.3.147-160",
+"topic": "Seismic Performance and Analysis"
+},
+{
+"t": "PILED RAFT - AN EFFECTIVE FOUNDATION DESIGN METHOD FOR HIGH-RISE BUILDINGS IN HO CHI MINH CITY, VIET NAM",
+"y": 2021,
+"doi": "https://doi.org/10.21660/2021.87.j2341",
+"topic": "Geotechnical Engineering and Soil Mechanics"
+},
+{
+"t": "Simulation Study on Fire Product Movement Law and Evacuation in a University High-Rise Teaching Building",
+"y": 2023,
+"doi": "https://doi.org/10.3390/app131810532",
+"topic": "Evacuation and Crowd Dynamics"
+},
+{
+"t": "The Usability of Architectural Spaces: Objective and Subjective Qualities of Built Environment as Multidisciplinary Construction",
+"y": 2015,
+"doi": "https://doi.org/10.1016/j.promfg.2015.07.919",
+"topic": "Ergonomics and Human Factors"
+},
+{
+"t": "Scoping review of post occupancy evaluation of office buildings with focus on indoor environmental quality and productivity",
+"y": 2024,
+"doi": "https://doi.org/10.1016/j.jobe.2024.108911",
+"topic": "Facilities and Workplace Management"
+},
+{
+"t": "Research on the Optimal Design of Community Public Space from the Perspective of Social Capital",
+"y": 2023,
+"doi": "https://doi.org/10.3390/su15129767",
+"topic": "Place Attachment and Urban Studies"
+},
+{
+"t": "Pedestrian-Level Urban Wind Flow Enhancement with Wind Catchers",
+"y": 2017,
+"doi": "https://doi.org/10.3390/atmos8090159",
+"topic": "Wind and Air Flow Studies"
+},
+{
+"t": "A Concept Transformation Learning Model for Architectural Design Learning Process",
+"y": 2016,
+"doi": "https://doi.org/10.12973/eurasia.2016.1505a",
+"topic": "Design Education and Practice"
+},
+{
+"t": "The Hanoak House as a Flexible and Adaptable Vernacular Precedent for Modern Architecture",
+"y": 2021,
+"doi": "https://doi.org/10.18280/ijsdp.160413",
+"topic": "Architecture and Cultural Influences"
+},
+{
+"t": "Coupling grid topology generation and form-finding for the design of architectural meshes",
+"y": 2024,
+"doi": "https://doi.org/10.1016/j.istruc.2024.107119",
+"topic": "Architecture and Computational Design"
+},
+{
+"t": "Accelerating multi-objective optimization of concrete thin shell structures using graph-constrained GANs and NSGA-II",
+"y": 2025,
+"doi": "https://doi.org/10.1038/s41598-025-00017-2",
+"topic": "Topology Optimization in Engineering"
+},
+{
+"t": "Environmental behaviour of tensile membrane structures",
+"y": 2002,
+"doi": null,
+"topic": "Structural Analysis and Optimization"
+},
+{
+"t": "Diagrid Systems for Structural Design of Complex-Shaped Tall Buildings",
+"y": 2016,
+"doi": "https://doi.org/10.21022/ijhrb.2016.5.4.243",
+"topic": "Seismic and Structural Analysis of Tall Buildings"
+},
+{
+"t": "Structural Design and Construction of Complex-Shaped Tall Buildings",
+"y": 2014,
+"doi": "https://doi.org/10.7763/ijet.2015.v7.761",
+"topic": "Seismic and Structural Analysis of Tall Buildings"
+},
+{
+"t": "Shape Effects on Aerodynamic and Pedestrian-level Wind Characteristics and Optimization for Tall and Super-Tall Building Design",
+"y": 2019,
+"doi": "https://doi.org/10.21022/ijhrb.2019.8.4.235",
+"topic": "Wind and Air Flow Studies"
+},
+{
+"t": "Influence of soil‐structure interaction on performance of a super tall building using a new eddy‐current tuned mass damper",
+"y": 2018,
+"doi": "https://doi.org/10.1002/tal.1501",
+"topic": "Seismic and Structural Analysis of Tall Buildings"
+},
+{
+"t": "Comparative LCAs of Conventional and Mass Timber Buildings in Regions with Potential for Mass Timber Penetration",
+"y": 2021,
+"doi": "https://doi.org/10.3390/su132413987",
+"topic": "Environmental Impact and Sustainability"
+},
+{
+"t": "State-of-the-art of mechanical properties of 3D printed concrete",
+"y": 2024,
+"doi": "https://doi.org/10.1016/j.cscm.2024.e03847",
+"topic": "Innovations in Concrete and Construction Materials"
+},
+{
+"t": "A Proposed Model of Assessing the Adaptive Reuse of Heritage Buildings in Historic Jeddah",
+"y": 2022,
+"doi": "https://doi.org/10.3390/buildings12040406",
+"topic": "Cultural Heritage Management and Preservation"
+},
+{
+"t": "The technical and the social: challenges in the conservation of earthen vernacular architecture in a changing world (Jujuy, Argentina)",
+"y": 2021,
+"doi": "https://doi.org/10.1186/s43238-021-00034-w",
+"topic": "Cultural Heritage Management and Preservation"
+},
+{
+"t": "CFD and site analysis for optimizing indoor air quality in sustainable social housing via windcatcher integration",
+"y": 2026,
+"doi": "https://doi.org/10.1038/s41598-026-39870-0",
+"topic": "Wind and Air Flow Studies"
+},
+{
+"t": "Designing Climate-Adaptive Buildings: Impact of Courtyard Geometry on Microclimates in Hot, Dry Environments",
+"y": 2024,
+"doi": "https://doi.org/10.28991/cej-2024-010-08-017",
+"topic": "Urban Heat Island Mitigation"
+},
+{
+"t": "CFD Simulation on Ventilation of an Indoor Atrium Space",
+"y": 2020,
+"doi": "https://doi.org/10.37934/cfdl.12.5.5259",
+"topic": "Wind and Air Flow Studies"
+},
+{
+"t": "Modelling and validation of a single-storey flexible double-skin façade system with a building energy simulation tool",
+"y": 2022,
+"doi": "https://doi.org/10.1016/j.buildenv.2022.109704",
+"topic": "Building Energy and Comfort Optimization"
+},
+{
+"t": "Optimizing the Shading Device Configuration of Kinetic Façades through Daylighting Performance Assessment",
+"y": 2024,
+"doi": "https://doi.org/10.3390/buildings14041038",
+"topic": "Building Energy and Comfort Optimization"
+},
+{
+"t": "Parametric Approach for Multi-Objective Optimization for Daylighting and Energy Consumption in Early Stage Design of Office Tower in New Administrative Capital City of Egypt",
+"y": 2019,
+"doi": "https://doi.org/10.21625/archive.v3i1.426",
+"topic": "Building Energy and Comfort Optimization"
+},
+{
+"t": "Comprehensive Assessment of the Impact of Green Roofs and Walls on Building Energy Performance: A Scientific Review",
+"y": 2024,
+"doi": "https://doi.org/10.3390/en17205160",
+"topic": "Urban Heat Island Mitigation"
+},
+{
+"t": "Vertical Greenery as Natural Tool for Improving Energy Efficiency of Buildings",
+"y": 2022,
+"doi": "https://doi.org/10.3390/horticulturae8060526",
+"topic": "Urban Heat Island Mitigation"
+},
+{
+"t": "An integrated framework to select resilient and sustainable sponge city design schemes for robust decision making",
+"y": 2020,
+"doi": "https://doi.org/10.1016/j.ecolind.2020.106810",
+"topic": "Urban Stormwater Management Solutions"
+},
+{
+"t": "Systematic review of embodied carbon assessment and reduction in building life cycles",
+"y": 2024,
+"doi": "https://doi.org/10.6028/nist.sp.1324",
+"topic": "Environmental Impact and Sustainability"
+},
+{
+"t": "Understanding the global warming potential of circular design strategies: Life cycle assessment of a design-for-disassembly building",
+"y": 2023,
+"doi": "https://doi.org/10.1016/j.spc.2023.03.001",
+"topic": "Environmental Impact and Sustainability"
+},
+{
+"t": "Façade systems for industrialised prefabricated prefinished modular construction",
+"y": 2025,
+"doi": "https://doi.org/10.1016/j.autcon.2025.106269",
+"topic": "BIM and Construction Integration"
+},
+{
+"t": "Application of Parametric Design in the Optimization of Traditional Landscape Architecture",
+"y": 2023,
+"doi": "https://doi.org/10.3390/pr11020639",
+"topic": "Urban Planning and Landscape Design"
+},
+{
+"t": "Global Minimization of Vertex Height Differences for Freeform Architectural Design",
+"y": 2012,
+"doi": "https://doi.org/10.4236/jsea.2012.59077",
+"topic": "Architecture and Computational Design"
+},
+{
+"t": "Expanding uses of building information modeling in life-cycle construction projects",
+"y": 2012,
+"doi": "https://doi.org/10.3233/wor-2012-0144-114",
+"topic": "BIM and Construction Integration"
+},
+{
+"t": "Promoting spatial cognition in hospital buildings using space syntax analyses",
+"y": 2022,
+"doi": "https://doi.org/10.1186/s44147-022-00153-w",
+"topic": "Urban Design and Spatial Analysis"
+},
+{
+"t": "Potential risks and beneficial impacts of using indoor plants in the biophilic design of healthcare facilities: A scoping review",
+"y": 2023,
+"doi": "https://doi.org/10.1016/j.buildenv.2023.110057",
+"topic": "Urban Green Space and Health"
+},
+{
+"t": "Mindful Space Design: The Rise of Neuroarchitecture",
+"y": 2025,
+"doi": "https://doi.org/10.11648/j.ijaaa.20251101.14",
+"topic": "Facilities and Workplace Management"
+},
+{
+"t": "Base Isolation for Seismic Retrofitting of a Multiple Building Structure: Evaluation of Equivalent Linearization Method",
+"y": 2016,
+"doi": "https://doi.org/10.1155/2016/8934196",
+"topic": "Seismic Performance and Analysis"
+},
+{
+"t": "Dynamic Analysis of Multistoried Building Resting on a Combined Pile Raft Foundation.",
+"y": 2021,
+"doi": null,
+"topic": "Geotechnical Engineering and Soil Mechanics"
+},
+{
+"t": "A Scientometric Research on Applications and Advances of Fire Safety Evacuation in Buildings",
+"y": 2023,
+"doi": "https://doi.org/10.3390/fire6030083",
+"topic": "Evacuation and Crowd Dynamics"
+},
+{
+"t": "Evaluating universal design of built environments: an empirical study of stakeholder practice and perceptions",
+"y": 2022,
+"doi": "https://doi.org/10.1007/s10901-022-09981-x",
+"topic": "Disability Rights and Representation"
+},
+{
+"t": "Post-Occupancy Evaluation Data Support for Planning and Management of Building Maintenance Plans",
+"y": 2016,
+"doi": "https://doi.org/10.3390/buildings6040045",
+"topic": "Facilities and Workplace Management"
+},
+{
+"t": "Introducing body-language methods into urban design to research the social and interactional potential of public space",
+"y": 2018,
+"doi": "https://doi.org/10.1080/13574809.2018.1537712",
+"topic": "Urban and sociocultural dynamics"
+},
+{
+"t": "Effect of urban geometry on pedestrian-level wind velocity",
+"y": 2013,
+"doi": "https://doi.org/10.1080/00038628.2013.835709",
+"topic": "Wind and Air Flow Studies"
+},
+{
+"t": "OPERATIONALISING CONCEPTS OF DIGITAL TWINS ON DIFFERENT MATURITY LEVELS (FOETAL, CHILD, ADULT) FOR THE ARCHITECTURAL DESIGN PROCESS",
+"y": 2023,
+"doi": "https://doi.org/10.1017/pds.2023.283",
+"topic": "BIM and Construction Integration"
+},
+{
+"t": "The Design Patterns of Administrative Building: Precedent Studies and Designing Fenggang Administrative Center",
+"y": 2014,
+"doi": null,
+"topic": "Architecture, Modernity, and Design"
+},
+{
+"t": "ARCHITECTURAL FORMING BETWEEN FORM MAKING AND FORM FINDING TOWARDS FORM FOLLOWS PARAMETERS",
+"y": 2017,
+"doi": "https://doi.org/10.21608/auej.2017.19243",
+"topic": "Architecture and Computational Design"
+},
+{
+"t": "Controlling the geometry and forces of a hybrid cable-net and fabric formwork for thin concrete shells",
+"y": 2014,
+"doi": null,
+"topic": "Structural Analysis and Optimization"
+},
+{
+"t": "Comparison of Point and Snow Load Deflections in Design and Analysis of Tensile Membrane Structures",
+"y": 2020,
+"doi": "https://doi.org/10.1155/2020/8810085",
+"topic": "Structural Analysis and Optimization"
+},
+{
+"t": "Improving the Seismic Response of Tall Buildings: From Diagrid to Megastructures and Mega-Subcontrol Systems",
+"y": 2022,
+"doi": "https://doi.org/10.2174/18748368-v16-e2201030",
+"topic": "Seismic and Structural Analysis of Tall Buildings"
+},
+{
+"t": "OPTIMUM OUTRIGGER LOCATION IN OUTRIGGER STRUCTURAL SYSTEM FOR HIGH RISE BUILDING.",
+"y": 2015,
+"doi": "https://doi.org/10.21090/ijaerd.020536",
+"topic": "Seismic and Structural Analysis of Tall Buildings"
+},
+{
+"t": "NDM-530: AERODYNAMIC OPTIMIZATION TO REDUCE WIND LOADS ON TALL BUILDINGS",
+"y": 2016,
+"doi": null,
+"topic": "Wind and Air Flow Studies"
+},
+{
+"t": "Active tuned mass damper for a benchmark tall building using an energy-harvesting electromagnetic damper",
+"y": 2024,
+"doi": "https://doi.org/10.1177/10775463241252215",
+"topic": "Vibration Control and Rheological Fluids"
+},
+{
+"t": "Review of fire experiments in mass timber compartments: Current understanding, limitations, and research gaps",
+"y": 2022,
+"doi": "https://doi.org/10.1002/fam.3121",
+"topic": "Fire dynamics and safety research"
+},
+{
+"t": "Computational Optimization of 3D-Printed Concrete Walls for Improved Building Thermal Performance",
+"y": 2022,
+"doi": "https://doi.org/10.3390/buildings12122267",
+"topic": "Innovations in Concrete and Construction Materials"
+},
+{
+"t": "Criteria of “Effectiveness” and Related Aspects in Adaptive Reuse Projects of Heritage Buildings",
+"y": 2022,
+"doi": "https://doi.org/10.3390/su14031251",
+"topic": "Cultural Heritage Management and Preservation"
+},
+{
+"t": "Local seismic culture in Iranian vernacular architecture: evidence from Yazd earthen architecture",
+"y": 2022,
+"doi": "https://doi.org/10.1186/s43238-022-00051-3",
+"topic": "Masonry and Concrete Structural Analysis"
+},
+{
+"t": "Designing a passive-cooling, sustainable windcatcher in hot, dry area",
+"y": 2021,
+"doi": "https://doi.org/10.21533/pen.v9.i3.885",
+"topic": "Solar Energy Systems and Technologies"
+},
+{
+"t": "Microclimate modeling of urban residential courtyard geometry and outdoor thermal comfort in a mediterranean climate using multiple machine-learning approaches",
+"y": 2026,
+"doi": "https://doi.org/10.1016/j.csite.2026.107916",
+"topic": "Urban Heat Island Mitigation"
+},
+{
+"t": "Improvement Of Ventilation And Thermal Comfort Using The Atrium Design For Traditional Folk Houses-Fujian Earthen Building",
+"y": 2017,
+"doi": "https://doi.org/10.5281/zenodo.1130180",
+"topic": "Wind and Air Flow Studies"
+},
+{
+"t": "A parametric study of the energy performance of double-skin façades in climatic conditions of Crete, Greece",
+"y": 2013,
+"doi": "https://doi.org/10.1093/ijlct/cts078",
+"topic": "Building Energy and Comfort Optimization"
+},
+{
+"t": "BRIEF OVERVIEW OF CLIMATE RESPONSIVE FACADES & ITS KINETIC APPLICATIONS",
+"y": 2021,
+"doi": "https://doi.org/10.21608/erj.2021.193461",
+"topic": "Building Energy and Comfort Optimization"
+},
+{
+"t": "Impact of Window Design on Dynamic Daylight Performance in an Office Building in Iran",
+"y": 2023,
+"doi": "https://doi.org/10.15627/jd.2023.3",
+"topic": "Building Energy and Comfort Optimization"
+},
+{
+"t": "The thermal performance of a green roof on a highly insulated building in a sub-arctic climate",
+"y": 2021,
+"doi": "https://doi.org/10.1016/j.enbuild.2021.110961",
+"topic": "Urban Heat Island Mitigation"
+},
+{
+"t": "Green architecture: Conceptualizing vertical greenery in urban design",
+"y": 2024,
+"doi": "https://doi.org/10.51594/estj.v5i5.1114",
+"topic": "Urban Heat Island Mitigation"
+},
+{
+"t": "A review of the progress in Chinese Sponge City programme: challenges and opportunities for urban stormwater management",
+"y": 2021,
+"doi": "https://doi.org/10.2166/ws.2021.327",
+"topic": "Urban Stormwater Management Solutions"
+},
+{
+"t": "A Building Information Modeling-Based Life Cycle Assessment of the Embodied Carbon and Environmental Impacts of High-Rise Building Structures: A Case Study",
+"y": 2024,
+"doi": "https://doi.org/10.3390/su16020569",
+"topic": "Environmental Impact and Sustainability"
+},
+{
+"t": "Design for Deconstruction and Disassembly: Barriers, Opportunities, and Practices in Developing Economies of Central Asia",
+"y": 2022,
+"doi": "https://doi.org/10.1016/j.procir.2022.02.148",
+"topic": "Sustainable Building Design and Assessment"
+},
+{
+"t": "Experimental Study on the Fire Performance of Tubular Steel Columns with Membrane Protections for Prefabricated and Modular Steel Construction",
+"y": 2018,
+"doi": "https://doi.org/10.3390/ma11030437",
+"topic": "Fire effects on concrete materials"
+},
+{
+"t": "Strategies for Parametric Design in Architecture",
+"y": 2022,
+"doi": "https://doi.org/10.48175/ijarsct-3774",
+"topic": "Architecture and Computational Design"
+},
+{
+"t": "A Study on Evaluation Index of the Panelizing Optimization for Architectural Freeform Surfaces",
+"y": 2013,
+"doi": "https://doi.org/10.5762/kais.2013.14.7.3528",
+"topic": "Architecture and Computational Design"
+},
+{
+"t": "Information delivery manuals to integrate building product information into design",
+"y": 2011,
+"doi": null,
+"topic": "BIM and Construction Integration"
+},
+{
+"t": "Statics of space syntax: Analysis of daylighting",
+"y": 2019,
+"doi": "https://doi.org/10.1016/j.foar.2019.05.004",
+"topic": "Urban Design and Spatial Analysis"
+},
+{
+"t": "Post-Occupancy Evaluation of the Biophilic Design in the Workplace for Health and Wellbeing",
+"y": 2022,
+"doi": "https://doi.org/10.3390/buildings12040417",
+"topic": "Facilities and Workplace Management"
+},
+{
+"t": "Toward evidence-based neuroarchitecture: a systematic mapping and framework for immersive spatial cognition",
+"y": 2026,
+"doi": "https://doi.org/10.3389/fpsyg.2026.1919278",
+"topic": "Spatial Cognition and Navigation"
+},
+{
+"t": "Seismic Retrofit of an Existing RC Building With Isolation Devices Applied at Base",
+"y": 2020,
+"doi": "https://doi.org/10.3389/fbuil.2020.00082",
+"topic": "Seismic Performance and Analysis"
+},
+{
+"t": "Dynamic Behaviour of Raft Foundation for Tall building with Variable Subsoil",
+"y": 2020,
+"doi": "https://doi.org/10.35940/ijeat.b2099.1210220",
+"topic": "Geotechnical Engineering and Underground Structures"
+},
+{
+"t": "Fire Safety Literacy of Personnel in High-Rise Buildings: A Survey Study",
+"y": 2025,
+"doi": "https://doi.org/10.3390/fire8020040",
+"topic": "Education, Safety, and Science Studies"
+},
+{
+"t": "Universal design: from design philosophy to applied science",
+"y": 2020,
+"doi": "https://doi.org/10.17411/jacces.v10i1.249",
+"topic": "Disability Rights and Representation"
+},
+{
+"t": "Performance Analysis of Government and Public Buildings via Post Occupancy Evaluation",
+"y": 2009,
+"doi": "https://doi.org/10.5539/ass.v4n9p103",
+"topic": "Facilities and Workplace Management"
+},
+{
+"t": "Urban culture as a challenge of enhancing social interaction in public spaces",
+"y": 2024,
+"doi": "https://doi.org/10.1007/s44327-024-00030-6",
+"topic": "Urban and sociocultural dynamics"
+},
+{
+"t": "Wind-comfort assessment in cities undergoing densification with high-rise buildings remediated by urban trees",
+"y": 2024,
+"doi": "https://doi.org/10.1016/j.jweia.2024.105721",
+"topic": "Wind and Air Flow Studies"
+},
+{
+"t": "Advanced sustainable interior design concept as methodological approach in the process of architectural design",
+"y": 2024,
+"doi": "https://doi.org/10.69648/poqs2692",
+"topic": "Architecture, Design, and Social History"
+},
+{
+"t": "A language-driven reverse-engineering tool for the analysis of architectural precedents: A Palladian case study",
+"y": 2021,
+"doi": "https://doi.org/10.2298/spat2145021e",
+"topic": "Architecture and Art History Studies"
+},
+{
+"t": "Quilting Space: Experimental Form-Finding with Knitted Fabrics",
+"y": 2022,
+"doi": "https://doi.org/10.1080/20511787.2022.2067385",
+"topic": "Architecture and Computational Design"
+},
+{
+"t": "On design and construction of concrete shells",
+"y": 1991,
+"doi": "https://doi.org/10.18419/opus-7355",
+"topic": "Civil and Structural Engineering Research"
+},
+{
+"t": "Analytical Study for the Visual Appearance of Tensile Membrane Structure",
+"y": 2019,
+"doi": "https://doi.org/10.21608/pserj.2019.49412",
+"topic": "Structural Analysis and Optimization"
+},
+{
+"t": "Artificial Intelligence-Powered Computational Strategies in Selecting and Augmenting Data for Early Design of Tall Buildings with Outer Diagrids",
+"y": 2024,
+"doi": "https://doi.org/10.3390/buildings14041118",
+"topic": "Architecture and Computational Design"
+},
+{
+"t": "Free vibration analysis of tall buildings with outrigger-belt truss system",
+"y": 2011,
+"doi": "https://doi.org/10.12989/eas.2011.2.1.089",
+"topic": "Seismic and Structural Analysis of Tall Buildings"
+},
+{
+"t": "Wind-Induced Aerodynamic Effects on Set-Back Tall Buildings Using LES",
+"y": 2024,
+"doi": "https://doi.org/10.3390/buildings14051252",
+"topic": "Wind and Air Flow Studies"
+},
+{
+"t": "Behaviour of Tall Buildings using Tuned Mass Dampers",
+"y": 2020,
+"doi": "https://doi.org/10.17577/ijertv9is090069",
+"topic": "Vibration Control and Rheological Fluids"
+},
+{
+"t": "A Lifecycle Assessment of a Low-Energy Mass-Timber Building and Mainstream Concrete Alternative in Central Chile",
+"y": 2022,
+"doi": "https://doi.org/10.3390/su14031249",
+"topic": "Environmental Impact and Sustainability"
+},
+{
+"t": "Thermal performance and life cycle analysis of 3D printed concrete wall building",
+"y": 2024,
+"doi": "https://doi.org/10.1016/j.enbuild.2024.114604",
+"topic": "Innovations in Concrete and Construction Materials"
+},
+{
+"t": "The importance of place and authenticity in adaptive reuse of heritage buildings",
+"y": 2020,
+"doi": "https://doi.org/10.1108/ijbpa-01-2020-0005",
+"topic": "Cultural Heritage Management and Preservation"
+},
+{
+"t": "Thermal performance and comfort of vernacular earthen buildings in Egypt and Portugal",
+"y": 2017,
+"doi": "https://doi.org/10.1201/9781315267739-16",
+"topic": "Hygrothermal properties of building materials"
+},
+{
+"t": "Reinventing the Windcatcher for Sustainable Saudi Homes: Transforming Urban Setbacks Into Passive Cooling Spaces",
+"y": 2025,
+"doi": "https://doi.org/10.1155/ina/9094416",
+"topic": "Wind and Air Flow Studies"
+},
+{
+"t": "Simulation of subtropical courtyard microclimate evolution and optimization algorithm for landscape design based on multi-source remote sensing data fusion",
+"y": 2026,
+"doi": "https://doi.org/10.1038/s41598-026-78682-0",
+"topic": "Urban Heat Island Mitigation"
+},
+{
+"t": "Enhancing Natural Ventilation in Buildings: The Integrative Role of Wind Catchers and Atriums, Insights from Ancient Mesopotamian Architectural Elements",
+"y": 2025,
+"doi": "https://doi.org/10.70516/778an593",
+"topic": "Wind and Air Flow Studies"
+},
+{
+"t": "Simulation and experimental verification of energy saving effect of passive preheating natural ventilation double skin façade",
+"y": 2020,
+"doi": "https://doi.org/10.1177/0144598720956288",
+"topic": "Solar Energy Systems and Technologies"
+},
+{
+"t": "Kinetic module in bimetal: A biomimetic approach adapting the kinetic behavior of bimetal for adaptive Façades",
+"y": 2024,
+"doi": "https://doi.org/10.1016/j.matdes.2024.112807",
+"topic": "Advanced Materials and Mechanics"
+},
+{
+"t": "ADVANCED OPTICAL MATERIALS FOR DAYLIGHTING IN OFFICE BUILDINGS",
+"y": 1985,
+"doi": null,
+"topic": "Building Energy and Comfort Optimization"
+},
+{
+"t": "Effects of Extensive Green Roofs on Energy Performance of School Buildings in Four North American Climates",
+"y": 2019,
+"doi": "https://doi.org/10.3390/w12010006",
+"topic": "Urban Heat Island Mitigation"
+},
+{
+"t": "Effects of a Vertical Green Façade on the Thermal Performance and Cooling Demand",
+"y": 2019,
+"doi": "https://doi.org/10.7480/jfde.2019.2.3819",
+"topic": "Urban Heat Island Mitigation"
+},
+{
+"t": "The Effect of Sponge City Construction for Reducing Directly Connected Impervious Areas on Hydrological Responses at the Urban Catchment Scale",
+"y": 2020,
+"doi": "https://doi.org/10.3390/w12041163",
+"topic": "Urban Stormwater Management Solutions"
+},
+{
+"t": "A Building Life-Cycle Embodied Performance Index—The Relationship between Embodied Energy, Embodied Carbon and Environmental Impact",
+"y": 2020,
+"doi": "https://doi.org/10.3390/en13081905",
+"topic": "Environmental Impact and Sustainability"
+},
+{
+"t": "A review of disassembly systems for circular product design",
+"y": 2025,
+"doi": "https://doi.org/10.1016/j.jclepro.2025.145459",
+"topic": "Sustainable Supply Chain Management"
+},
+{
+"t": "Towards Dynamic Vertical Urbanism: A novel conceptual approach to develop vertical city using construction robotics, open building principles, and prefabricated modular construction",
+"y": 2020,
+"doi": "https://doi.org/10.29173/ijic208",
+"topic": "BIM and Construction Integration"
+},
+{
+"t": "Parametric design in architectural education",
+"y": 2019,
+"doi": null,
+"topic": "Architecture and Computational Design"
+},
+{
+"t": "Geometric Optimization and Structural Analysis of Cable-Braced Gridshells on Freeform Surfaces",
+"y": 2025,
+"doi": "https://doi.org/10.3390/buildings15162816",
+"topic": "Architecture and Computational Design"
+},
+{
+"t": "3D MODEL-BASED COLLABORATION IN DESIGN DEVELOPMENT AND CONSTRUCTION OF COMPLEX SHAPED BUILDINGS",
+"y": 2008,
+"doi": null,
+"topic": "BIM and Construction Integration"
+},
+{
+"t": "Quantitative Estimation of the Internal Spatio–Temporal Characteristics of Ancient Temple Heritage Space with Space Syntax Models: A Case Study of Daming Temple",
+"y": 2023,
+"doi": "https://doi.org/10.3390/buildings13051345",
+"topic": "Urban Design and Spatial Analysis"
+},
+{
+"t": "Human-centred health-care environments: a new framework for biophilic design",
+"y": 2023,
+"doi": "https://doi.org/10.3389/fmedt.2023.1219897",
+"topic": "Healthcare Facilities Design and Sustainability"
+},
+{
+"t": "Neuroarchitecture of aesthetic experience: Investigating brain oscillations for interior spaces with curved boundaries in virtual reality.",
+"y": 2025,
+"doi": "https://doi.org/10.1037/aca0000812",
+"topic": "Aesthetic Perception and Analysis"
+},
+{
+"t": "Survey on Major Worldwide Regulations on Seismic Base Isolation of Buildings",
+"y": 2022,
+"doi": "https://doi.org/10.1155/2022/6162698",
+"topic": "Seismic Performance and Analysis"
+},
+{
+"t": "Combined pile-raft and raft foundation modelling and design for three distinct office buildings in Lisbon, Portugal",
+"y": 2024,
+"doi": "https://doi.org/10.1201/9781003431749-144",
+"topic": "Geotechnical Engineering and Soil Mechanics"
+},
+{
+"t": "Occupants’ Perspectives of the Use of Smartphones during Fire Evacuation from High-Rise Residential Buildings",
+"y": 2022,
+"doi": "https://doi.org/10.3390/app12115298",
+"topic": "Evacuation and Crowd Dynamics"
+},
+{
+"t": "Exploring Universal Design Principles in the Built Environment: An Empirical Review",
+"y": 2024,
+"doi": "https://doi.org/10.62154/ajesre.2024.016.010352",
+"topic": "Disability Rights and Representation"
+},
+{
+"t": "Post-occupancy evaluation for enhancing building performance and automation deployment",
+"y": 2023,
+"doi": "https://doi.org/10.1016/j.jobe.2023.107388",
+"topic": "Building Energy and Comfort Optimization"
+},
+{
+"t": "Social interaction in public space: A meta-narrative review",
+"y": 2026,
+"doi": "https://doi.org/10.1016/j.jenvp.2026.103080",
+"topic": "Urban and sociocultural dynamics"
+},
+{
+"t": "Impact of super high-rise buildings on wind comfort and safety of pedestrian wind environment: A case study in Shanghai, China",
+"y": 2025,
+"doi": "https://doi.org/10.1016/j.csite.2025.106197",
+"topic": "Wind and Air Flow Studies"
+},
+{
+"t": "SEARCH FOR ARCHITECTURAL CONCEPTS OF PRILUKY DEVELOPMENT AS A COMPONENT OF THE EDUCATIONAL PROCESS AT THE DEPARTMENT OF ARCHITECTURAL ENVIRONMENT DESIGN IN THE LVIV POLYTECHNIC NATIONAL UNIVERSITY",
+"y": 2022,
+"doi": "https://doi.org/10.23939/sa2022.01.021",
+"topic": "Architecture, Art, Education"
+},
+{
+"t": "Design by Shape Grammar Precedents as an Experiential Learning Module of Residential Architecture of Amman City",
+"y": 2020,
+"doi": "https://doi.org/10.37624/ijert/13.10.2020.2526-2535",
+"topic": "Architecture and Computational Design"
+},
+{
+"t": "Fragmenting Techniques through Form Finding Process Towards New Architectural Form",
+"y": 2020,
+"doi": "https://doi.org/10.21608/erj.2020.138805",
+"topic": "Architecture and Computational Design"
+},
+{
+"t": "Automated fabrication of single-curved carbon textile-reinforced concrete shells using extrusion-based printing",
+"y": 2025,
+"doi": "https://doi.org/10.1016/j.dibe.2025.100721",
+"topic": "Innovations in Concrete and Construction Materials"
+},
+{
+"t": "Multi-Objective Pareto Optimization of Tensile Membrane Architecture for Energy Harvesting",
+"y": 2020,
+"doi": "https://doi.org/10.3390/app10186231",
+"topic": "Innovative Energy Harvesting Technologies"
+},
+{
+"t": "ANALYSIS OF TALL BUILDINGS FOR DESIRED ANGLE OF DIAGRIDS",
+"y": 2015,
+"doi": "https://doi.org/10.15623/ijret.2015.0404109",
+"topic": "Seismic and Structural Analysis of Tall Buildings"
+},
+{
+"t": "Outrigger Systems for Structural Design of Complex-Shaped Tall Buildings",
+"y": 2016,
+"doi": "https://doi.org/10.21022/ijhrb.2016.5.1.13",
+"topic": "Seismic and Structural Analysis of Tall Buildings"
+},
+{
+"t": "A Study on Aerodynamic Damping and Aeroelastic Instability of Helical-shaped Super Tall Building",
+"y": 2016,
+"doi": "https://doi.org/10.7734/coseik.2016.29.1.95",
+"topic": "Fluid Dynamics and Vibration Analysis"
+},
+{
+"t": "Structural Reliability of Tall Buildings Under Wind Loads with Tuned Mass Damper Fluid Inerters",
+"y": 2025,
+"doi": "https://doi.org/10.3390/buildings15101736",
+"topic": "Vibration Control and Rheological Fluids"
+},
+{
+"t": "Fire Safety of Mass timber Buildings with CLT in USA",
+"y": 2018,
+"doi": "https://doi.org/10.22382/wfs-2018-042",
+"topic": "Fire effects on concrete materials"
+},
+{
+"t": "Building a Greener Future: Advancing Concrete Production Sustainability and the Thermal Properties of 3D-Printed Mortars",
+"y": 2024,
+"doi": "https://doi.org/10.3390/buildings14051323",
+"topic": "Innovations in Concrete and Construction Materials"
+},
+{
+"t": "Sustainable Adaptive Reuse Strategy Evaluation for Cultural Heritage Buildings",
+"y": 2023,
+"doi": "https://doi.org/10.11113/ijbes.v10.n2.1060",
+"topic": "Cultural Heritage Management and Preservation"
+},
+{
+"t": "Characterization of Traditional Coatings in Earthen Vernacular Architecture in the Limarí Valley: Their Role in the Conservation of Built Heritage in Chile",
+"y": 2022,
+"doi": "https://doi.org/10.51303/jtbau.vi3.612",
+"topic": "Hygrothermal properties of building materials"
+},
+{
+"t": "Windcatcher design for natural cooling of domed mosque buildings",
+"y": 2026,
+"doi": "https://doi.org/10.54966/jreen.v29i2.1787",
+"topic": "Wind and Air Flow Studies"
+},
+{
+"t": "Impact of Landscape Elements on Microclimate in Urban Courtyard of Dhaka",
+"y": 2023,
+"doi": "https://doi.org/10.5281/zenodo.7869719",
+"topic": "Urban Heat Island Mitigation"
+},
+{
+"t": "The effect of the physical characteristics of atriums on the natural ventilation of buildings",
+"y": 2024,
+"doi": "https://doi.org/10.54203/jaas.2024.2",
+"topic": "Wind and Air Flow Studies"
+},
+{
+"t": "The development of simple calculation model for energy performance of double skin façades",
+"y": 2012,
+"doi": "https://doi.org/10.2298/tsci120201076a",
+"topic": "Solar Energy Systems and Technologies"
+},
+{
+"t": "BIOMIMETIC APPROACH FOR ADAPTIVE, RESPONSIVE AND KINETIC BUILDING FACADES: A BIBLIOMETRIC REVIEW OF EMERGING TRENDS",
+"y": 2024,
+"doi": "https://doi.org/10.62476/ndi83567",
+"topic": "Architecture and Computational Design"
+},
+{
+"t": "Optimization of Envelope Heat Gain and Interior Daylight Illuminance in Building Facade Design Under Reflectance Limitations: A Case Study of Office Buildings in Thailand",
+"y": 2023,
+"doi": "https://doi.org/10.54028/nj202322317",
+"topic": "Building Energy and Comfort Optimization"
+},
+{
+"t": "Dynamic Simulation of the Green Roofs Impact on Building Energy Performance, Case Study of Antananarivo, Madagascar",
+"y": 2015,
+"doi": "https://doi.org/10.3390/buildings5020497",
+"topic": "Urban Heat Island Mitigation"
+},
+{
+"t": "IMPLEMENTING VERTICAL GREENERY ON OFFICE FAÇADE OPENING TO IMPROVE INDOOR LIGHT QUALITY",
+"y": 2022,
+"doi": "https://doi.org/10.9744/dimensi.49.1.43-52",
+"topic": "Urban Heat Island Mitigation"
+},
+{
+"t": "Stormwater Management Modeling in “Sponge City” Construction: Current State and Future Directions",
+"y": 2022,
+"doi": "https://doi.org/10.3389/fenvs.2021.816093",
+"topic": "Urban Stormwater Management Solutions"
+},
+{
+"t": "Towards net zero carbon buildings: Accounting the building embodied carbon and life cycle-based policy design for Greater Bay Area, China",
+"y": 2023,
+"doi": "https://doi.org/10.1016/j.gsf.2023.101760",
+"topic": "Environmental Impact and Sustainability"
+},
+{
+"t": "Methods to Account for Design for Disassembly: Status of the Building Sector",
+"y": 2023,
+"doi": "https://doi.org/10.3390/buildings13041012",
+"topic": "Environmental Impact and Sustainability"
+},
+{
+"t": "Modular and Prefabricated Construction: Assessing Productivity Gains and Sustainability Outcomes in Urban Housing Projects",
+"y": 2025,
+"doi": "https://doi.org/10.9734/jsrr/2025/v31i113665",
+"topic": "BIM and Construction Integration"
+},
+{
+"t": "PARAMETRIC ARCHITECTURAL DESIGN BASED ON OPTIMIZATION ALGORITHM",
+"y": 2019,
+"doi": "https://doi.org/10.26480/gwk.01.2019.13.17",
+"topic": "Architecture and Computational Design"
+},
+{
+"t": "Digital Design Strategies in Curvilinear Glass Architecture",
+"y": 2026,
+"doi": "https://doi.org/10.3390/arts15070148",
+"topic": "Architecture and Computational Design"
+},
+{
+"t": "Reconceptualizing object construction: the dynamics of Building Information Modelling in construction design",
+"y": 2016,
+"doi": "https://doi.org/10.1111/isj.12125",
+"topic": "BIM and Construction Integration"
+},
+{
+"t": "Research on the Cultural Tracing of the Patriarchal Clan System of Traditional Buildings in the Eastern Zhejiang Province, China, Based on Space Syntax: The Case Study of Huzhai in Shaoxing",
+"y": 2022,
+"doi": "https://doi.org/10.3390/su14127247",
+"topic": "Urban Design and Spatial Analysis"
+},
+{
+"t": "The impact of biophilic design in Maggie’s Centres: A meta-synthesis analysis",
+"y": 2022,
+"doi": "https://doi.org/10.1016/j.foar.2022.06.013",
+"topic": "Healthcare Facilities Design and Sustainability"
+},
+{
+"t": "Analyzing Neuroarchitecture to Enhance User Experience in Sacred Spaces",
+"y": 2024,
+"doi": "https://doi.org/10.55041/ijsrem33573",
+"topic": "Religious Tourism and Spaces"
+},
+{
+"t": "Effects of nonlinear modelling of the base-isolation system on the seismic analysis of r.c. buildings",
+"y": 2018,
+"doi": "https://doi.org/10.1016/j.prostr.2018.11.030",
+"topic": "Seismic Performance and Analysis"
+},
+{
+"t": "Analysis of Raft or Pile Foundation of any Building or Structure: Analyzing the Impact of Piled-Raft Foundations on High-Rise Structures",
+"y": 2021,
+"doi": null,
+"topic": "Geotechnical Engineering and Soil Mechanics"
+},
+{
+"t": "Fire Evacuation of Elderly in High-Rise Residential Buildings in India",
+"y": 2022,
+"doi": "https://doi.org/10.2478/cee-2022-0024",
+"topic": "Evacuation and Crowd Dynamics"
+},
+{
+"t": "Promoting participation through the universal design of built environments: Making it happen",
+"y": 2014,
+"doi": "https://doi.org/10.36251/josi77",
+"topic": "Disability Rights and Representation"
+},
+{
+"t": "Association between Building Characteristics and Indoor Environmental Quality through Post-Occupancy Evaluation",
+"y": 2021,
+"doi": "https://doi.org/10.3390/en14061659",
+"topic": "Building Energy and Comfort Optimization"
+},
+{
+"t": "Impact of wireless networking technology on social interaction in Cairo’s public spaces",
+"y": 2024,
+"doi": "https://doi.org/10.1016/j.asej.2024.103114",
+"topic": "Urban and sociocultural dynamics"
+},
+{
+"t": "Assessing Pedestrian Comfort in Dense Urban Areas Using CFD Simulations: A Study on Wind Angle and Building Height Variations",
+"y": 2025,
+"doi": "https://doi.org/10.3390/fluids10090233",
+"topic": "Wind and Air Flow Studies"
+},
+{
+"t": "Trends of Architectural Design Discussion: Design Process, Cognitive and Concept",
+"y": 2024,
+"doi": "https://doi.org/10.37134/jcit.vol14.2.6.2024",
+"topic": "Design Education and Practice"
+},
+{
+"t": "Architectural Strategies for Wayfinding and Circulation in Multiplex and Entertainment Centres: Evidence from A Nigerian Case and International Precedents",
+"y": 2026,
+"doi": "https://doi.org/10.56201/ijemt.vol.12.no1.2026.pg123.130",
+"topic": "Urban Design and Spatial Analysis"
+},
+{
+"t": "Lightweight Tensile Structures towards an Architectural-Engineering Integration",
+"y": 2015,
+"doi": "https://doi.org/10.4172/2168-9717.s7-e001",
+"topic": "Structural Analysis and Optimization"
+},
+{
+"t": "Topology and Thickness Optimization of Concrete Thin Shell Structures Based on Weight, Deflection, and Strain Energy",
+"y": 2024,
+"doi": "https://doi.org/10.5829/ije.2024.37.07a.15",
+"topic": "Topology Optimization in Engineering"
+},
+{
+"t": "Tensile membrane structure forces dependence on different parameters under point load action",
+"y": 2020,
+"doi": "https://doi.org/10.5937/grmk2001029m",
+"topic": "Structural Analysis and Optimization"
+},
+{
+"t": "Reliable Drift of Diagrid Tall Buildings due to Seismic Load",
+"y": 2020,
+"doi": null,
+"topic": "Seismic and Structural Analysis of Tall Buildings"
+},
+{
+"t": "Generalized Damped Outrigger Systems for Suppressing Multimode Vibrations of Tall Buildings",
+"y": 2023,
+"doi": "https://doi.org/10.1142/s0219455424500342",
+"topic": "Seismic and Structural Analysis of Tall Buildings"
+},
+{
+"t": "Multi-objective aerodynamic optimization of the exterior shape of tall buildings with trilateral cross-section",
+"y": 2022,
+"doi": "https://doi.org/10.22075/jrce.2021.23611.1515",
+"topic": "Wind and Air Flow Studies"
+},
+{
+"t": "Optimization of pendulum tuned mass damper in tall building under horizontal earthquake excitation",
+"y": 2016,
+"doi": "https://doi.org/10.25518/0037-9565.5455",
+"topic": "Vibration Control and Rheological Fluids"
+},
+{
+"t": "Optimal design of tuned mass dampers for a multi‐storey cross laminated timber building against seismic loads",
+"y": 2016,
+"doi": "https://doi.org/10.1002/eqe.2736",
+"topic": "Vibration Control and Rheological Fluids"
+},
+{
+"t": "Differences between 3D printed concrete and 3D printing reinforced concrete technologies: a review",
+"y": 2025,
+"doi": "https://doi.org/10.3389/fbuil.2024.1450628",
+"topic": "Innovations in Concrete and Construction Materials"
+},
+{
+"t": "Adaptive reuse challenges of Jordan’s heritage buildings: a critical review",
+"y": 2024,
+"doi": "https://doi.org/10.1080/19463138.2024.2329661",
+"topic": "Cultural Heritage Management and Preservation"
+}
+]

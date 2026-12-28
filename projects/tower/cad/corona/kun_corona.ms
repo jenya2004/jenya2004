@@ -29,7 +29,11 @@ fn kcSwap m = (if classOf m == Multimaterial then (for i = 1 to m.materialList.c
   local n = m.name, k = findItem kcNames n; if k == 0 do (append kcNames n; append kcMats (kcMake n m); k = kcNames.count); kcMats[k]))
 fn kcBuild passes w h = (
   local M1 = units.decodeValue "1.0m"; importFile (kcDir + "kun3.obj") #noPrompt; local g = for o in geometry collect o
-  kcLog ("objects " + g.count as string); local mn = [1e9,1e9,1e9], mx = -mn; for o in g do (local a = nodeGetBoundingBox o (matrix3 1); for i = 1 to 3 do (mn[i] = amin mn[i] a[1][i]; mx[i] = amax mx[i] a[2][i])); kcLog ("box " + (mn as string) + (mx as string))
+  kcLog ("objects " + g.count as string); 
+  -- импорт OBJ кладёт модель на бок (x, -z, y): ставим вертикально
+  local lo = 1e9, hi = -1e9; for o in g do (local q = nodeGetBoundingBox o (matrix3 1); lo = amin lo q[1].z; hi = amax hi q[2].z)
+  if (hi - lo) < 80 * M1 do for o in g do o.transform = o.transform * (rotateXMatrix -90)
+  local mn = [1e9,1e9,1e9], mx = -mn; for o in g do (local a = nodeGetBoundingBox o (matrix3 1); for i = 1 to 3 do (mn[i] = amin mn[i] a[1][i]; mx[i] = amax mx[i] a[2][i])); kcLog ("box " + (mn as string) + (mx as string))
   -- сетка в метрах: размер по высоте должен быть около 95 м, иначе приводим
   local s = 1.0; if (mx.z - mn.z) < 200 * M1 and (mx.z - mn.z) > 60 * M1 then s = 1.0 else if (mx.z - mn.z) > 60 and (mx.z - mn.z) < 200 then s = M1; if s != 1.0 do for o in g do (scale o [s,s,s]; o.pos *= s); kcLog ("scale " + s as string)
   for o in g do (if o.material != undefined do o.material = kcSwap o.material; o.wirecolor = color 190 185 175); kcLog ("materials " + kcNames.count as string)

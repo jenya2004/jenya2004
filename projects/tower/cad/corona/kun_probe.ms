@@ -5,9 +5,8 @@ fileIn (kcRunDir + "kun_corona.ms")
 fn kcProps o pat = (for p in (getPropNames o) where matchPattern (p as string) pattern:pat do kcLog ((p as string) + " = " + ((getProperty o p) as string)))
 fn kcTry = (try (
   kcBuild 6 600 400
-  local cm = getNodeByName "KC_Cam", r = renderers.current
-  kcProps cm "*shift*"; kcProps cm "*target*"; kcProps cm "*focal*"; kcProps cm "*sensor*"; kcProps cm "*fov*"; kcProps cm "*expos*"; kcProps cm "*iso*"
-  kcProps r "bg_*"; kcProps r "*xposure*"; kcProps r "colorMap*"; kcProps r "autoAdjust*"
-  for v in #(-0.107, -10.713, -107.13) do (kcSet cm #shiftV v; render camera:cm outputwidth:600 outputheight:400 vfb:off outputfile:(kcRunDir + "probe_" + ((abs v) as integer) as string + ".png") quiet:true; kcLog ("probe " + v as string)))
+  local cm = getNodeByName "KC_Cam", r = renderers.current, k = 0; r.autoAdjust_on = false
+  for t in #(#(-0.107, 20.0), #(-10.713, 6.0)) do (k += 1; cm.verticalShift = t[1]; r.bg_texmapDirect.output.output_amount = t[2]
+    render camera:cm outputwidth:600 outputheight:400 vfb:off outputfile:(kcRunDir + "probe_" + k as string + ".png") quiet:true; kcLog ("probe " + t as string)))
   catch (kcLog ("ERROR " + getCurrentException())))
 kcTry()

@@ -1,0 +1,433 @@
+# Открытые научные работы
+
+Работ: 406. Изучены по аннотациям, не по полным текстам. Файл большой: ищи по слову (названия английские). Перед ссылкой в проекте открой работу.
+
+## Сейсмика, конструкции и грунт (85)
+
+- Elastic Constants of Architectural Fabrics for Design Purposes (2016). https://doi.org/10.2370/9783844044492
+- An Overview of Structural and Aesthetic Developments in Tall Buildings Using Exterior Bracing and Diagrid Systems (2016). https://doi.org/10.21022/ijhrb.2016.5.4.271
+- The damped outrigger concept for tall buildings (2007). https://doi.org/10.1002/tal.413
+- Wind-Induced Vibration Mitigation in Tall Buildings Using the Tuned Mass-Damper-Inerter (2017). https://doi.org/10.1061/(asce)st.1943-541x.0001863
+- Design and modeling of bamboo biomorphic structure for in-plane energy absorption improvement (2021). https://doi.org/10.1016/j.matdes.2021.109736
+- Effects of the long-term behaviour of isolation devices on the seismic response of base-isolated buildings (2019). https://doi.org/10.1002/stc.2331
+- Evaluation of the existing piled foundation based on piled–raft design philosophy (2016). https://doi.org/10.1007/s41062-016-0018-7
+- Penalty partial reduced selective integration: a new method to solve locking phenomena in thin shell steel and concrete structures (2022). https://doi.org/10.1515/cls-2022-0027
+- New Trends Towards Enhanced Structural Efficiency and Aesthetic Potential in Tall Buildings: The Case of Diagrids (2020). https://doi.org/10.3390/app10113917
+- Advances in Structural Systems for Tall Buildings: Emerging Developments for Contemporary Urban Giants (2018). https://doi.org/10.3390/buildings8080104
+- Tall Buildings with Dynamic Facade Under Winds (2020). https://doi.org/10.1016/j.eng.2020.07.020
+- Top-Story Softening for Enhanced Mitigation of Vortex Shedding-Induced Vibrations in Wind-Excited Tuned Mass Damper Inerter-Equipped Tall Buildings (2020). https://doi.org/10.1061/(asce)st.1943-541x.0002838
+- Base Isolation for Seismic Retrofitting of a Multiple Building Structure: Design, Construction, and Assessment (2017). https://doi.org/10.1155/2017/4645834
+- Influence of Variable Rigidity Design of Piled Raft Foundation on Seismic Performance of Buildings (2020). https://doi.org/10.1155/2020/1780197
+- Topology optimization of shell structures in architectural design (2023). https://doi.org/10.1007/s44223-023-00042-z
+- Concrete shells – towards efficient structures: construction of an ellipsoidal concrete shell in Switzerland (2013). https://doi.org/10.1002/suco.201200058
+- Photovoltaic Technology Integration with Tensile Membrane Structures - a Critical Review (2022). https://doi.org/10.17559/tv-20201122151410
+- Ultimate Capacity of Diagrid Systems for Tall Buildings in Nominal Configuration and Damaged State (2015). https://doi.org/10.3311/ppci.7795
+- Belt Trusses and Basements as Virtual; Outriggers for Tall Buildings (1998). https://doi.org/10.62913/engj.v35i4.710
+- Experimental Study of Aerodynamic Damping of Typical Tall Buildings (2013). https://doi.org/10.1155/2013/731572
+- Seismic Control of Tall Buildings Using Distributed Multiple Tuned Mass Dampers (2019). https://doi.org/10.1155/2019/6480384
+- Characterisation of freeform, structured surfaces in T-spline spaces and its applications (2021). https://doi.org/10.1088/2051-672x/abf408
+- Seismic response analysis of coupled building involving MR damper and elastomeric base isolation (2015). https://doi.org/10.1016/j.asej.2014.12.007
+- Issues on Design of Piled Raft Foundation (2017). https://doi.org/10.9790/1684-1402013640
+- Hybrid origami-linkage vaulted deployable structures: parametric development and form-finding (2024). https://doi.org/10.1007/s11012-024-01802-5
+- Pioneering hypar thin shell concrete roofs in the 1930s (2016). https://doi.org/10.1002/best.201600001
+- Environmental aspects of tensile membrane enclosed spaces (2002). http://eprints.lincoln.ac.uk/id/eprint/8519/1/FINAL%20PAPER-warsaw.pdf
+- Classification of the Structural Behavior of Tall Buildings with a Diagrid Structure: A Machine Learning-Based Approach (2022). https://doi.org/10.3390/a15100349
+- A Study on Static and Dynamic Behavior of Outrigger Structural System for Tall Buildings (2012). https://doi.org/10.9756/bijiems.1655
+- Computational Aerodynamic Optimization of Wind-Sensitive Irregular Tall Buildings (2022). https://doi.org/10.3390/buildings12070939
+- A reduced‐order modeling technique for tall buildings with active tuned mass damper (2001). https://doi.org/10.1002/eqe.10
+- Enhancing the Seismic Response of Residential RC Buildings with an Innovative Base Isolation Technique (2023). https://doi.org/10.3390/su151511624
+- Investigating the behavior of piled raft foundation in core wall foundation of high-rise buildings (2021). https://doi.org/10.5937/jaes0-30025
+- Efficient construction of concrete shells by Pneumatic Forming of Hardened Concrete: Construction of a concrete shell bridge in Austria by inflation (2019). https://doi.org/10.1002/suco.201900169
+- Tensile structures as the most advanced lightweight structures (2013). https://doi.org/10.2298/fuace1303269m
+- Influence of the geometrical shape on the structural behavior of diagrid tall buildings under lateral and torque actions (2020). https://doi.org/10.1016/j.dibe.2020.100009
+- The Evolution of Outrigger System in Tall Buildings (2016). https://doi.org/10.21022/ijhrb.2016.5.1.21
+- THE ROLE OF AERODYNAMIC MODIFICATIONS IN THE FORM OF TALL BUILDINGS AGAINST WIND EXCITATION (2007). https://hdl.handle.net/11511/50955
+- Study of wind-induced vibrations in tall buildings with tuned mass dampers taking into account vortices effects (2017). https://doi.org/10.1007/s40091-017-0174-9
+- Compressive Behavior of a Fully Prefabricated Liftable Connection for Modular Steel Construction (2022). https://doi.org/10.3390/buildings12050649
+- The Construction Technology of Freeform Surface Spatial Bending-Torsion Steel Structure (2022). https://doi.org/10.26689/jwa.v6i4.4027
+- Design and analysis of isolation effectiveness for three-dimensional base-seismic isolation of nuclear island building (2021). https://doi.org/10.1016/j.net.2021.07.018
+- A BEHAVIOURAL STUDY OF DYNAMIC SOIL STRUCTURE INTERACTION FOR PILED RAFT FOUNDATION WITH VARIABLE SUB SOILS BY TIME HISTORY FEM MODEL (2015). https://doi.org/10.21660/2015.16.4386
+- Form Follows Force: A theoretical framework for Structural Morphology, and Form-Finding research on shell structures (2018). https://doi.org/10.59490/abe.2018.2.1993
+- Gridshell as Formwork: Proof of Concept for a New Technique for Constructing Thin Concrete Shells Supported by Gridshell as Formwork (2020). https://doi.org/10.1061/(asce)ae.1943-5568.0000430
+- Diagrid systems coupled with closed- and open-section shear walls: Optimization of geometrical characteristics in tall buildings (2020). https://doi.org/10.1016/j.promfg.2020.02.277
+- Evolution of Outrigger Structural System: A State-of-the-Art Review (2021). https://doi.org/10.1007/s13369-021-06074-9
+- Wind-induced Aerodynamic Instability of Super-tall Buildings with Various Cross-sectional Shapes (2019). https://doi.org/10.21022/ijhrb.2019.8.4.303
+- Optimal Location of Multiple Tuned Mass Dampers in Regular and Irregular Tall Steel Buildings Plan (2020). https://doi.org/10.1155/2020/9072637
+- N. Z. parliament buildings seismic protection by base isolation (1992). https://doi.org/10.5459/bnzsee.25.3.147-160
+- PILED RAFT - AN EFFECTIVE FOUNDATION DESIGN METHOD FOR HIGH-RISE BUILDINGS IN HO CHI MINH CITY, VIET NAM (2021). https://doi.org/10.21660/2021.87.j2341
+- Accelerating multi-objective optimization of concrete thin shell structures using graph-constrained GANs and NSGA-II (2025). https://doi.org/10.1038/s41598-025-00017-2
+- Environmental behaviour of tensile membrane structures (2002). http://eprints.lincoln.ac.uk/id/eprint/8520/1/Egypts%20Paperm%20final.pdf
+- Diagrid Systems for Structural Design of Complex-Shaped Tall Buildings (2016). https://doi.org/10.21022/ijhrb.2016.5.4.243
+- Structural Design and Construction of Complex-Shaped Tall Buildings (2014). https://doi.org/10.7763/ijet.2015.v7.761
+- Influence of soil‐structure interaction on performance of a super tall building using a new eddy‐current tuned mass damper (2018). https://doi.org/10.1002/tal.1501
+- Base Isolation for Seismic Retrofitting of a Multiple Building Structure: Evaluation of Equivalent Linearization Method (2016). https://doi.org/10.1155/2016/8934196
+- Dynamic Analysis of Multistoried Building Resting on a Combined Pile Raft Foundation. (2021). https://www.jetir.org/papers/JETIR2106511.pdf
+- Controlling the geometry and forces of a hybrid cable-net and fabric formwork for thin concrete shells (2014). http://www.block.arch.ethz.ch/brg/files/veenendaal-2014-iass-controlling-geometry-and-forces-hybrid-cable-net-fabric-formworks_1410359201.pdf
+- Comparison of Point and Snow Load Deflections in Design and Analysis of Tensile Membrane Structures (2020). https://doi.org/10.1155/2020/8810085
+- Improving the Seismic Response of Tall Buildings: From Diagrid to Megastructures and Mega-Subcontrol Systems (2022). https://doi.org/10.2174/18748368-v16-e2201030
+- OPTIMUM OUTRIGGER LOCATION IN OUTRIGGER STRUCTURAL SYSTEM FOR HIGH RISE BUILDING. (2015). https://doi.org/10.21090/ijaerd.020536
+- Active tuned mass damper for a benchmark tall building using an energy-harvesting electromagnetic damper (2024). https://doi.org/10.1177/10775463241252215
+- Local seismic culture in Iranian vernacular architecture: evidence from Yazd earthen architecture (2022). https://doi.org/10.1186/s43238-022-00051-3
+- Seismic Retrofit of an Existing RC Building With Isolation Devices Applied at Base (2020). https://doi.org/10.3389/fbuil.2020.00082
+- Dynamic Behaviour of Raft Foundation for Tall building with Variable Subsoil (2020). https://doi.org/10.35940/ijeat.b2099.1210220
+- On design and construction of concrete shells (1991). https://doi.org/10.18419/opus-7355
+- Analytical Study for the Visual Appearance of Tensile Membrane Structure (2019). https://doi.org/10.21608/pserj.2019.49412
+- Free vibration analysis of tall buildings with outrigger-belt truss system (2011). https://doi.org/10.12989/eas.2011.2.1.089
+- Behaviour of Tall Buildings using Tuned Mass Dampers (2020). https://doi.org/10.17577/ijertv9is090069
+- Survey on Major Worldwide Regulations on Seismic Base Isolation of Buildings (2022). https://doi.org/10.1155/2022/6162698
+- Combined pile-raft and raft foundation modelling and design for three distinct office buildings in Lisbon, Portugal (2024). https://doi.org/10.1201/9781003431749-144
+- ANALYSIS OF TALL BUILDINGS FOR DESIRED ANGLE OF DIAGRIDS (2015). https://doi.org/10.15623/ijret.2015.0404109
+- Outrigger Systems for Structural Design of Complex-Shaped Tall Buildings (2016). https://doi.org/10.21022/ijhrb.2016.5.1.13
+- A Study on Aerodynamic Damping and Aeroelastic Instability of Helical-shaped Super Tall Building (2016). https://doi.org/10.7734/coseik.2016.29.1.95
+- Structural Reliability of Tall Buildings Under Wind Loads with Tuned Mass Damper Fluid Inerters (2025). https://doi.org/10.3390/buildings15101736
+- Effects of nonlinear modelling of the base-isolation system on the seismic analysis of r.c. buildings (2018). https://doi.org/10.1016/j.prostr.2018.11.030
+- Analysis of Raft or Pile Foundation of any Building or Structure: Analyzing the Impact of Piled-Raft Foundations on High-Rise Structures (2021). https://www.ignited.in/index.php/jasrae/article/download/13545/26893
+- Lightweight Tensile Structures towards an Architectural-Engineering Integration (2015). https://doi.org/10.4172/2168-9717.s7-e001
+- Topology and Thickness Optimization of Concrete Thin Shell Structures Based on Weight, Deflection, and Strain Energy (2024). https://doi.org/10.5829/ije.2024.37.07a.15
+- Tensile membrane structure forces dependence on different parameters under point load action (2020). https://doi.org/10.5937/grmk2001029m
+- Reliable Drift of Diagrid Tall Buildings due to Seismic Load (2020). https://doaj.org/article/d719414dd1b9496580754c4384beb5d7
+- Generalized Damped Outrigger Systems for Suppressing Multimode Vibrations of Tall Buildings (2023). https://doi.org/10.1142/s0219455424500342
+- Optimization of pendulum tuned mass damper in tall building under horizontal earthquake excitation (2016). https://doi.org/10.25518/0037-9565.5455
+- Optimal design of tuned mass dampers for a multi‐storey cross laminated timber building against seismic loads (2016). https://doi.org/10.1002/eqe.2736
+
+## Ветер и воздух (30)
+
+- Study on wind aerodynamic and flow characteristics of triangular-shaped tall buildings and CFD simulation in order to assess drag coefficient (2019). https://doi.org/10.1016/j.asej.2018.08.008
+- Windcatchers and their applications in contemporary architecture (2020). https://doi.org/10.1016/j.enbenv.2020.10.005
+- Pedestrian-level wind conditions around buildings: Review of wind-tunnel and CFD techniques and their accuracy for wind comfort assessment (2016). https://doi.org/10.1016/j.buildenv.2016.02.004
+- Evaluating windcatchers in UAE heritage architecture: A pathway to zero-energy cooling solutions (2024). https://doi.org/10.1016/j.asej.2024.102936
+- Numerical investigation of evaporative cooling strategies on the aero-thermal performance of courtyard buildings in hot-dry climates (2024). https://doi.org/10.1016/j.buildenv.2024.111588
+- Effects of sea-breeze natural ventilation on thermal comfort in low-rise buildings with diverse atrium roof shapes in BWh regions (2022). https://doi.org/10.1016/j.csite.2022.102638
+- Numerical Investigation of the Influence of Vegetation on the Aero-Thermal Performance of Buildings with Courtyards in Hot Climates (2021). https://doi.org/10.3390/en14175388
+- Computational fluid dynamics simulation of tree effects on pedestrian wind comfort in an urban area (2020). https://doi.org/10.1016/j.scs.2020.102086
+- Interaction Between Wind and Buoyancy Effects in Natural Ventilation of Buildings (2010). https://doi.org/10.2174/1874836801004010134
+- Assessing Wind Comfort in Urban Planning (2010). https://doi.org/10.1068/b35154
+- Improving Natural Ventilation Multi-Story Buildings within Hot and Dry Climates: A CFD Study of Windcatcher Performance (2024). https://doi.org/10.13189/cea.2024.120225
+- Sensitivity of urban morphology and the number of CFD simulated wind directions on pedestrian wind comfort and safety assessments (2024). https://doi.org/10.1016/j.buildenv.2024.111310
+- CFD Analysis of Tensile Conical Membrane Structures as Microclimate Modifiers in Hot Arid Regions (2014). https://doi.org/10.13189/cea.2014.020204
+- Numerical study of buoyancy-driven natural ventilation in a simple three-storey atrium building (2012). https://doi.org/10.1016/j.ijsbe.2013.07.001
+- Pedestrian-Level Urban Wind Flow Enhancement with Wind Catchers (2017). https://doi.org/10.3390/atmos8090159
+- Shape Effects on Aerodynamic and Pedestrian-level Wind Characteristics and Optimization for Tall and Super-Tall Building Design (2019). https://doi.org/10.21022/ijhrb.2019.8.4.235
+- CFD and site analysis for optimizing indoor air quality in sustainable social housing via windcatcher integration (2026). https://doi.org/10.1038/s41598-026-39870-0
+- CFD Simulation on Ventilation of an Indoor Atrium Space (2020). https://doi.org/10.37934/cfdl.12.5.5259
+- Effect of urban geometry on pedestrian-level wind velocity (2013). https://doi.org/10.1080/00038628.2013.835709
+- NDM-530: AERODYNAMIC OPTIMIZATION TO REDUCE WIND LOADS ON TALL BUILDINGS (2016). https://ir.lib.uwo.ca/cgi/viewcontent.cgi?article=1076&context=csce2016
+- Improvement Of Ventilation And Thermal Comfort Using The Atrium Design For Traditional Folk Houses-Fujian Earthen Building (2017). https://doi.org/10.5281/zenodo.1130180
+- Wind-comfort assessment in cities undergoing densification with high-rise buildings remediated by urban trees (2024). https://doi.org/10.1016/j.jweia.2024.105721
+- Wind-Induced Aerodynamic Effects on Set-Back Tall Buildings Using LES (2024). https://doi.org/10.3390/buildings14051252
+- Reinventing the Windcatcher for Sustainable Saudi Homes: Transforming Urban Setbacks Into Passive Cooling Spaces (2025). https://doi.org/10.1155/ina/9094416
+- Enhancing Natural Ventilation in Buildings: The Integrative Role of Wind Catchers and Atriums, Insights from Ancient Mesopotamian Architectural Elements (2025). https://doi.org/10.70516/778an593
+- Impact of super high-rise buildings on wind comfort and safety of pedestrian wind environment: A case study in Shanghai, China (2025). https://doi.org/10.1016/j.csite.2025.106197
+- Windcatcher design for natural cooling of domed mosque buildings (2026). https://doi.org/10.54966/jreen.v29i2.1787
+- The effect of the physical characteristics of atriums on the natural ventilation of buildings (2024). https://doi.org/10.54203/jaas.2024.2
+- Assessing Pedestrian Comfort in Dense Urban Areas Using CFD Simulations: A Study on Wind Angle and Building Height Variations (2025). https://doi.org/10.3390/fluids10090233
+- Multi-objective aerodynamic optimization of the exterior shape of tall buildings with trilateral cross-section (2022). https://doi.org/10.22075/jrce.2021.23611.1515
+
+## Энергия, комфорт и солнце (41)
+
+- Thermal performance of atria: An overview of natural ventilation effective designs (2014). https://doi.org/10.1016/j.rser.2014.02.035
+- Developing a method and simulation model for evaluating the overall energy performance of a ventilated semi‐transparent photovoltaic double‐skin facade (2015). https://doi.org/10.1002/pip.2727
+- Daylight Design of Office Buildings: Optimisation of External Solar Shadings by Using Combined Simulation Methods (2015). https://doi.org/10.3390/buildings5020560
+- Irradiation Analysis of Tensile Membrane Structures for Building-Integrated Photovoltaics (2023). https://doi.org/10.3390/en16165945
+- The Use of Double-Skin Façades to Improve the Energy Consumption of High-Rise Office Buildings in a Mediterranean Climate (Csa) (2022). https://doi.org/10.3390/su14106004
+- Adaptive biomimetic facades: Enhancing energy efficiency of highly glazed buildings (2019). https://doi.org/10.1016/j.foar.2019.06.001
+- Implementing natural ventilation and daylighting strategies for thermal comfort and energy efficiency in office buildings in Burkina Faso (2023). https://doi.org/10.1016/j.egyr.2023.02.017
+- Global technological advancement and challenges of glazed window, facade system and vertical greenery-based energy savings in buildings: A comprehensive review (2021). https://doi.org/10.1016/j.enbenv.2021.11.003
+- Post-occupancy evaluation in residential buildings: A systematic literature review of current practices in the EU (2023). https://doi.org/10.1016/j.buildenv.2023.110307
+- Optimizing Windcatcher Designs for Effective Passive Cooling Strategies in Vienna’s Urban Environment (2024). https://doi.org/10.3390/buildings14030765
+- Assessment of Seasonal Energy Efficiency Strategies of a Double Skin Façade in a Monsoon Climate Region (2013). https://doi.org/10.3390/en6094352
+- Biomimetic Kinetic Shading Facade Inspired by Tree Morphology for Improving Occupant’s Daylight Performance (2021). https://doi.org/10.15627/jd.2021.5
+- Applying a parametric design approach for optimizing daylighting and visual comfort in office buildings (2021). https://doi.org/10.1016/j.asej.2021.02.014
+- Innovative Approaches to Windcatcher Design: A Review on Balancing Tradition Sustainability and Modern Technologies for Enhanced Performance (2024). https://doi.org/10.3390/en17225770
+- Use of double skin façade with building integrated solar systems for an energy renovation of an existing building in Limassol, Cyprus: Energy performance analysis (2022). https://doi.org/10.1016/j.egyr.2022.11.088
+- Energy and Daylighting Performance of Kinetic Building-Integrated Photovoltaics (BIPV) Façade (2024). https://doi.org/10.3390/su16229739
+- Examining the Impact of Daylighting and the Corresponding Lighting Controls to the Users of Office Buildings (2020). https://doi.org/10.3390/en13154024
+- Impact of Green Roof and Orientation on the Energy Performance of Buildings: A Case Study from Saudi Arabia (2017). https://doi.org/10.3390/su9040640
+- A Review of Comprehensive Post-Occupancy Evaluation Feedback on Occupant-Centric Thermal Comfort and Building Energy Efficiency (2024). https://doi.org/10.3390/buildings14092892
+- Simulating the Thermal Efficiency of Courtyard Houses: New Architectural Insights from the Warm and Humid Climate of Tiruchirappalli City, India (2025). https://doi.org/10.3390/architecture5020021
+- Natural Ventilation for Cooling Energy Saving: Typical Case of Public Building Design Optimization in Guangzhou, China (2024). https://doi.org/10.3390/app14020610
+- The role of double-skin facade configurations in optimizing building energy performance in Erbil city (2023). https://doi.org/10.1038/s41598-023-35555-0
+- The Thermal Performance of Residential Building Integrated with Adaptive Kinetic Shading System (2016). http://www.rericjournal.ait.ac.th/index.php/reric/article/download/1452/477
+- Solar radiation-based method for early design stages to balance daylight and thermal comfort in office buildings (2023). https://doi.org/10.1016/j.foar.2023.07.001
+- Optimizing energy-efficient building renovation: Integrating double-skin façades with solar systems in the Mediterranean landscape (2024). https://doi.org/10.1016/j.egyr.2024.08.032
+- Reinforcement Learning-Enabled Adaptive Control for Climate-Responsive Kinetic Building Facades (2025). https://doi.org/10.3390/buildings15162977
+- Investigating Daylight Quality In Malaysian Government Office Buildings Through Daylight Factor And Surface Luminance (2011). https://doi.org/10.5281/zenodo.1062581
+- Modelling and validation of a single-storey flexible double-skin façade system with a building energy simulation tool (2022). https://doi.org/10.1016/j.buildenv.2022.109704
+- Optimizing the Shading Device Configuration of Kinetic Façades through Daylighting Performance Assessment (2024). https://doi.org/10.3390/buildings14041038
+- Parametric Approach for Multi-Objective Optimization for Daylighting and Energy Consumption in Early Stage Design of Office Tower in New Administrative Capital City of Egypt (2019). https://doi.org/10.21625/archive.v3i1.426
+- Designing a passive-cooling, sustainable windcatcher in hot, dry area (2021). https://doi.org/10.21533/pen.v9.i3.885
+- A parametric study of the energy performance of double-skin façades in climatic conditions of Crete, Greece (2013). https://doi.org/10.1093/ijlct/cts078
+- BRIEF OVERVIEW OF CLIMATE RESPONSIVE FACADES & ITS KINETIC APPLICATIONS (2021). https://doi.org/10.21608/erj.2021.193461
+- Impact of Window Design on Dynamic Daylight Performance in an Office Building in Iran (2023). https://doi.org/10.15627/jd.2023.3
+- Simulation and experimental verification of energy saving effect of passive preheating natural ventilation double skin façade (2020). https://doi.org/10.1177/0144598720956288
+- ADVANCED OPTICAL MATERIALS FOR DAYLIGHTING IN OFFICE BUILDINGS (1985). https://escholarship.org/content/qt2c6935qp/qt2c6935qp.pdf?t=p0t1ew
+- Post-occupancy evaluation for enhancing building performance and automation deployment (2023). https://doi.org/10.1016/j.jobe.2023.107388
+- Multi-Objective Pareto Optimization of Tensile Membrane Architecture for Energy Harvesting (2020). https://doi.org/10.3390/app10186231
+- The development of simple calculation model for energy performance of double skin façades (2012). https://doi.org/10.2298/tsci120201076a
+- Optimization of Envelope Heat Gain and Interior Daylight Illuminance in Building Facade Design Under Reflectance Limitations: A Case Study of Office Buildings in Thailand (2023). https://doi.org/10.54028/nj202322317
+- Association between Building Characteristics and Indoor Environmental Quality through Post-Occupancy Evaluation (2021). https://doi.org/10.3390/en14061659
+
+## Город, дворы и вода (68)
+
+- Design as Research in Landscape Architecture (2019). https://doi.org/10.3368/lj.38.1-2.87
+- Research on the influence of courtyard space layout on building microclimate and its optimal design (2023). https://doi.org/10.1016/j.enbuild.2023.113035
+- Plant selection for green roofs and their impact on carbon sequestration and the building carbon footprint (2021). https://doi.org/10.1016/j.envc.2021.100119
+- Vertical Greenery Systems (VGS) for energy saving in buildings: A review (2014). https://doi.org/10.1016/j.rser.2014.07.055
+- Urban pluvial flooding and stormwater management: A contemporary review of China’s challenges and “sponge cities” strategy (2017). https://doi.org/10.1016/j.envsci.2017.11.016
+- In-between spaces and social interaction: a morphological analysis of Izmir using space syntax (2015). https://doi.org/10.1007/s10901-015-9442-9
+- A Review of Psychological Literature on the Health and Wellbeing Benefits of Biophilic Design (2015). https://doi.org/10.3390/buildings5030948
+- Social infrastructure and the public life of cities: Studying urban sociality and public spaces (2019). https://doi.org/10.1111/gec3.12444
+- Comparative precedents on the study of urban morphology (2009). http://www.sss7.org/Proceedings/03%20Spatial%20Analysis%20and%20Architectural%20Theory/S103_Sima_Zhang.pdf
+- Simulation of the Energy Performance of a Building with Green Roofs and Green Walls in a Tropical Climate (2023). https://doi.org/10.3390/su15032006
+- Addressing Challenges of Urban Water Management in Chinese Sponge Cities via Nature-Based Solutions (2020). https://doi.org/10.3390/w12102788
+- The Application of Space Syntax to Enhance Sociability in Public Urban Spaces: A Systematic Review (2024). https://doi.org/10.3390/ijgi13070227
+- A Proposed Architectural Spatial Legibility Framework for Age-Friendly Wayfinding in Two Malaysian Traditional Marketplaces (2026). https://doi.org/10.3390/buildings16245115
+- Biophilic Design for Restorative University Learning Environments: A Critical Review of Literature and Design Recommendations (2020). https://doi.org/10.3390/su12177064
+- Understanding the Relationship between Urban Public Space and Social Cohesion: A Systematic Review (2024). https://doi.org/10.1007/s42413-024-00204-5
+- Heat-Mitigation Strategies to Improve Pedestrian Thermal Comfort in Urban Environments: A Review (2020). https://doi.org/10.3390/su122310000
+- Performance of Blue-Green Roofs in Cold Climates: A Scoping Review (2018). https://doi.org/10.3390/buildings8040055
+- The impact of vertical greenery system on building thermal performance in tropical climates (2021). https://doi.org/10.1016/j.jobe.2021.103429
+- A planning-support tool for spatial suitability assessment of green urban stormwater infrastructure (2019). https://doi.org/10.1016/j.scitotenv.2019.06.051
+- Using space syntax analysis in detecting privacy: a comparative study of traditional and modern house layouts in Erbil city, Iraq (2010). https://doi.org/10.5539/ass.v6n8p157
+- Universal Design and Wayfinding in Art Galleries Evaluating Spatial Legibility and Visitor Experience (2026). https://doi.org/10.64488/kwmij.v2i2.60
+- Art spaces, public space, and the link to community development (2009). https://doi.org/10.1093/cdj/bsp018
+- Improving School Transition Spaces Microclimate to Make Them Liveable in Warm Climates (2020). https://doi.org/10.3390/app10217648
+- Evaluating the Impact of Vertical Greenery System on Cooling Effect on High Rise Buildings and Surroundings: A Review (2011). https://doi.org/10.21776/ub.ruas.2011.009.02.1
+- Urban stormwater management for sustainable and resilient measures and practices: a review (2022). https://doi.org/10.2166/wst.2022.017
+- Study on Courtyard Residence and Cultural Sustainability: Reading Chinese Traditional Siheyuan through Space Syntax (2019). https://doi.org/10.3390/su11061582
+- Biophilic Design Applications: Putting Theory and Patterns into Built Environment Practice (2017). https://doi.org/10.18502/keg.v2i2.596
+- Robots in public spaces: implications for policy design (2021). https://doi.org/10.1080/25741292.2021.1905342
+- Precedent Analysis in Landscape Architecture: In Search of an Analytical Framework (2011). https://doi.org/10.5281/zenodo.22284198
+- Hydrological Performance of Green Roofs at Building and City Scales under Mediterranean Conditions (2018). https://doi.org/10.3390/su10093105
+- Vertical Greenery System (VGS) Renovation for Sustainable Arcade-Housing: Building Energy Efficiency Analysis Based on Digital Twin (2023). https://doi.org/10.3390/su15032310
+- Assessment on the Effectiveness of Urban Stormwater Management (2020). https://doi.org/10.3390/w13010004
+- Socio-spatial vulnerability assessment of heritage buildings through using space syntax (2022). https://doi.org/10.1016/j.heliyon.2022.e09133
+- Design Recommendations for Wayfinding in Sports Academies (2026). https://doi.org/10.56201/ijemt.vol.12.no5.2026.pg176.180
+- Impact of Courtyard Microclimate on Building Thermal Performance Under Hot Weather Conditions: A Review (2025). https://doi.org/10.3390/en18205433
+- Comparison of thermal performance between green roofs and conventional roofs (2020). https://doi.org/10.1016/j.csite.2020.100697
+- Sustainable Design of Vertical Greenery Systems: A Comprehensive Framework (2024). https://doi.org/10.3390/su16083249
+- Are sponge cities the solution to China's growing urban flooding problems? (2022). https://doi.org/10.1002/wat2.1613
+- Visibility of nature-connectedness in school buildings: An analytical study using biophilic parameters, space syntax, and space/nature syntax (2022). https://doi.org/10.1016/j.asej.2022.101973
+- Biophilic Design: How to enhance physical and psychological health and wellbeing in our built environments (2020). https://doi.org/10.13135/2384-8677/3829
+- Research on the Optimal Design of Community Public Space from the Perspective of Social Capital (2023). https://doi.org/10.3390/su15129767
+- Designing Climate-Adaptive Buildings: Impact of Courtyard Geometry on Microclimates in Hot, Dry Environments (2024). https://doi.org/10.28991/cej-2024-010-08-017
+- Comprehensive Assessment of the Impact of Green Roofs and Walls on Building Energy Performance: A Scientific Review (2024). https://doi.org/10.3390/en17205160
+- Vertical Greenery as Natural Tool for Improving Energy Efficiency of Buildings (2022). https://doi.org/10.3390/horticulturae8060526
+- An integrated framework to select resilient and sustainable sponge city design schemes for robust decision making (2020). https://doi.org/10.1016/j.ecolind.2020.106810
+- Application of Parametric Design in the Optimization of Traditional Landscape Architecture (2023). https://doi.org/10.3390/pr11020639
+- Promoting spatial cognition in hospital buildings using space syntax analyses (2022). https://doi.org/10.1186/s44147-022-00153-w
+- Potential risks and beneficial impacts of using indoor plants in the biophilic design of healthcare facilities: A scoping review (2023). https://doi.org/10.1016/j.buildenv.2023.110057
+- Introducing body-language methods into urban design to research the social and interactional potential of public space (2018). https://doi.org/10.1080/13574809.2018.1537712
+- Microclimate modeling of urban residential courtyard geometry and outdoor thermal comfort in a mediterranean climate using multiple machine-learning approaches (2026). https://doi.org/10.1016/j.csite.2026.107916
+- The thermal performance of a green roof on a highly insulated building in a sub-arctic climate (2021). https://doi.org/10.1016/j.enbuild.2021.110961
+- Green architecture: Conceptualizing vertical greenery in urban design (2024). https://doi.org/10.51594/estj.v5i5.1114
+- A review of the progress in Chinese Sponge City programme: challenges and opportunities for urban stormwater management (2021). https://doi.org/10.2166/ws.2021.327
+- Statics of space syntax: Analysis of daylighting (2019). https://doi.org/10.1016/j.foar.2019.05.004
+- Urban culture as a challenge of enhancing social interaction in public spaces (2024). https://doi.org/10.1007/s44327-024-00030-6
+- Simulation of subtropical courtyard microclimate evolution and optimization algorithm for landscape design based on multi-source remote sensing data fusion (2026). https://doi.org/10.1038/s41598-026-78682-0
+- Effects of Extensive Green Roofs on Energy Performance of School Buildings in Four North American Climates (2019). https://doi.org/10.3390/w12010006
+- Effects of a Vertical Green Façade on the Thermal Performance and Cooling Demand (2019). https://doi.org/10.7480/jfde.2019.2.3819
+- The Effect of Sponge City Construction for Reducing Directly Connected Impervious Areas on Hydrological Responses at the Urban Catchment Scale (2020). https://doi.org/10.3390/w12041163
+- Quantitative Estimation of the Internal Spatio–Temporal Characteristics of Ancient Temple Heritage Space with Space Syntax Models: A Case Study of Daming Temple (2023). https://doi.org/10.3390/buildings13051345
+- Social interaction in public space: A meta-narrative review (2026). https://doi.org/10.1016/j.jenvp.2026.103080
+- Impact of Landscape Elements on Microclimate in Urban Courtyard of Dhaka (2023). https://doi.org/10.5281/zenodo.7869719
+- Dynamic Simulation of the Green Roofs Impact on Building Energy Performance, Case Study of Antananarivo, Madagascar (2015). https://doi.org/10.3390/buildings5020497
+- IMPLEMENTING VERTICAL GREENERY ON OFFICE FAÇADE OPENING TO IMPROVE INDOOR LIGHT QUALITY (2022). https://doi.org/10.9744/dimensi.49.1.43-52
+- Stormwater Management Modeling in “Sponge City” Construction: Current State and Future Directions (2022). https://doi.org/10.3389/fenvs.2021.816093
+- Research on the Cultural Tracing of the Patriarchal Clan System of Traditional Buildings in the Eastern Zhejiang Province, China, Based on Space Syntax: The Case Study of Huzhai in Shaoxing (2022). https://doi.org/10.3390/su14127247
+- Impact of wireless networking technology on social interaction in Cairo’s public spaces (2024). https://doi.org/10.1016/j.asej.2024.103114
+- Architectural Strategies for Wayfinding and Circulation in Multiplex and Entertainment Centres: Evidence from A Nigerian Case and International Precedents (2026). https://doi.org/10.56201/ijemt.vol.12.no1.2026.pg123.130
+
+## Материалы, углерод и сборка (76)
+
+- Eggshell: Ultra-Thin Three-Dimensional Printed Formwork for Concrete Structures (2020). https://doi.org/10.1089/3dp.2019.0197
+- A Review of the Performance and Benefits of Mass Timber as an Alternative to Concrete and Steel for Improving the Sustainability of Structures (2022). https://doi.org/10.3390/su14095570
+- Experimental Exploration of Metal Cable as Reinforcement in 3D Printed Concrete (2017). https://doi.org/10.3390/ma10111314
+- Circular economy strategies for adaptive reuse of cultural heritage buildings to reduce environmental impacts (2019). https://doi.org/10.1016/j.resconrec.2019.104507
+- Flectofold—a biomimetic compliant shading device for complex free form facades (2017). https://doi.org/10.1088/1361-665x/aa9c2f
+- Estimation and Minimization of Embodied Carbon of Buildings: A Review (2017). https://doi.org/10.3390/buildings7010005
+- Strategies for Applying the Circular Economy to Prefabricated Buildings (2018). https://doi.org/10.3390/buildings8090125
+- Integrating modular and prefabricated construction techniques in affordable housing: Architectural design considerations and benefits (2024). https://doi.org/10.57219/crrst.2024.2.1.0030
+- Building information modelling (BIM): now and beyond (2015). https://doi.org/10.5130/ajceb.v12i4.3032
+- Making feedback and post-occupancy evaluation routine 2: Soft landings – involving design and building teams in improving performance (2005). https://doi.org/10.1080/09613210500162008
+- Mass timber – the emergence of a modern construction material (2017). https://doi.org/10.1080/24705314.2017.1354156
+- 3D Printed Formwork for Concrete: State-of-the-Art, Opportunities, Challenges, and Applications (2022). https://doi.org/10.1089/3dp.2021.0024
+- A Conceptual Framework for Estimating Building Embodied Carbon Based on Digital Twin Technology and Life Cycle Assessment (2021). https://doi.org/10.3390/su132413875
+- Disassembly and deconstruction analytics system (D-DAS) for construction in a circular economy (2019). https://doi.org/10.1016/j.jclepro.2019.03.172
+- Bibliometric Review of Prefabricated and Modular Timber Construction from 1990 to 2023: Evolution, Trends, and Current Challenges (2024). https://doi.org/10.3390/su16052134
+- Critical success factors for implementing building information modelling (BIM): A longitudinal review (2018). https://doi.org/10.1016/j.autcon.2018.03.010
+- Inclusion, diversity, equity and accessibility in the built environment: A study of architectural design practice (2021). https://doi.org/10.1016/j.buildenv.2021.108352
+- Comparative Life-Cycle Assessment of a High-Rise Mass Timber Building with an Equivalent Reinforced Concrete Alternative Using the Athena Impact Estimator for Buildings (2020). https://doi.org/10.3390/su12114708
+- Sustainable and Renewable Bio-Based Natural Fibres and Its Application for 3D Printed Concrete: A Review (2020). https://doi.org/10.3390/su122410485
+- Life Cycle Assessment of Embodied Carbon in Buildings: Background, Approaches and Advancements (2022). https://doi.org/10.3390/buildings12111944
+- Life cycle assessment of a Danish office building designed for disassembly (2018). https://doi.org/10.1080/09613218.2018.1517458
+- Optimization of Prefabricated Components in Housing Modular Construction (2020). https://doi.org/10.3390/su122410269
+- Collaboration and Risk in Building Information Modelling (BIM): A Systematic Literature Review (2022). https://doi.org/10.3390/buildings12050571
+- Applying the benefits of biophilic theory to hospital design (2018). https://doi.org/10.1186/s40410-018-0077-5
+- Comparative life-cycle assessment of a mass timber building and concrete alternative (2020). https://doi.org/10.22382/wfs-2020-019
+- The incorporation of recycled brick aggregate in 3D printed concrete (2022). https://doi.org/10.1016/j.clema.2022.100090
+- Life Cycle Assessment of Embodied Carbon and Strategies for Decarbonization of a High-Rise Residential Building (2022). https://doi.org/10.3390/buildings12081203
+- Design for adaptability, disassembly and reuse – A review of reversible timber connection systems (2023). https://doi.org/10.1016/j.conbuildmat.2023.132823
+- Prefabricated and Modularized Residential Construction: A Review of Present Status, Opportunities, and Future Challenges (2025). https://doi.org/10.3390/buildings15162889
+- MatAIRials: Isotropic Inflatable Metamaterials for Freeform Surface Design (2025). https://doi.org/10.1111/cgf.70190
+- Building information modelling: Protocols for collaborative design processes (2014). https://doi.org/10.25405/ncl.34454004
+- DURABILITY OF MASS TIMBER STRUCTURES: A REVIEW OF THE BIOLOGICAL RISKS (2018). https://doi.org/10.22382/wfs-2018-045
+- A review of concrete 3D printed structural members (2023). https://doi.org/10.3389/fbuil.2022.1034020
+- The Role of Embodied Carbon Databases in the Accuracy of Life Cycle Assessment (LCA) Calculations for the Embodied Carbon of Buildings (2021). https://doi.org/10.3390/su13147988
+- Developing Buildings’ Life Cycle Assessment in Circular Economy-Comparing methods for assessing carbon footprint of reusable components (2021). https://doi.org/10.1016/j.scs.2021.103499
+- Building information modeling in construction conflict management (2017). https://doi.org/10.1177/1847979017746257
+- A systematic review of the impact of therapeutical biophilic design on health and wellbeing of patients and care providers in healthcare services settings (2024). https://doi.org/10.3389/fbuil.2024.1467692
+- The Inclusion, Diversity, Equity and Accessibility audit. A post-occupancy evaluation method to help design the buildings of tomorrow (2022). https://doi.org/10.1016/j.buildenv.2022.109058
+- The State of Stroke Rehabilitation Design in Australia: A Multi-Scalar Systematic Architecture Precedent Review (2024). https://doi.org/10.3390/buildings14123968
+- Environmental Life-Cycle Assessment and Life-Cycle Cost Analysis of a High-Rise Mass Timber Building: A Case Study in Pacific Northwestern United States (2021). https://doi.org/10.3390/su13147831
+- Numerical Study of Fire and Energy Performance of Innovative Light-Weight 3D Printed Concrete Wall Configurations in Modular Building System (2021). https://doi.org/10.3390/su13042314
+- Considering embodied CO2 emissions and carbon compensation cost in life cycle cost optimization of carbon-neutral building energy systems (2023). https://doi.org/10.1016/j.eiar.2023.107100
+- Design for Adaptability (DfA)—Frameworks and Assessment Models for Enhanced Circularity in Buildings (2022). https://doi.org/10.3390/asi5010024
+- Achieving Housing Affordability in the U.S. through Sustained Use of AI and Robotic Process Automation for Prefabricated Modular Construction (2024). https://doi.org/10.62154/53t99n63
+- Using building information model (BIM) devices to improve information flow and collaboration on construction sites (2017). https://nva.sikt.no/registration/0198cc82c2d8-1eab7a1f-c4d4-4afe-a0d7-c10539449d92
+- Comparative LCAs of Conventional and Mass Timber Buildings in Regions with Potential for Mass Timber Penetration (2021). https://doi.org/10.3390/su132413987
+- State-of-the-art of mechanical properties of 3D printed concrete (2024). https://doi.org/10.1016/j.cscm.2024.e03847
+- Systematic review of embodied carbon assessment and reduction in building life cycles (2024). https://doi.org/10.6028/nist.sp.1324
+- Understanding the global warming potential of circular design strategies: Life cycle assessment of a design-for-disassembly building (2023). https://doi.org/10.1016/j.spc.2023.03.001
+- Façade systems for industrialised prefabricated prefinished modular construction (2025). https://doi.org/10.1016/j.autcon.2025.106269
+- Expanding uses of building information modeling in life-cycle construction projects (2012). https://doi.org/10.3233/wor-2012-0144-114
+- OPERATIONALISING CONCEPTS OF DIGITAL TWINS ON DIFFERENT MATURITY LEVELS (FOETAL, CHILD, ADULT) FOR THE ARCHITECTURAL DESIGN PROCESS (2023). https://doi.org/10.1017/pds.2023.283
+- Computational Optimization of 3D-Printed Concrete Walls for Improved Building Thermal Performance (2022). https://doi.org/10.3390/buildings12122267
+- A Building Information Modeling-Based Life Cycle Assessment of the Embodied Carbon and Environmental Impacts of High-Rise Building Structures: A Case Study (2024). https://doi.org/10.3390/su16020569
+- Design for Deconstruction and Disassembly: Barriers, Opportunities, and Practices in Developing Economies of Central Asia (2022). https://doi.org/10.1016/j.procir.2022.02.148
+- Experimental Study on the Fire Performance of Tubular Steel Columns with Membrane Protections for Prefabricated and Modular Steel Construction (2018). https://doi.org/10.3390/ma11030437
+- Information delivery manuals to integrate building product information into design (2011). https://orbit.dtu.dk/files/97169742/INFORMATION_DELIVERY_MANUALS.pdf
+- A Lifecycle Assessment of a Low-Energy Mass-Timber Building and Mainstream Concrete Alternative in Central Chile (2022). https://doi.org/10.3390/su14031249
+- Thermal performance and life cycle analysis of 3D printed concrete wall building (2024). https://doi.org/10.1016/j.enbuild.2024.114604
+- Thermal performance and comfort of vernacular earthen buildings in Egypt and Portugal (2017). https://doi.org/10.1201/9781315267739-16
+- Kinetic module in bimetal: A biomimetic approach adapting the kinetic behavior of bimetal for adaptive Façades (2024). https://doi.org/10.1016/j.matdes.2024.112807
+- A Building Life-Cycle Embodied Performance Index—The Relationship between Embodied Energy, Embodied Carbon and Environmental Impact (2020). https://doi.org/10.3390/en13081905
+- A review of disassembly systems for circular product design (2025). https://doi.org/10.1016/j.jclepro.2025.145459
+- Towards Dynamic Vertical Urbanism: A novel conceptual approach to develop vertical city using construction robotics, open building principles, and prefabricated modular construction (2020). https://doi.org/10.29173/ijic208
+- 3D MODEL-BASED COLLABORATION IN DESIGN DEVELOPMENT AND CONSTRUCTION OF COMPLEX SHAPED BUILDINGS (2008). https://www.itcon.org/papers/2008_19.content.00049.pdf
+- Human-centred health-care environments: a new framework for biophilic design (2023). https://doi.org/10.3389/fmedt.2023.1219897
+- Automated fabrication of single-curved carbon textile-reinforced concrete shells using extrusion-based printing (2025). https://doi.org/10.1016/j.dibe.2025.100721
+- Fire Safety of Mass timber Buildings with CLT in USA (2018). https://doi.org/10.22382/wfs-2018-042
+- Building a Greener Future: Advancing Concrete Production Sustainability and the Thermal Properties of 3D-Printed Mortars (2024). https://doi.org/10.3390/buildings14051323
+- Characterization of Traditional Coatings in Earthen Vernacular Architecture in the Limarí Valley: Their Role in the Conservation of Built Heritage in Chile (2022). https://doi.org/10.51303/jtbau.vi3.612
+- Towards net zero carbon buildings: Accounting the building embodied carbon and life cycle-based policy design for Greater Bay Area, China (2023). https://doi.org/10.1016/j.gsf.2023.101760
+- Methods to Account for Design for Disassembly: Status of the Building Sector (2023). https://doi.org/10.3390/buildings13041012
+- Modular and Prefabricated Construction: Assessing Productivity Gains and Sustainability Outcomes in Urban Housing Projects (2025). https://doi.org/10.9734/jsrr/2025/v31i113665
+- Reconceptualizing object construction: the dynamics of Building Information Modelling in construction design (2016). https://doi.org/10.1111/isj.12125
+- The impact of biophilic design in Maggie’s Centres: A meta-synthesis analysis (2022). https://doi.org/10.1016/j.foar.2022.06.013
+- Differences between 3D printed concrete and 3D printing reinforced concrete technologies: a review (2025). https://doi.org/10.3389/fbuil.2024.1450628
+
+## Пожар и движение людей (15)
+
+- EVALUATING SPATIAL LEGIBILITY AND WAYFINDING EFFICIENCY IN LAGOS HEALTHCARE FACILITIES: A MULTI-METHOD ARCHITECTURAL ASSESSMENT (2026). https://doi.org/10.70382/mejedir.v13i4.095
+- Fire evacuation in high-rise buildings: a review of human behaviour and modelling research (2013). https://doi.org/10.1186/2193-0414-2-7
+- Neuroarchitecture: How the Perception of Our Surroundings Impacts the Brain (2024). https://doi.org/10.3390/biology13040220
+- Study on Evacuation Strategy of Commercial High-Rise Building under Fire Based on FDS and Pathfinder (2024). https://doi.org/10.32604/cmes.2023.030023
+- Natural ventilation of residential building Atrium under fire scenario (2021). https://doi.org/10.1016/j.csite.2021.101041
+- Performance-based Fire Safety Evacuation in High-rise Building Flats in Indonesia – A Case Study in Bandung (2014). https://doi.org/10.1016/j.proenv.2014.03.016
+- A model for integrating wayfinding design into the architectural environment of a university (2026). https://doi.org/10.47055/19904126_2026_2(94)_23
+- Fire Evacuation for People with Functional Disabilities in High-Rise Buildings: A Scoping Review (2025). https://doi.org/10.3390/buildings15040634
+- A Review on Fire Safety Engineering: Key Issues for High-Rise Buildings (2018). https://doi.org/10.21022/ijhrb.2018.7.4.265
+- Simulation Study on Fire Product Movement Law and Evacuation in a University High-Rise Teaching Building (2023). https://doi.org/10.3390/app131810532
+- A Scientometric Research on Applications and Advances of Fire Safety Evacuation in Buildings (2023). https://doi.org/10.3390/fire6030083
+- Review of fire experiments in mass timber compartments: Current understanding, limitations, and research gaps (2022). https://doi.org/10.1002/fam.3121
+- Toward evidence-based neuroarchitecture: a systematic mapping and framework for immersive spatial cognition (2026). https://doi.org/10.3389/fpsyg.2026.1919278
+- Occupants’ Perspectives of the Use of Smartphones during Fire Evacuation from High-Rise Residential Buildings (2022). https://doi.org/10.3390/app12115298
+- Fire Evacuation of Elderly in High-Rise Residential Buildings in India (2022). https://doi.org/10.2478/cee-2022-0024
+
+## Люди, здоровье и доступность (23)
+
+- Designing for human wellbeing: The integration of neuroarchitecture in design – A systematic review (2023). https://doi.org/10.1016/j.asej.2022.102102
+- Investigation of auditory distance perception and preferences in concert halls by using virtual acoustics (2015). https://doi.org/10.1121/1.4935388
+- Designing Collective Access: A Feminist Disability Theory of Universal Design (2013). https://doi.org/10.18061/dsq.v33i4.3871
+- Multisensory Design in Educational Environments: The Influence of Architecture in Enhancing the Learning Experience. (2026). https://doi.org/10.56294/la2026299
+- Exploring the contribution of Neuroarchitecture in learning environments design "A review" (2021). https://doi.org/10.21608/ijaeur.2021.215924
+- Physiological responses to concert hall acoustics: Lateral energy versus reproduction level (2026). https://doi.org/10.1051/aacus/2026134
+- Universal Design and the Problem of “Post-Disability” Ideology (2016). https://doi.org/10.1080/17547075.2016.1218714
+- Post Occupancy Evaluation towards Indoor Environment Improvement in Malaysia’s Office Buildings (2009). https://doi.org/10.5539/jsd.v2n1p186
+- Visually Induced Multisensory Perception in Modern vs. Traditional Architecture: A Comparative Virtual simulation study (2026). https://doi.org/10.52113/3/eng/mjet/2026-14-04-/129-141
+- Universal Design: A Step toward Successful Aging (2013). https://doi.org/10.1155/2013/324624
+- (Dis)ability and the experience of accessibility in the urban environment (2015). https://doi.org/10.1016/j.alter.2015.11.003
+- Social Interaction in Public Spaces and Well-Being among Elderly Women: Towards Age-Friendly Urban Environments (2022). https://doi.org/10.3390/ijerph19020746
+- The Usability of Architectural Spaces: Objective and Subjective Qualities of Built Environment as Multidisciplinary Construction (2015). https://doi.org/10.1016/j.promfg.2015.07.919
+- Scoping review of post occupancy evaluation of office buildings with focus on indoor environmental quality and productivity (2024). https://doi.org/10.1016/j.jobe.2024.108911
+- Mindful Space Design: The Rise of Neuroarchitecture (2025). https://doi.org/10.11648/j.ijaaa.20251101.14
+- Evaluating universal design of built environments: an empirical study of stakeholder practice and perceptions (2022). https://doi.org/10.1007/s10901-022-09981-x
+- Post-Occupancy Evaluation Data Support for Planning and Management of Building Maintenance Plans (2016). https://doi.org/10.3390/buildings6040045
+- Post-Occupancy Evaluation of the Biophilic Design in the Workplace for Health and Wellbeing (2022). https://doi.org/10.3390/buildings12040417
+- Universal design: from design philosophy to applied science (2020). https://doi.org/10.17411/jacces.v10i1.249
+- Performance Analysis of Government and Public Buildings via Post Occupancy Evaluation (2009). https://doi.org/10.5539/ass.v4n9p103
+- Neuroarchitecture of aesthetic experience: Investigating brain oscillations for interior spaces with curved boundaries in virtual reality. (2025). https://doi.org/10.1037/aca0000812
+- Exploring Universal Design Principles in the Built Environment: An Empirical Review (2024). https://doi.org/10.62154/ajesre.2024.016.010352
+- Promoting participation through the universal design of built environments: Making it happen (2014). https://doi.org/10.36251/josi77
+
+## Форма, теория и наследие (68)
+
+- Adaptive Reuse Architecture Documentation and Analysis (2017). https://doi.org/10.4172/2168-9717.1000172
+- Architectural form finding in arboreal supporting structure optimisation (2020). https://doi.org/10.1016/j.asej.2020.08.022
+- Vernacular Heritage and Earthen Architecture (2013). https://doi.org/10.1201/b15685
+- Computational design in architecture: Defining parametric, generative, and algorithmic design (2020). https://doi.org/10.1016/j.foar.2019.12.008
+- Paneling architectural freeform surfaces (2010). https://doi.org/10.1145/1778765.1778782
+- Concept evolution in architectural design: an octonary framework (2018). https://doi.org/10.1016/j.foar.2018.01.003
+- Model-based formfinding processes: free forms in structural and architectural design (2000). https://doi.org/10.18419/opus-9
+- Adaptive reuse of heritage buildings; a systematic literature review of success factors (2023). https://doi.org/10.1016/j.habitatint.2023.102926
+- Tradition and Sustainability in Vernacular Architecture of Southeast Morocco (2021). https://doi.org/10.3390/su13020684
+- Creative Design Exploration By Parametric Generative Systems In Architecture (2012). https://doi.org/10.4305/metu.jfa.2012.1.12
+- Case Study of Concrete Surface Design and Construction Method for Freeform Building Based on BIM -Focused on Tri-Bowl, Korea- (2012). https://doi.org/10.5345/jkibc.2012.12.3.347
+- Architectural Multispecies Building Design: Concepts, Challenges, and Design Process (2023). https://doi.org/10.3390/su152115480
+- Computational Precedent-Based Instruction (CPBI): Integrating Precedents and BIM-Based Parametric Modeling in Architectural Design Studio (2025). https://doi.org/10.3390/buildings15081287
+- Adaptive Reuse of Heritage Buildings: From a Literature Review to a Model of Practice (2022). https://doi.org/10.1080/17567505.2022.2058551
+- Literature review on earthen vernacular heritage: contributions to a referential framework (2022). https://doi.org/10.1186/s43238-022-00061-1
+- Innovative Practice of Sustainable Landscape Architecture Education—Parametric-Aided Design and Application (2022). https://doi.org/10.3390/su14084627
+- Marrakesh as a multisensory memory system: Atmosphere, Perception and the Architecture of Felt Space (2026). https://journals.wisethorough.com/index.php/VAS/article/download/1466/954
+- Interactive architectural approach (interactive architecture): An effective and adaptive process for architectural design (2016). https://doi.org/10.1016/j.hbrcj.2015.01.001
+- Re-interpreting the case study approach in architectural research (2024). https://doi.org/10.30822/arteks.v9i1.3195
+- A Participatory Approach for “Circular” Adaptive Reuse of Cultural Heritage. Building a Heritage Community in Salerno, Italy (2021). https://doi.org/10.3390/su13094812
+- Vernacular heritage and earthen architecture : contributions for sustainable development (2014). http://hdl.handle.net/11328/4278
+- Case Analysis and Applicability Review of Parametric Design in Landscape Architectural Design (2021). https://doi.org/10.9715/kila.2021.49.2.001
+- Epistemological implications of neuroarchitecture (2018). https://doi.org/10.5937/saj1802143s
+- MODERN TRENDS IN THE DESIGN OF CONCERT HALLS (2020). https://doi.org/10.33042/2522-1809-2020-1-154-192-198
+- Co-design in the architectural process (2021). https://doi.org/10.1108/arch-06-2020-0105
+- Optimal design criteria for form-finding of double-curved surfaces (2020). https://doi.org/10.1016/j.promfg.2020.02.201
+- Analysis of 19th and 20th Century Conservation Key Theories in Relation to Contemporary Adaptive Reuse of Heritage Buildings (2019). https://doi.org/10.3390/heritage2010061
+- Earthen architectural heritage in the international context: values, threats, conservation principles and strategies (2021). https://doi.org/10.1108/jchmsd-06-2021-0115
+- The Control Of Shape: Origins Of Parametric Design In Architecture In Xenakis, Gehry And Grimshaw (2012). https://doi.org/10.4305/metu.jfa.2012.1.6
+- LYRAISTHESIS: A Relational Architecture for Multisensory Integration in Musical Lyricism (2026). https://doi.org/10.5281/zenodo.24642444
+- Between Objective and Subjective Architectural Experiences: Conceptualizing Refractive Neuroarchitecture Phenomenology (2025). https://doi.org/10.17831/enqarcc.v21i2.1222
+- How Virtual Reality Impacts the Landscape Architecture Design Process during the Phases of Analysis and Concept Development at the Master Planning Scale (2019). https://doi.org/10.14627/537663029
+- Key factors for revitalising heritage buildings through adaptive reuse (2025). https://doi.org/10.5334/bc.495
+- Principles and Sustainable Perspectives in the Preservation of Earthen Architecture from the Past Societies of the Iberian Peninsula (2024). https://doi.org/10.3390/su16125172
+- Construction of windcatcher and necessity of enhancing the traditional windcatcher (2011). https://doi.org/10.5862/mce.24.8
+- A Bibliometric Analysis of Generative Design, Algorithmic Design, and Parametric Design in Architecture (2022). https://doi.org/10.24002/jarina.v1i1.4921
+- Agent-Based Principal Strips Modeling for Freeform Surfaces in Architecture (2024). https://doi.org/10.1007/s00004-024-00765-0
+- Architectural Strategies for Wayfinding and Circulation in Cultural Art Centers: A Design-Based Study of Avbiama, Benin City (2026). https://doi.org/10.56201/ijgem.vol.12.no7.2026.pg24.36
+- MULTISENSORY PERCEPTION IN PHYSICAL AND VIRTUAL EXHIBITION SPACES: A COMPARATIVE FRAMEWORK FOR DESIGN (2026). https://doi.org/10.7456/tojdac.1797648
+- The architectural experience of the Kasbah of Algiers: Insights from le Corbusier’s experience and neuroarchitecture (2021). https://doi.org/10.2298/spat2145067r
+- A Concept Transformation Learning Model for Architectural Design Learning Process (2016). https://doi.org/10.12973/eurasia.2016.1505a
+- The Hanoak House as a Flexible and Adaptable Vernacular Precedent for Modern Architecture (2021). https://doi.org/10.18280/ijsdp.160413
+- Coupling grid topology generation and form-finding for the design of architectural meshes (2024). https://doi.org/10.1016/j.istruc.2024.107119
+- A Proposed Model of Assessing the Adaptive Reuse of Heritage Buildings in Historic Jeddah (2022). https://doi.org/10.3390/buildings12040406
+- The technical and the social: challenges in the conservation of earthen vernacular architecture in a changing world (Jujuy, Argentina) (2021). https://doi.org/10.1186/s43238-021-00034-w
+- Global Minimization of Vertex Height Differences for Freeform Architectural Design (2012). https://doi.org/10.4236/jsea.2012.59077
+- The Design Patterns of Administrative Building: Precedent Studies and Designing Fenggang Administrative Center (2014). http://hdl.handle.net/10125/45625
+- ARCHITECTURAL FORMING BETWEEN FORM MAKING AND FORM FINDING TOWARDS FORM FOLLOWS PARAMETERS (2017). https://doi.org/10.21608/auej.2017.19243
+- Criteria of “Effectiveness” and Related Aspects in Adaptive Reuse Projects of Heritage Buildings (2022). https://doi.org/10.3390/su14031251
+- Strategies for Parametric Design in Architecture (2022). https://doi.org/10.48175/ijarsct-3774
+- A Study on Evaluation Index of the Panelizing Optimization for Architectural Freeform Surfaces (2013). https://doi.org/10.5762/kais.2013.14.7.3528
+- Fire Safety Literacy of Personnel in High-Rise Buildings: A Survey Study (2025). https://doi.org/10.3390/fire8020040
+- Advanced sustainable interior design concept as methodological approach in the process of architectural design (2024). https://doi.org/10.69648/poqs2692
+- A language-driven reverse-engineering tool for the analysis of architectural precedents: A Palladian case study (2021). https://doi.org/10.2298/spat2145021e
+- Quilting Space: Experimental Form-Finding with Knitted Fabrics (2022). https://doi.org/10.1080/20511787.2022.2067385
+- Artificial Intelligence-Powered Computational Strategies in Selecting and Augmenting Data for Early Design of Tall Buildings with Outer Diagrids (2024). https://doi.org/10.3390/buildings14041118
+- The importance of place and authenticity in adaptive reuse of heritage buildings (2020). https://doi.org/10.1108/ijbpa-01-2020-0005
+- Parametric design in architectural education (2019). https://mostwiedzy.pl/pl/publication/download/1/parametric-design-in-architectural-education_42354.pdf
+- Geometric Optimization and Structural Analysis of Cable-Braced Gridshells on Freeform Surfaces (2025). https://doi.org/10.3390/buildings15162816
+- SEARCH FOR ARCHITECTURAL CONCEPTS OF PRILUKY DEVELOPMENT AS A COMPONENT OF THE EDUCATIONAL PROCESS AT THE DEPARTMENT OF ARCHITECTURAL ENVIRONMENT DESIGN IN THE LVIV POLYTECHNIC NATIONAL UNIVERSITY (2022). https://doi.org/10.23939/sa2022.01.021
+- Design by Shape Grammar Precedents as an Experiential Learning Module of Residential Architecture of Amman City (2020). https://doi.org/10.37624/ijert/13.10.2020.2526-2535
+- Fragmenting Techniques through Form Finding Process Towards New Architectural Form (2020). https://doi.org/10.21608/erj.2020.138805
+- Sustainable Adaptive Reuse Strategy Evaluation for Cultural Heritage Buildings (2023). https://doi.org/10.11113/ijbes.v10.n2.1060
+- BIOMIMETIC APPROACH FOR ADAPTIVE, RESPONSIVE AND KINETIC BUILDING FACADES: A BIBLIOMETRIC REVIEW OF EMERGING TRENDS (2024). https://doi.org/10.62476/ndi83567
+- PARAMETRIC ARCHITECTURAL DESIGN BASED ON OPTIMIZATION ALGORITHM (2019). https://doi.org/10.26480/gwk.01.2019.13.17
+- Digital Design Strategies in Curvilinear Glass Architecture (2026). https://doi.org/10.3390/arts15070148
+- Trends of Architectural Design Discussion: Design Process, Cognitive and Concept (2024). https://doi.org/10.37134/jcit.vol14.2.6.2024
+- Adaptive reuse challenges of Jordan’s heritage buildings: a critical review (2024). https://doi.org/10.1080/19463138.2024.2329661

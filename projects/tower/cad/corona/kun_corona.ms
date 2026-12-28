@@ -27,18 +27,20 @@ global kcNames = #()
 global kcMats = #()
 fn kcSwap m = (if classOf m == Multimaterial then (for i = 1 to m.numsubs do (local q = m[i]; if q != undefined do m[i] = kcSwap q); m) else (
   local n = m.name, k = findItem kcNames n; if k == 0 do (append kcNames n; append kcMats (kcMake n m); k = kcNames.count); kcMats[k]))
+fn kcDesc m = (
+  if classOf m == Multimaterial then (local t = (m.numsubs as string) + ": "; for i = 1 to (amin 7 m.numsubs) do t += (m[i] as string) + ", "; t) else (m as string))
 global kcShift = -0.107
 global kcPlateGain = 20.0
 fn kcBuild passes w h = (
   local M1 = units.decodeValue "1.0m"; importFile (kcDir + "kun3.obj") #noPrompt; local g = for o in geometry collect o
   kcLog ("objects " + g.count as string); 
   -- импорт OBJ кладёт модель на бок (x, -z, y): ставим вертикально
-  local lo = 1e9, hi = -1e9; for o in g do (local q = nodeGetBoundingBox o (matrix3 1); lo = amin lo q[1].z; hi = amax hi q[2].z)
+  local lo = 1e9, hi = -1e9; for o in g do (local bb = nodeGetBoundingBox o (matrix3 1); lo = amin lo bb[1].z; hi = amax hi bb[2].z)
   if (hi - lo) < 80 * M1 do for o in g do o.transform = o.transform * (rotateXMatrix -90)
   local mn = [1e9,1e9,1e9], mx = -mn; for o in g do (local a = nodeGetBoundingBox o (matrix3 1); for i = 1 to 3 do (mn[i] = amin mn[i] a[1][i]; mx[i] = amax mx[i] a[2][i])); kcLog ("box " + (mn as string) + (mx as string))
   -- сетка в метрах: размер по высоте должен быть около 95 м, иначе приводим
   local s = 1.0; if (mx.z - mn.z) < 200 * M1 and (mx.z - mn.z) > 60 * M1 then s = 1.0 else if (mx.z - mn.z) > 60 and (mx.z - mn.z) < 200 then s = M1; if s != 1.0 do for o in g do (scale o [s,s,s]; o.pos *= s); kcLog ("scale " + s as string)
-  for o in g do (if o.material != undefined do o.material = kcSwap o.material; o.wirecolor = color 190 185 175); kcLog ("materials " + kcNames.count as string); for o in g do (local q = o.material; kcLog (o.name + ": " + (if classOf q == Multimaterial then ((q.numsubs as string) + " " + ((for i = 1 to amin 7 q.numsubs collect (q[i] as string)) as string)) else (q as string))))
+  for o in g do (if o.material != undefined do o.material = kcSwap o.material; o.wirecolor = color 190 185 175); kcLog ("materials " + kcNames.count as string); for o in g do kcLog (o.name + ": " + (kcDesc o.material))
   local az = -169.7, el = 10.9, dv = [(cos az) * (cos el), (sin az) * (cos el), sin el], c = [12.891, -60.645, 212.0]
   local tg = targetObject name:"KC_SunT" pos:([0, 0, 210] * M1), sun = CoronaSun name:"KC_Sun" pos:(([0, 0, 210] + dv * 900) * M1); kcSet sun #targeted true; try (sun.target = tg) catch (); sun.dir = dv; kcSet sun #intensity 1.0; kcSet sun #sizeMultiplier 1.5
   local sky = CoronaSky(); kcSet sky #cloudsEnable true; kcSet sky #cloudsAmount 0.35; environmentMap = sky; useEnvironmentMap = true

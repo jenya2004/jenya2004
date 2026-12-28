@@ -49,7 +49,7 @@ fn kunBuild = (
       vs.count = nv; fs.count = nf; ms.count = nf
       for i = 1 to nv do (local t = filterString (readLine f) " "; vs[i] = [t[1] as float, t[2] as float, t[3] as float] * M)
       for i = 1 to nf do (local t = filterString (readLine f) " "; fs[i] = [t[1] as integer, t[2] as integer, t[3] as integer]; ms[i] = t[4] as integer)
-      local o = mesh vertices:vs faces:fs materialIDs:ms name:("KUN_" + h[2]); o.material = mm; o.wirecolor = color 200 205 208; n += 1
+      local o = mesh vertices:vs faces:fs materialIDs:ms name:("KUN_" + h[2]); for i = 1 to nf do setFaceSmoothGroup o i 0; update o; o.material = mm; o.wirecolor = color 200 205 208; n += 1
       if h[2] == "City" or h[2] == "Ground" do o.wirecolor = color 150 145 135
       if not kunBatch and (matchPattern h[2] pattern:"Skin*" or n < 4) do (
         local a = n * 0.55; viewport.setTM (inverse (matrix3 [-(sin a), cos a, 0] [-(cos a) * 0.12, -(sin a) * 0.12, 0.99] [(cos a) * 0.99, (sin a) * 0.99, 0.12] ([(cos a) * 760, (sin a) * 760, 250] * M)))
@@ -62,7 +62,7 @@ fn kunBuild = (
   local sk = CoronaSky(); kunSetp sk #cloudsEnable true; kunSetp sk #cloudsAmount 0.42; environmentMap = sk; useEnvironmentMap = true
   local cam = targetCamera name:"KUN_Cam1" pos:([-560, -760, 60] * M) target:(targetObject name:"KUN_Cam1T" pos:([0, 0, 222] * M)) fov:22
   local ca2 = targetCamera name:"KUN_Cam2" pos:([-150, -150, 1.7] * M) target:(targetObject name:"KUN_Cam2T" pos:([0, 0, 95] * M)) fov:62
-  renderers.current = Corona(); kunSetp renderers.current #progressive_passLimit (if kunBatch then 12 else 40); kunSetp renderers.current #shading_maxRayDepth 12; kunSetp renderers.current #shading_giToAaRatio 8; kunSetp renderers.current #autoAdjust_on true
+  renderers.current = Corona(); kunSetp renderers.current #progressive_passLimit (if kunBatch then 12 else 40); kunSetp renderers.current #shading_maxRayDepth 12; kunSetp renderers.current #shading_giToAaRatio 8; kunSetp renderers.current #autoAdjust_on true; kunSetp renderers.current #autoAdjust_expStrength 1.0
   renderWidth = 1000; renderHeight = 1500
   if not kunBatch do (viewport.setCamera cam; completeRedraw())
   kunSay ("objects " + (n as string)))

@@ -204,12 +204,19 @@
 | Повтор | Instances | Chaos Scatter, Corona Proxy | Chaos Scatter, VRayProxy | Procedural |
 | Дымка | глубина в посте | CoronaVolumeMtl глобально или карта ZDepth | VRayAerialPerspective | Atmosphere Volume |
 
+**Скорость в Corona.** По сообщению с компьютера заказчика: башня из 17 тысяч кассет, кадр 480 × 720, 10–30 с на проход; тяжелее всего тонкое стекло. Значит:
+- 2 000 × 3 000 px — это в 17 раз больше точек, 3–9 минут на проход (**расчёт**, если время растёт с числом точек). Черновики держи по 480–720 px, правь вырезами (region).
+- Издалека стекло сделай непрозрачным: тёмный неметалл, IOR 1,5–1,6, Roughness 0–0,02. Thin shell и комнаты оставь ближним этажам.
+- Один лист на окно, а не два. Без Absorption и Clearcoat, где их не видно.
+- Кассеты — экземпляры нескольких типов. Разнобой тона через CoronaMultiMap, не сотней материалов.
+- Замеряй: сначала весь кадр с одним серым материалом (override), потом возвращай стекло.
+
 **Рецепт фасада для Corona.** Стекло: Thin shell, IOR 1,5–1,6, Roughness 0–0,02, тон слегка серо-зелёный. Бронза: Metal, base color 0,50/0,27/0,10 (линейно), Roughness 0,37, CoronaMultiMap ±10 % по объектам. Солнце 1/1, CoronaSky, экспозиция Photographic: ISO 100, f/8, 1/250 днём. Дальше правь выдержку.
 
 ## 13. Источники
 **Открыл и прочёл** (en.wikipedia.org): [PBR](https://en.wikipedia.org/wiki/Physically_based_rendering), [Albedo](https://en.wikipedia.org/wiki/Albedo), [Fresnel equations](https://en.wikipedia.org/wiki/Fresnel_equations), [Exposure value](https://en.wikipedia.org/wiki/Exposure_value), [Color temperature](https://en.wikipedia.org/wiki/Color_temperature), [Golden hour](https://en.wikipedia.org/wiki/Golden_hour_(photography)), [Aerial perspective](https://en.wikipedia.org/wiki/Aerial_perspective), [Tone mapping](https://en.wikipedia.org/wiki/Tone_mapping), [Perspective control](https://en.wikipedia.org/wiki/Perspective_control), [Architectural photography](https://en.wikipedia.org/wiki/Architectural_photography), [Low emissivity](https://en.wikipedia.org/wiki/Low_emissivity). Описания свойств Cycles — из самой программы.
 
-@@PHOTOS@@
+**Фотографии (Wikimedia Commons): 15 страниц снимков, прочитаны данные съёмки, сами картинки не просмотрены** — сервер картинок закрыт или отвечал отказом. Поэтому выводы о композиции — ремесло и опыт, а не разбор этих фото. «Лахта-центр»: [83-й этаж](https://commons.wikimedia.org/wiki/File:Lakhta_Center_83th_floor_04.jpg) и ещё [один](https://commons.wikimedia.org/wiki/File:Lakhta_Center_83th_floor_05.jpg), 84-й: [04](https://commons.wikimedia.org/wiki/File:Lakhta_Center_84th_floor_04.jpg), [17](https://commons.wikimedia.org/wiki/File:Lakhta_Center_84th_floor_17.jpg); снаружи [1](https://commons.wikimedia.org/wiki/File:Lakhta_Center_July_2019.jpg), [2](https://commons.wikimedia.org/wiki/File:Lakhta_Center_July_2019_(2).jpg), [3](https://commons.wikimedia.org/wiki/File:Saint_Petersburg_Lakhta_center.jpg), [4](https://commons.wikimedia.org/wiki/File:Laktha_tower.jpg). «Шанхайская башня»: [5](https://commons.wikimedia.org/wiki/File:20191114_Shanghai_Tower-5.jpg), [2](https://commons.wikimedia.org/wiki/File:Shanghai_-_Shanghai_Tower_-_0002_(4to3).jpg). Остальные пять — окна, купол, зимний сад, станция — слабее по теме.
 
 **Видел только выдержку из поиска** (сайты из среды закрыты): Chaos Docs — [Corona Physical Material](https://documentation.chaos.com/space/CRMAX/124758873/Corona+Physical+Material), [Corona Sun](https://documentation.chaos.com/space/CRMAX/125309655/Corona+Sun), [Corona Camera](https://documentation.chaos.com/space/CRMAX/124494777/Corona+Camera), [фотоэкспозиция](https://support.chaos.com/hc/en-us/articles/4528299288721-How-to-use-photographic-exposure-controls-in-Corona-for-3ds-Max), [облака](https://support.chaos.com/hc/en-us/articles/8949013141393-How-to-use-Corona-Sky-Clouds-3ds-Max); [предел шума](https://ms-kb.msd.unimelb.edu.au/next-lab/msd-render-farm/msd-render-farm/render-job-setup/corona-render); [альбедо](https://blog.csdn.net/cubesky/article/details/106095521).
 

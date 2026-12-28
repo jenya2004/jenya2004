@@ -113,7 +113,7 @@
 
 40. Ларкин, Райт, 1906, Буффало. Этажи вокруг светового двора, мебель встроена. Урок: общий свет собирает контору. [w](https://en.wikipedia.org/wiki/Larkin_Administration_Building)
 41. Джонсон Вакс, Райт, 1939, Расин. Стеклянные трубки протекали. Урок: спроси, кто заменит лампу. [w](https://en.wikipedia.org/wiki/Johnson_Wax_Headquarters)
-42. Централ Бехер, Херцбергер, 1972, Апелдорн. Повтор куба 9 м, две внутренние улицы. Урок: дай группе свой угол и балкон в общее. [ArchDaily](https://www.archdaily.com/tag/centraal-beheer)
+42. Централ Бехер, Херцбергер, 1972, Апелдорн. Повтор куба 9 м, две внутренние улицы. Урок: дай группе свой угол и балкон в общее. [ArchDaily](https://www.archdaily.com/983844/mvrdv-commissioned-to-transform-herman-hertzbergers-centraal-beheer-building-into-a-new-residential-district)
 43. Фонд Форда, Рош и Динкелу, 1967, Нью-Йорк. Кабинеты смотрят в сад 30 × 30 × 49 м. Урок: сад видит и коллег напротив. [w](https://en.wikipedia.org/wiki/Ford_Foundation_Center_for_Social_Justice)
 44. Библиотека Стокгольма, Асплунд, 1928. Круг открытых полок. Урок: читатель сразу видит всё богатство. [w](https://en.wikipedia.org/wiki/Stockholm_Public_Library)
 45. Библиотека Выборга, Аалто, 1927–1935. Круглые фонари, волна потолка. Урок: форма потолка может работать на голос. [w](https://en.wikipedia.org/wiki/Vyborg_Library)

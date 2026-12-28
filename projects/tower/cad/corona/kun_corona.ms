@@ -26,7 +26,7 @@ fn kcMake n old = (
 global kcNames = #()
 global kcMats = #()
 fn kcSwap m = (if classOf m == Multimaterial then (for i = 1 to m.numsubs do (local q = m[i]; if q != undefined do m[i] = kcSwap q); m) else (
-  local n = m.name, k = findItem kcNames n; if k == 0 do (append kcNames n; append kcMats (kcMake n m); k = kcNames.count); kcMats[k]))
+  local n = (if matchPattern m.name pattern:"kun3_*" then substring m.name 6 -1 else m.name), k = findItem kcNames n; if k == 0 do (append kcNames n; append kcMats (kcMake n m); k = kcNames.count); kcMats[k]))
 fn kcDesc m = (
   if classOf m == Multimaterial then (local t = (m.numsubs as string) + ": "; for i = 1 to (amin 7 m.numsubs) do t += (m[i] as string) + ", "; t) else (m as string))
 global kcShift = -0.107
@@ -45,7 +45,7 @@ fn kcBuild passes w h = (
   local tg = targetObject name:"KC_SunT" pos:([0, 0, 210] * M1), sun = CoronaSun name:"KC_Sun" pos:(([0, 0, 210] + dv * 900) * M1); kcSet sun #targeted true; try (sun.target = tg) catch (); sun.dir = dv; kcSet sun #intensity 1.0; kcSet sun #sizeMultiplier 1.5
   local sky = CoronaSky(); kcSet sky #cloudsEnable true; kcSet sky #cloudsAmount 0.35; environmentMap = sky; useEnvironmentMap = true
   renderers.current = Corona(); local r = renderers.current
-  if doesFileExist (kcDir + "plate.jpg") do (local pl = CoronaBitmap filename:(kcDir + "plate.jpg"); try (pl.enviroMapping = 3) catch (kcLog "no screen map"); local om = OutputMap(); om.map1 = pl; om.output.output_amount = kcPlateGain; kcSet r #bg_overrideDirect true; kcSet r #bg_texmapUseDirect true; kcSet r #bg_texmapDirect om)
+  if doesFileExist (kcDir + "plate.jpg") do (local pl = CoronaBitmap filename:(kcDir + "plate.jpg"); try (pl.enviroMapping = 3) catch (kcLog "no screen map"); local om = output(); om.map1 = pl; om.output.output_amount = kcPlateGain; kcSet r #bg_overrideDirect true; kcSet r #bg_texmapUseDirect true; kcSet r #bg_texmapDirect om)
   -- камера без завала вертикалей: направление горизонтально, сдвиг кадра вниз
   local d = normalize [-8.541 - 12.891, -19.184 + 60.645, 0], cm = CoronaCam name:"KC_Cam" pos:(c * M1)
   local z = -d, y = [0, 0, 1], x = normalize (cross y z); kcSet cm #targeted false; cm.transform = matrix3 x y z (c * M1); kcLog ("camera looks " + (cm.dir as string) + (cm.pos as string)); kcSet cm #sensorWidth 36.0; kcSet cm #focalLength 45.0; kcSet cm #verticalShift kcShift; kcSet cm #clippingOn false

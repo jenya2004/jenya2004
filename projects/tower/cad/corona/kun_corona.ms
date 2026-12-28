@@ -8,21 +8,25 @@ fn kcM n col rough metal:0 thin:false refr:0.0 = (
   local m = CoronaPhysicalMtl name:("KC_" + n); kcSet m #baseColor col; kcSet m #baseRoughness rough; kcSet m #metalnessMode metal
   if refr > 0 do (kcSet m #refractionAmount refr; kcSet m #useThinMode thin); m)
 fn kcRough m file size = (local p = kcMat + file; if doesFileExist p do (local t = CoronaBitmap filename:p; t.gamma = 1.0; kcSet t #triplanarMapping true; kcSet t #triplanarScale (size * units.decodeValue "1.0m"); kcSet m #baseRoughnessTexmap t; kcSet m #baseRoughnessMapAmount 60.0))
-fn kcMake n old = (case of (
-  (n == "glass"): kcM n (color 232 240 236) 0.0 thin:true refr:0.94
-  (n == "spandrel"): kcM n (kcLin 0.30 0.35 0.33) 0.04
-  (n == "bronze"): (local m = kcM n (kcLin 0.50 0.30 0.13) 0.38 metal:1; kcRough m "Metal009\\Metal009_4K-JPG_Roughness.jpg" 2.5; m)
-  (n == "pearl"): (local m = kcM n (kcLin 0.80 0.82 0.83) 0.36 metal:1; kcRough m "Metal009\\Metal009_4K-JPG_Roughness.jpg" 2.5; m)
-  (n == "belt"): kcM n (kcLin 0.082 0.086 0.094) 0.42
-  (n == "gasket"): kcM n (color 26 26 27) 0.8
-  (n == "frit"): kcM n (kcLin 0.30 0.315 0.32) 0.5
-  (n == "white"): kcM n (kcLin 0.78 0.77 0.74) 0.6
-  (n == "steelpaint"): kcM n (kcLin 0.70 0.71 0.71) 0.4
-  (n == "lamp"): (local m = CoronaLightMtl name:"KC_lamp"; kcSet m #color (color 255 214 165); kcSet m #intensity 14.0; m)
-  default: kcM n (try old.base_color catch (try old.diffuse catch (color 150 140 128))) 0.65))
+fn kcCol old = (local c = color 150 140 128; if isProperty old #base_color then c = old.base_color else if isProperty old #diffuse do c = old.diffuse; c)
+fn kcMetal n col rough = (local m = kcM n col rough metal:1; kcRough m "Metal009\\Metal009_4K-JPG_Roughness.jpg" 2.5; m)
+fn kcLampM n = (local m = CoronaLightMtl name:"KC_lamp"; kcSet m #color (color 255 214 165); kcSet m #intensity 14.0; m)
+fn kcMake n old = (
+  if n == "glass" then (kcM n (color 232 240 236) 0.0 thin:true refr:0.94)
+  else if n == "spandrel" then (kcM n (kcLin 0.30 0.35 0.33) 0.04)
+  else if n == "bronze" then (kcMetal n (kcLin 0.50 0.30 0.13) 0.38)
+  else if n == "pearl" then (kcMetal n (kcLin 0.80 0.82 0.83) 0.36)
+  else if n == "belt" then (kcM n (kcLin 0.082 0.086 0.094) 0.42)
+  else if n == "gasket" then (kcM n (color 26 26 27) 0.8)
+  else if n == "frit" then (kcM n (kcLin 0.30 0.315 0.32) 0.5)
+  else if n == "white" then (kcM n (kcLin 0.78 0.77 0.74) 0.6)
+  else if n == "steelpaint" then (kcM n (kcLin 0.70 0.71 0.71) 0.4)
+  else if n == "lamp" then (kcLampM n)
+  else (kcM n (kcCol old) 0.65))
+global kcNames = #()
+global kcMats = #()
 fn kcSwap m = (if classOf m == Multimaterial then (for i = 1 to m.materialList.count do if m.materialList[i] != undefined do m.materialList[i] = kcSwap m.materialList[i]; m) else (
   local n = m.name, k = findItem kcNames n; if k == 0 do (append kcNames n; append kcMats (kcMake n m); k = kcNames.count); kcMats[k]))
-global kcNames = #(), kcMats = #()
 fn kcBuild passes w h = (
   local M1 = units.decodeValue "1.0m"; importFile (kcDir + "kun3.obj") #noPrompt; local g = for o in geometry collect o
   kcLog ("objects " + g.count as string); local mn = [1e9,1e9,1e9], mx = -mn; for o in g do (local a = nodeGetBoundingBox o (matrix3 1); for i = 1 to 3 do (mn[i] = amin mn[i] a[1][i]; mx[i] = amax mx[i] a[2][i])); kcLog ("box " + (mn as string) + (mx as string))

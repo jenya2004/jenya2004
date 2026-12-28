@@ -16,7 +16,7 @@ const G = (() => {
   const rep = (u, h, n, b) => [...Array(n).fill([u, h]), ['tec', b]];
   seg.push(rep('off', 4.2, 10, 6), rep('off', 4.2, 10, 6), rep('hot', 3.6, 12, 4.8)); for (let i = 0; i < 4; i++) seg.push(rep('res', 3.6, 12, 4.8)); seg.push(Array(5).fill(['top', 4]));
   const floors = []; let z = 0; seg.forEach((s, k) => s.forEach(([use, h], j) => { floors.push({ i: floors.length, n: floors.length + 1, z: +z.toFixed(3), h, use, seg: k, j, belt: use === 'tec' }); z += h; }));
-  const core = z => z < 144 ? 14 : z < 288 ? 12 : z < 384 ? 10 : 6.5;
+  const core = z => z < 144 ? 14 : z < 288 ? 12 : z < 384 ? 10 : 7;
   // сад у подошвы каждого 48-метрового отсека: полуширина в градусах и число вырезанных плит над полом
   const garden = k => k === 0 ? [75, 3] : k === 3 || k === 6 ? [40, 3] : [30, 1];
   const voidAt = f => { const [w, n] = garden(f.seg); return f.seg < 8 && f.j >= 1 && f.j <= n ? w : 0; };

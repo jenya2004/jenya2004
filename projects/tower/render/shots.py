@@ -45,5 +45,5 @@ if n == 5:                                                                      
     SK = sky('noon'); cam = tw.W(-126, 16.6, 144 + 1.62); to = tw.W(-78, 16.2, 147.6); camera(cam, to, 22, True, res(3, 2)); city.build(cam, to, 110, 8000, 500, lit=.05, lamp=.3); tw.facade(M, lamp=.5, night=.3, zr=(138, 163), ar=(-90, 80), detail=lambda P: P[:, 0, 2] < 5, rooms=False); tw.bones(M, (143, 159)); pl.garden(M)
     finish('5', SK)
 if n == 6:                                                                                  # амфитеатр, закат, город внизу
-    SK = sky('sunset'); cam = np.array([-4.95, 8.5, 389.9]); to = cam + np.array([-.766, -.643, -.19]) * 10; camera(cam, to, 20, True, res(3, 2)); city.build(cam, to, 88, 9000, 700, lit=.38, lamp=1.4); tw.facade(M, lamp=1., night=.5, zr=(378, 440), rooms=False); tw.bones(M, (383.5, 440)); tw.cap(M); pl.amphi(M)
+    SK = sky('sunset'); cam = np.array([-5.6, 7.5, 389.7]); to = cam + np.array([-.766, -.643, -.19]) * 10; camera(cam, to, 20, True, res(3, 2)); city.build(cam, to, 88, 9000, 700, lit=.38, lamp=1.4); tw.facade(M, lamp=1., night=.5, zr=(378, 440), rooms=False); tw.bones(M, (383.5, 440)); tw.cap(M); pl.amphi(M)
     finish('6', SK)

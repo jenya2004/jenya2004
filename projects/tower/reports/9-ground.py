@@ -421,6 +421,7 @@ def patch(ax, g, **k):
 def seg(ax, g, **k):
     for l in getattr(g, 'geoms', [g]):
         if l.geom_type == 'LineString': ax.plot(*l.xy, **k)
+LEG = {}
 def draw(s, out, lim, notes, cols=True, wall=True, big=1, own=None, panel=None, H=15):
     """Чертёж слева, экспликация справа. Номер ставится сам: середина самого широкого свободного места; наложения проверяются."""
     x0, y0, x1, y1 = lim; W = H * (x1 - x0) / (y1 - y0); PW = 6.6; fig = plt.figure(figsize=(W + PW, H), dpi=110, facecolor='white'); ax = fig.add_axes([0, 0, W / (W + PW), 1]); ax.set_xlim(x0, x1); ax.set_ylim(y0, y1); ax.axis('off'); m = (x1 - x0) / (W * 110)      # метров в точке
@@ -502,7 +503,8 @@ def draw(s, out, lim, notes, cols=True, wall=True, big=1, own=None, panel=None, 
     print('   низ колонки', round(y, 2)); L_ = 50 if x1 - x0 > 200 else 10; X_, Y_ = x0 + m * 40, y0 + m * 45; ax.plot([X_, X_, X_ + L_, X_ + L_], [Y_ + m * 8, Y_, Y_, Y_ + m * 8], color=INK, lw=2); ax.text(X_ + L_ + m * 10, Y_, f'{L_} м', fontsize=11, va='center', color=INK)
     X_, Y_ = x1 - m * 50, y1 - m * 110; ax.annotate('', (X_, Y_ + m * 70), (X_, Y_), arrowprops=dict(arrowstyle='-|>', color=INK, lw=2, mutation_scale=20)); ax.text(X_ - m * 18, Y_ + m * 35, 'С', fontsize=13, weight='bold', va='center', ha='center', color=INK)
     if panel: panel(pa, y)
-    fig.savefig(os.path.join(HERE, '../court', out)); plt.close(fig)
+    fig.savefig(os.path.join(HERE, '../court', out)); from matplotlib.transforms import Bbox; b_ = out.split('.')[0]; pa.remove(); fig.savefig(os.path.join(HERE, '../page/img', b_ + '.svg'), bbox_inches=Bbox([[0, 0], [W, H]]))
+    LEG[b_] = dict(title=s.title, notes=notes[0] + notes[1], rows=[[r[0], r[1] + (f', {r[4]} шт.' if r[4] > 1 else ''), round(r[2]), KIND[r[3]][1]] for r in rows], paths=[[p['who'], round(p['len']), None if p.get('hide') else next((WHO[k] for k in WHO if p['who'].startswith(k)), None)] for p in s.paths]); plt.close(fig)
 
 if __name__ == '__main__':
     F, S, B1, T0 = floor1(), site(), base1(), start(); BB = [(-1, B1)] + [(l, baseP(l)) for l in (-2, -3, -4)] + [(-5, base5())]
@@ -529,3 +531,4 @@ if __name__ == '__main__':
     J = dict(units='м, x восток, y север, центр башни 0,0; a — градусы от востока против часовой, у двери это направление прохода', kinds={k: dict(name=n, color=c) for k, (n, c) in KIND.items()}, columns=[dict(id=i, x=x, y=y, r=r) for i, x, y, r in COLS],
              site=S.json(), floor1=F.json(), basement=[dict(level=l, z=ZB[l], **b.json()) for l, b in BB], start144=T0.json())
     json.dump(J, open(os.path.join(HERE, '../page/ground.json'), 'w'), ensure_ascii=False, separators=(',', ':')); print('ground.json', os.path.getsize(os.path.join(HERE, '../page/ground.json')) // 1024, 'КБ; замечаний всего', len(bad) + sum(len(s.over) for s in (F, S, B1, T0)))
+    json.dump(LEG, open(os.path.join(HERE, '../page/sheets.json'), 'w'), ensure_ascii=False, separators=(',', ':'))

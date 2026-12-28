@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Башня «Күн»</title>
-<meta name="claude:search" content="Проект небоскрёба на 100 этажей для района Янги Ташкент: трёхмерная модель, которую можно вращать, разрезать и освещать солнцем в любой час, планы этажей, комнаты и рендер. Белая страница с бронзой и тёмной лазурью. Архитектурная концепция, tower project page.">
+<meta name="claude:search" content="Проект небоскрёба на 100 этажей для района Янги Ташкент: трёхмерная модель, которую можно вращать, разрезать и освещать солнцем в любой час, рендеры, планы этажей, участка и подвала, комнаты, схема лифтов, защита от землетрясений и суд над проектом. Белая страница с бронзой и тёмной лазурью. Архитектурная концепция, tower project page.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geologica:wght@300;500&family=Golos+Text:wght@400;600&display=swap" rel="stylesheet">
@@ -44,10 +44,16 @@ figure{margin:0;display:grid;gap:10px}figcaption{font-size:14px;color:var(--soft
 .gal figure{scroll-snap-align:start;align-content:start}.gal img{height:min(70vh,640px);width:100%;object-fit:cover}
 .case{border-top:1px solid var(--line);padding:20px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:8px 32px}
 .case p{grid-column:2}.case .win{font-weight:600;color:var(--gold)}
+.gal{grid-auto-columns:max-content}.gal img{height:min(64vh,600px);width:auto;max-width:88vw;aspect-ratio:var(--r);object-fit:cover}
+.sheet{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;align-items:start}#sheet{background:#fff;max-height:82vh;overflow:auto}#sheet img{width:100%;height:auto;max-width:none}#sheetL{display:grid;gap:12px;max-height:82vh;overflow:auto}
+.leg{list-style:none;margin:0;padding:0;display:grid;gap:4px;font-size:14px;line-height:1.35}.leg li{display:grid;grid-template-columns:34px 1fr auto;gap:10px;align-items:center}.leg b{background:var(--c);color:#14232b;text-align:center;border:1px solid #0003}.way b{height:4px;border:0}.leg i{font-style:normal;color:var(--soft);white-space:nowrap}
+summary{cursor:pointer;min-height:44px;display:list-item;align-content:center;font-weight:600}
+.rooms{display:flex;flex-wrap:wrap;gap:36px 32px;align-items:flex-start}.room{width:min(100%,max(var(--w),260px))}.room svg{max-width:var(--w)}.room svg{background:#f7f4ee;padding:8px}.room figcaption{font-size:15px;min-width:min(260px,80vw)}
+#shafts svg{display:block;width:100%;min-width:560px;height:auto;background:#fff}.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px}.key span::before{content:"";display:inline-block;width:14px;height:14px;background:var(--c);margin-right:7px;vertical-align:-2px}
 .scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px}td,th{text-align:left;padding:9px 14px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}th{font-weight:600}
 #plan svg,.room svg{width:100%;height:auto;display:block}svg text{font-family:'Golos Text',sans-serif;fill:#14232b}
 #plan{background:#fff;padding:10px}
-@media(max-width:860px){.hero,.view,.case{grid-template-columns:minmax(0,1fr)}.hero{min-height:0}.hero img{order:-1;max-height:74vh}.case p{grid-column:1}.stage{height:62vh}}
+@media(max-width:860px){.hero,.view,.case,.sheet{grid-template-columns:minmax(0,1fr)}.hero{min-height:0}.hero img{order:-1;max-height:74vh}.case p{grid-column:1}.stage{height:62vh}#sheetL{max-height:none}#sheet img{min-width:820px}}
 @media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:3px 0}.stack td:not(:first-child)::before{content:attr(data-l) ": ";color:var(--soft)}.stack td:first-child{font-weight:600}}
 </style>
 </head>
@@ -79,6 +85,6 @@ figure{margin:0;display:grid;gap:10px}figcaption{font-size:14px;color:var(--soft
 
 <main id="rest"></main>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script src="geometry.js"></script><script src="content.js"></script><script src="extras.js"></script><script src="scene.js"></script><script src="app.js"></script>
+<script src="geometry.js"></script><script src="content.js"></script><script src="extras.js"></script><script src="scene.js"></script><script src="sheets.js"></script><script src="app.js"></script>
 </body>
 </html>

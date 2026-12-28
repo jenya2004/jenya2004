@@ -70,7 +70,9 @@ def facade(M, lamp=.12, night=.45, seed=3, door=True, zr=(0, 500), detail=lambda
     i = I((K['lat0'] > .02) & (K['lat1'] > .02)); sh = K['shelf'][i]; one = sh == 1; ns = np.where(one, (K['sub'][i] == K['nsub'][i] - 1) * 1, np.round(sh / K['nsub'][i])).astype(int)
     for k in range(ns.max() if len(i) else 0):
         x = i[ns > k]; n_ = ns[ns > k]; v = h[x] * np.where(n_ == 1, .95, (k + .5) / n_); z = 0 * w[x]; a, b, wi, r = K['lat0'][x] * .97, K['lat1'][x] * .97, w[x], rnd[x]; q = lambda a: np.stack(a, 1); e = .03
-        m.quads(q([pt(x, z, v, a), pt(x, wi, v, b), pt(x, wi, v, z + .01), pt(x, z, v, z + .01)]), 1, rnd=r); m.quads(q([pt(x, z, v - e, z + .01), pt(x, wi, v - e, z + .01), pt(x, wi, v - e, b), pt(x, z, v - e, a)]), 1, rnd=r); m.quads(q([pt(x, z, v - e, a), pt(x, wi, v - e, b), pt(x, wi, v, b), pt(x, z, v, a)]), 1, rnd=r)
+        for s0 in np.arange(4) / 4:                                                                    # полка из четырёх прутков, просвет 30 %: меньше льда (решение суда)
+            a0, a1, b0, b1 = a * (s0 + .04) + .01, a * (s0 + .215) + .01, b * (s0 + .04) + .01, b * (s0 + .215) + .01
+            m.quads(q([pt(x, z, v, a1), pt(x, wi, v, b1), pt(x, wi, v, b0), pt(x, z, v, a0)]), 1, rnd=r); m.quads(q([pt(x, z, v - e, a0), pt(x, wi, v - e, b0), pt(x, wi, v - e, b1), pt(x, z, v - e, a1)]), 1, rnd=r); m.quads(q([pt(x, z, v - e, a1), pt(x, wi, v - e, b1), pt(x, wi, v, b1), pt(x, z, v, a1)]), 1, rnd=r)
     m.obj('facade', [M[k] for k in ('pearl', 'bronze', 'belt', 'dark', 'glass', 'spand', 'frit')])
     if not rooms: return
     # ---------- комнаты ----------

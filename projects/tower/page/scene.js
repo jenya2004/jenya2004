@@ -144,18 +144,23 @@ function makeScene(canvas, G, onFrame) {
   const cityM = patch(std('#ffffff'), [winDef + `diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.10,.14,.18),wn_*.8);diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.86,.90,.95),up*winter*.95);`,
     winDef.replace(/float up/, 'float up').length ? `totalEmissiveRadiance+=wn_*step(.60,h1(floor(wq)+floor(wN.xz*3.)))*night*vec3(1.,.66,.34)*.85;` : '']);
   const city = new T.Group(); scene.add(city);
-  const blocks = [], greens = [], trees = [], PITCH = 156, pal = ['#c9bda8', '#d9d2c4', '#b48a6a', '#8f9aa3', '#cfc6b8', '#a7a39b', '#e2dccf'].map(lin);
-  const river = x => 470 + 95 * Math.sin(x / 330) + 40 * Math.sin(x / 140 + 1);      // река к югу
-  for (let i = -9; i <= 9; i++) for (let j = -9; j <= 9; j++) { if (!i && !j) continue; const x = i * PITCH, z = j * PITCH, D = Math.hypot(x, z); if (D > 1420 || Math.abs(z - river(x)) < 130) continue;
-    if (rnd() < .13) { greens.push([x, z]); for (let k = 0; k < 26; k++) trees.push([x + (rnd() - .5) * 116, z + (rnd() - .5) * 116]); continue; }
-    const tall = Math.max(0, 1 - D / 1300), south = j > 0 && Math.abs(i) < 3 && j < 3, n = 2 + (rnd() * 3 | 0);
-    for (let a = 0; a < n; a++) for (let b = 0; b < n; b++) { if (rnd() < .22) continue; const s = 118 / n, w = s * (.55 + rnd() * .27), d = s * (.55 + rnd() * .27), h = Math.min(south ? 38 : 98, 13 + Math.pow(rnd(), 2.6) * (28 + 120 * tall) + (n === 2 ? 16 * tall : 0)); const c = pal[rnd() * pal.length | 0].clone().multiplyScalar(.42 + rnd() * .30);
-      blocks.push([x - 59 + s * (a + .5), h / 2, z - 59 + s * (b + .5), w, h, d, 0, c]); if (h > 45 && rnd() < .7) blocks.push([x - 59 + s * (a + .5), h + 2.5, z - 59 + s * (b + .5), w * .5, 5, d * .5, 0, c]); } }
+  const blocks = [], greens = [], trees = [], PITCH = 330, pal = ['#c9bda8', '#d9d2c4', '#b48a6a', '#8f9aa3', '#cfc6b8', '#a7a39b', '#e2dccf'].map(lin);
+  const river = x => 825 + 60 * Math.sin(x / 330) + 25 * Math.sin(x / 140 + 1);      // река к югу
+  const LOT = PITCH - 38, NB = Math.ceil(1500 / PITCH);                                    // лот 310 м: улица, тротуар, застройка
+  for (let i = -NB; i <= NB; i++) for (let j = -NB; j <= NB; j++) { const x = i * PITCH, z = j * PITCH, D = Math.hypot(x, z);
+    if (!i && !j) { for (let k = 0; k < 230; k++) { const a = rnd() * 2 * Math.PI, r = 78 + 125 * rnd(), px = r * Math.cos(a), pz = r * Math.sin(a), out = Math.max(Math.abs(px), Math.abs(pz)); if (out < 64 || out > 143 || (px > 0 && pz > 0 && Math.abs(px - pz) < 22) || Math.abs(pz) < 5) continue; trees.push([px, pz]); } continue; }   // парк вокруг башни, ось входа свободна
+    for (let k = -140; k <= 140; k += 20) for (const s of [-1, 1]) trees.push([x + k, z + s * (LOT / 2 + 2)], [x + s * (LOT / 2 + 2), z + k]);
+    if (D > 1650 || Math.abs(z - river(x)) < 120) continue;
+    if (rnd() < .16) { greens.push([x, z]); for (let k = 0; k < 110; k++) trees.push([x + (rnd() - .5) * 280, z + (rnd() - .5) * 280]); continue; }
+    const tall = Math.max(0, 1 - D / 1500), n = 4 + (rnd() * 3 | 0);
+    for (let a = 0; a < n; a++) for (let b = 0; b < n; b++) { const s = LOT / n, cx = x - LOT / 2 + s * (a + .5), cz = z - LOT / 2 + s * (b + .5); if (rnd() < .3) { for (let k = 0; k < 7; k++) trees.push([cx + (rnd() - .5) * s * .9, cz + (rnd() - .5) * s * .9]); continue; }
+      const w = s * (.45 + rnd() * .27), d = s * (.45 + rnd() * .27), h = Math.min(x > 0 && z > 0 && D < 700 ? 20 : 110, 13 + Math.pow(rnd(), 2.8) * (26 + 110 * tall)), c = pal[rnd() * pal.length | 0].clone().multiplyScalar(.62 + rnd() * .34);
+      blocks.push([cx, h / 2, cz, w, h, d, 0, c]); if (h > 45 && rnd() < .7) blocks.push([cx, h + 2.5, cz, w * .5, 5, d * .5, 0, c]); } }
   inst(box, cityM, blocks, city);
   const gm = patch(std('#8b8576', { roughness: .95 }), [`vec2 g=abs(fract(wP.xz/${PITCH}.+.5)-.5)*${PITCH}.;float rd=${PITCH / 2}.-max(g.x,g.y);float D=length(wP.xz);
-    float inC=1.-smoothstep(1380.,1500.,D),road=(1.-smoothstep(11.,12.5,rd))*inC,walk=(1.-smoothstep(15.5,16.5,rd))*inC;
+    float inC=1.-smoothstep(1700.,1800.,D),park=1.-step(150.,max(abs(wP.x),abs(wP.z))),road=(1.-smoothstep(11.,12.5,rd))*inC,walk=(1.-smoothstep(15.5,16.5,rd))*inC;
     vec3 land=mix(vec3(.17,.20,.08),vec3(.27,.25,.13),n2(wP.xz*.02)),snow=vec3(.80,.85,.92)*(.90+.1*n2(wP.xz*.05));
-    vec3 c=mix(land,snow,winter);c=mix(c,mix(vec3(.34,.32,.29),vec3(.60,.63,.67),winter),walk);c=mix(c,mix(vec3(.075,.078,.085),vec3(.16,.17,.19),winter),road);
+    vec3 lot=mix(vec3(.30,.31,.17),vec3(.17,.25,.09),max(park,step(.5,n2(wP.xz*.03))));land=mix(land,lot,inC);vec3 c=mix(land,snow,winter);c=mix(c,mix(vec3(.34,.32,.29),vec3(.60,.63,.67),winter),walk);c=mix(c,mix(vec3(.075,.078,.085),vec3(.16,.17,.19),winter),road);
     float dash=step(.55,fract((g.x>g.y?wP.z:wP.x)/9.))*(1.-smoothstep(.2,.5,rd))*inC;c=mix(c,vec3(.7),dash*.6);diffuseColor.rgb=c;`,
     `float lm=pow(max(0.,1.-length(vec2(rd-10.,(fract((g.x>g.y?wP.z:wP.x)/26.)-.5)*26.))/13.),2.);totalEmissiveRadiance+=night*inC*lm*vec3(1.,.58,.25)*.55*step(rd,24.);`]);
   const gr = mesh(new T.CircleGeometry(5200, 96), gm, scene, { cast: false }); gr.rotation.x = -Math.PI / 2; gr.position.y = -.05;
@@ -200,7 +205,7 @@ function makeScene(canvas, G, onFrame) {
   const roCanvas = new ResizeObserver(api.size); roCanvas.observe(canvas);
   // ---------- слои ----------
   api.state = { facade: true, bones: false };
-  api.layers = (f, b) => { tower.visible = f; bones.visible = b; facade.castShadow = f; ren.shadowMap.needsUpdate = true; api.draw(); };
+  api.layers = (f, b) => { tower.visible = !!f; bones.visible = !!b; facade.castShadow = !!f; ren.shadowMap.needsUpdate = true; api.draw(); };
   api.build = z => { cut.constant = z; ren.shadowMap.needsUpdate = true; api.draw(); };
   api.slice = on => { side.normal.set(0, 0, -1); side.constant = on ? .01 : 1e4; api.draw(); };
   api.setInside = (on, c) => { api.inside = !!on; U.inside.value = on ? 1 : 0; const w = on ? 55 : 760; sc.left = sc.bottom = -w; sc.right = sc.top = w; sc.updateProjectionMatrix(); api.focus = on ? c : null; facade.castShadow = !on && api.tower.visible; if (on) { tower.visible = bones.visible = true; } M.steel.color.copy(lin(on ? '#cfc8bb' : '#3f6f96')); M.core.color.copy(lin(on ? '#d9cdb8' : '#8d9298')); M.brace.color.copy(lin(on ? '#dfe3e5' : '#c4582c')); if (api.sunArg) api.light(...api.sunArg); };

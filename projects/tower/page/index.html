@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Башня «Күн»</title>
+<meta name="claude:search" content="Проект небоскрёба на 100 этажей для района Янги Ташкент: трёхмерная модель, которую можно вращать, разрезать и освещать солнцем в любой час, планы этажей, интерьеры, рендеры, каркас и сейсмика, решения суда проверщиков и клиентов. Белая страница с бронзой и тёмной лазурью. Архитектурная концепция, tower project page.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geologica:wght@300;500&family=Golos+Text:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1a22);--ink:light-dark(#14232b,#eef3f4);--soft:light-dark(#53646d,#a9bac1);--line:light-dark(#cfd8dc,#2b3f4a);--deep:#0d3b4f;--gold:light-dark(#8d5510,#e6ab5c);--tile:light-dark(#dcedf0,#143440)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Golos Text',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Geologica,'Golos Text',system-ui,sans-serif;font-weight:500;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5.4vw,58px)}h2{font-size:clamp(27px,3.4vw,40px);max-width:22ch}h3{font-size:19px;line-height:1.3}
+p{margin:0;max-width:66ch}a{color:inherit;text-underline-offset:3px}img{display:block;max-width:100%}
+.band{padding:clamp(40px,6vw,84px) max(5vw,16px)}.in{max-width:1240px;margin:auto;display:grid;gap:26px}
+.deep{background:var(--deep);color:#f1f6f7;--soft:#b5cbd3;--line:#2d5c70;--gold:#f0b867;--ink:#f1f6f7}
+.tile{background:var(--tile)}.soft{color:var(--soft)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,46vw);min-height:min(100vh,980px)}
+.hero>div{padding:clamp(28px,5vw,76px) max(5vw,16px);display:grid;align-content:center;gap:24px}
+.hero img{width:100%;height:100%;max-height:min(100vh,980px);object-fit:cover;object-position:50% 38%}
+.lead{font-size:20px;line-height:1.5}
+dl{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:18px 26px;border-top:1px solid var(--line);padding-top:20px}
+dt{font-size:14px;color:var(--soft);line-height:1.4}dd{margin:0;font:500 30px/1.15 Geologica,sans-serif;color:var(--gold)}
+dl div{display:flex;flex-direction:column-reverse;justify-content:flex-end;gap:4px}
+button,.btn{font:inherit;font-size:15px;min-height:44px;padding:8px 16px;border-radius:4px;border:1px solid var(--line);background:none;color:inherit;cursor:pointer}
+button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:light-dark(#fff,#10252e)}.deep button[aria-pressed=true]{color:#10252e}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+.view{display:grid;grid-template-columns:minmax(0,1fr) 310px;gap:26px;align-items:start}
+.stage{position:relative;height:min(78vh,760px);background:#17333f}
+canvas{width:100%;height:100%;display:block;touch-action:pan-y}
+#msg{position:absolute;inset:0;display:grid;place-items:center;padding:20px;text-align:center}
+.panel{display:grid;gap:20px}label{display:grid;gap:2px;font-size:15px}label b{font-weight:600}
+input[type=range]{width:100%;height:44px;accent-color:#e0a04a;margin:0}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(24px,4vw,56px);align-items:start}
+.bars{display:grid;gap:16px}.bars div{display:grid;gap:4px}.bars i{display:block;height:14px;background:var(--gold);min-width:2px}.bars i.a{background:var(--soft)}.bars span{display:flex;justify-content:space-between;gap:12px;font-size:15px}
+ul{margin:0;padding-left:20px;display:grid;gap:9px;max-width:70ch}
+figure{margin:0;display:grid;gap:10px}figcaption{font-size:14px;color:var(--soft)}
+.gal{display:grid;grid-auto-flow:column;grid-auto-columns:min(82vw,560px);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.gal figure{scroll-snap-align:start;align-content:start}.gal img{height:min(70vh,640px);width:100%;object-fit:cover}
+.case{border-top:1px solid var(--line);padding:20px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:8px 32px}
+.case p{grid-column:2}.case .win{font-weight:600;color:var(--gold)}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px}td,th{text-align:left;padding:9px 14px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}th{font-weight:600}
+#plan svg,.room svg{width:100%;height:auto;display:block}svg text{font-family:'Golos Text',sans-serif;fill:#14232b}
+#plan{background:#fff;padding:10px}
+@media(max-width:860px){.hero,.view,.case{grid-template-columns:minmax(0,1fr)}.hero{min-height:0}.hero img{order:-1;max-height:74vh}.case p{grid-column:1}.stage{height:62vh}}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:3px 0}.stack td:not(:first-child)::before{content:attr(data-l) ": ";color:var(--soft)}.stack td:first-child{font-weight:600}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div>
+    <h1>Башня «Күн» в Янги Ташкенте</h1>
+    <p class="lead">Солнце за день поднимается по фасаду одной золотой бороздой: утром светит в сад у входа, вечером в амфитеатр на вершине.</p>
+    <dl id="facts"></dl>
+    <p class="soft">Архитектурная концепция. Город на рендере условный, расчёты эскизные, для стройки нужны изыскания, проект и экспертиза.</p>
+  </div>
+  <img src="img/hero.jpg" alt="Рендер: светлая круглая башня с косым срезом наверху и золотой бороздой, которая плавно поднимается по фасаду, на закате над городом" width="1280" height="1600">
+</header>
+
+<section class="band deep"><div class="in">
+  <h2>Покрутите башню и поставьте своё время</h2>
+  <div class="view">
+    <div class="stage"><canvas id="cv" tabindex="0" aria-label="Трёхмерная модель башни. Стрелки поворачивают, плюс и минус приближают"></canvas><div id="msg">Собираю модель…</div></div>
+    <div class="panel">
+      <div class="row" id="views"></div>
+      <label for="hour"><span>Время: <b id="hourT"></b></span><input type="range" id="hour" min="5" max="21" step=".25" value="17"></label>
+      <label for="day"><span>Сезон: <b id="dayT"></b></span><input type="range" id="day" min="0" max="4" step="1" value="2"></label>
+      <div class="row" id="layers"></div>
+      <label for="cutz"><span>Построено до: <b id="cutT"></b></span><input type="range" id="cutz" min="0" max="100" step="1" value="100"></label>
+      <p class="soft" id="sunT"></p>
+    </div>
+  </div>
+</div></section>
+
+<main id="rest"></main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="geometry.js"></script><script src="content.js"></script><script src="extras.js"></script><script src="scene.js"></script><script src="app.js"></script>
+</body>
+</html>

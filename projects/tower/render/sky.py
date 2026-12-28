@@ -24,8 +24,8 @@ def dens(x, y, z, s, cov, n):
     if t <= 0 or t >= 1: return 0.
     big = fbm(x / 9000., y / 6500., .3, s + 40, 3); m = fbm(x / 1700., y / 1300., z / 900., s, n); thr = .70 - .42 * cov - .5 * (big - .45); prof = min(1., t * 7) * (1 - t) ** .6
     q = m * (.55 + .45 * prof) - thr + .02
-    if n > 4 and q > -.06: q -= .10 * abs(fbm(x / 230., y / 200., z / 170., s + 7, 3) - .45) - .012
-    return max(0., q) * 6. * prof
+    if n > 4 and q > -.06: q -= .26 * abs(fbm(x / 260., y / 240., z / 190., s + 7, 5) - .47) - .016
+    return max(0., q) * 9. * prof
 @njit(parallel=True, fastmath=True)
 def clouds(DX, DY, DZ, sx, sy, sz, s, cov, cir, n):
     N = len(DX); A = np.zeros((N, 5), np.float32)
@@ -33,7 +33,7 @@ def clouds(DX, DY, DZ, sx, sy, sz, s, cov, cir, n):
         dx, dy, dz = DX[i], DY[i], DZ[i]
         if dz < .006: continue
         mu = dx * sx + dy * sy + dz * sz; ph = .75 * .56 / (1 + .44 * .44 - .88 * mu) ** 1.5 * .8 + .25 * .9 + (.10 * (1 - .92 ** 2) / (1 + .92 ** 2 - 1.84 * mu) ** 1.5)
-        t0, t1 = B0 / dz, B1 / dz; T, Ls, La = 1., 0., 0.; dt = (t1 - t0) / n; j0 = h3(i % 7919, i // 7919, 1, 5); octs = 6 if t0 < 9000 else 5 if t0 < 25000 else 4
+        t0, t1 = B0 / dz, B1 / dz; T, Ls, La = 1., 0., 0.; dt = (t1 - t0) / n; j0 = h3(i % 7919, i // 7919, 1, 5) if n < 40 else .5; octs = 6 if t0 < 9000 else 5 if t0 < 25000 else 4
         for k in range(n):
             t = t0 + (k + j0) * dt; x, y, z = dx * t, dy * t, dz * t; q = dens(x, y, z, s, cov, octs)
             if q <= 0: continue
@@ -66,7 +66,7 @@ def radiance(Q, d, n=26, mt=True):
         r, lit = ridge(az, el_, k); m = np.clip((r - el_) / .0004, 0, 1) * (el_ > -.02); rel = el_ / np.maximum(r, 1e-4); alb = np.array([.20, .17, .13]) * (1 - np.clip((rel - .72) * 5, 0, 1)[:, None] * k) + np.array([.62, .62, .64]) * np.clip((rel - .72) * 5, 0, 1)[:, None] * k * .8
         c0 = alb * (Q['sunE'] / math.pi * .75 * lit[:, None] + amb * .8); g = s * 0 + hz * np.array([.92, .97, 1.08]) * .92; s = s * (1 - m[:, None]) + (c0 * tr + g * (1 - tr)) * m[:, None]
     return s.reshape(*sh, 3), A[:, 2].reshape(sh)
-def plate(name, folder, d): Q = dict(np.load(f'{folder}/{name}.npz')); s, _ = radiance(Q, d, 150); return np.stack([gaussian_filter(s[..., k], .7) for k in range(3)], -1)
+def plate(name, folder, d): Q = dict(np.load(f'{folder}/{name}.npz')); s, _ = radiance(Q, d, 420); return np.stack([gaussian_filter(s[..., k], .45) for k in range(3)], -1)
 
 def main():
     import bpy

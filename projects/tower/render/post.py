@@ -3,7 +3,7 @@ import sys, json, math, numpy as np, OpenImageIO as oiio
 from scipy.ndimage import gaussian_filter as gf, zoom
 from PIL import Image
 sys.path.insert(0, __file__.rsplit('/', 1)[0]); from tone import tone
-def develop(exr, jpg, ev=0., vis=36000., Hs=700., bloom=.05, wb=(1, 1, 1), contrast=1.12, sat=1.15, gamma=1., vig=.18, grain=.008, sharp=.35, ca=.35, noisy=0., haze=1., hazecol=(1, 1, 1), lift=0., q=90, maxkb=900, crop=None, seed=1, disc=1.):
+def develop(exr, jpg, ev=0., vis=36000., Hs=700., bloom=.05, wb=(1, 1, 1), contrast=1.12, sat=1.15, gamma=1., vig=.18, grain=.0035, sharp=.35, ca=.35, noisy=0., haze=1., hazecol=(1, 1, 1), lift=0., q=90, maxkb=900, crop=None, seed=1, disc=1.):
     ch, px = [], []
     for i in range(oiio.ImageBuf(exr).nsubimages): b = oiio.ImageBuf(exr, i, 0); ch += list(b.spec().channelnames); px.append(np.atleast_3d(b.get_pixels(oiio.FLOAT)))
     px = np.concatenate(px, -1); J = json.load(open(exr[:-4] + '.json')); g = lambda n: np.stack([px[..., [i for i, c in enumerate(ch) if c.endswith(f'{n}.{k}')][0]] for k in 'RGB'], -1) if [c for c in ch if c.endswith(f'{n}.R')] else None

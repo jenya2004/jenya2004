@@ -33,7 +33,7 @@ if n > 1: pl.setup(M)
 if n == 2:                                                                                  # с улицы к главному входу, равноденствие, 8:30: высота солнца 27°
     SK = sky('morning8'); cam = np.array([51., -74.5, 1.72]); to = np.array([13., -9., 24.]); camera(cam, to, 24, True, res(3, 2))
     city.build(cam, to, 78, 2600, 420, lit=.10, lamp=.5, park_dir=-35)
-    tw.facade(M, lamp=.5, night=.35, zr=(0, 150), detail=lambda P: P[:, 0, 2] < 75); tw.bones(M, (0, 60)); tw.podium(M, 1.3); tw.canopy(M); pl.site(M); pl.hall(M)
+    tw.facade(M, lamp=.5, night=.35, zr=(0, 150), detail=lambda P: P[:, 0, 2] < 75); tw.bones(M, (0, 60)); tw.podium(M, 1.3); tw.canopy(M); pl.site(M); pl.hall(M); tr = [life.tree(12., 10.5, 210 + i, .30, .10, 110000, 'platan', f'near{i}') for i in range(2)]; put(tr[0], (43., -75.9, .12), 1.1, 1., 'tree'); put(tr[1], (59.5, -80., .12), 2.6, 1., 'tree')   # платаны на стороне зрителя: ветви сверху и тень на дороге
     lib = life.people_lib(['walk', 'stand', 'walk', 'phone', 'walk', 'cup', 'stand', 'walk', 'stand', 'walk'], 14, 0); P = pl.extras_points('lathe', 0, (.05, .2)); P[:, 2] = .12; d = np.hypot(P[:, 0] - cam[0], P[:, 1] - cam[1]); P = P[d > 9]; a = np.arctan2(-P[:, 1], -P[:, 0]); r = np.where(g.random(len(P)) < .6, a + g.normal(0, .5, len(P)), g.uniform(0, 6.28, len(P))); life.place_people(lib, P, r)
     H = pl.extras_points('lathe', 0, (-.1, .02)); H[:, 2] = .13; life.place_people(lib, H, g.uniform(0, 6.28, len(H)), 2); finish('2', SK)
 if n == 3:                                                                                  # борозда вблизи, 187–240 м, солнце низко с запада, кадр с дрона или люльки соседа

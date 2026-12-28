@@ -3,7 +3,7 @@ from core import *
 # ---------- люди: гладкое объединение капсул -> сетка ----------
 def person(seed, pose='stand', style=None, vox=.014):
     """x вперёд, y влево. Части: 0 кожа, 1 верх, 2 низ, 3 обувь, 4 волосы, 5 сумка"""
-    f = f'{WORK}/cache/p{seed}_{pose}_{style}_{vox}c.npz'
+    f = f'{WORK}/cache/p{seed}_{pose}_{style}_{vox}d.npz'
     if os.path.exists(f): z = np.load(f); return z['V'], z['F'], z['part'], z['zz']
     from skimage.measure import marching_cubes
     g = rng(seed); style = style or ['jacket', 'coat', 'dress', 'shirt'][seed % 4]; fem = style == 'dress' or g.random() < .45; H = 1.0; hip = np.array([0, 0, .93]); sit = pose == 'sit'
@@ -25,7 +25,7 @@ def person(seed, pose='stand', style=None, vox=.014):
         c(sh, el, .055, .043, 1, 1., .03); c(el, wr, .043, .034, 1, 1., .015); c(wr, wr + (wr - el) * .30, .032, .022, 0, 1., .01)
     c(hip + [0, -.05, .0], hip + [0, .05, 0], .115, .115, 2 if style in ('jacket', 'shirt') else 1, 1.); wst = hip + [lean * .5, 0, .20]
     c(hip + [0, 0, .03], wst, .135 if not fem else .13, .118 if not fem else .10, 1, 1.35); c(wst, neck + [-.01, 0, -.12], .12 if not fem else .105, .135 if not fem else .118, 1, 1.45); c(neck + [-.01, -sw * .72, -.055], neck + [-.01, sw * .72, -.055], .062, .062, 1, 1.)
-    if style in ('coat', 'dress') and not sit: c(hip + [0, 0, .12], hip + [0, 0, -.42], .125, .20 if style == 'dress' else .175, 1, 1.25, .02)
+    if style in ('coat', 'dress') and not sit: c(hip + [0, 0, .12], hip + [0, 0, -.42], .125, .152 if style == 'dress' else .146, 1, 1.22, .02)
     c(neck + [0, 0, -.05], neck + [.02, 0, .07], .052, .050, 0, 1., .012); hd = neck + [.035, 0, .165]; c(hd + [0, 0, -.035], hd + [.0, 0, .025], .076, .086, 0, .92, .015); hx = lambda x, y, z: hd + [x * math.cos(yaw) - y * math.sin(yaw), x * math.sin(yaw) + y * math.cos(yaw), z]; c(hx(.085, 0, -.03), hx(.098, 0, -.035), .012, .010, 0, 1., .012)
     c(hx(-.030, 0, .012), hx(-.018, 0, .050), .096, .096, 4, .95, .004)
     if fem: c(hx(-.045, 0, .02), hx(-.075, 0, -.17), .075, .045, 4, 1.15, .01)
@@ -42,7 +42,7 @@ def people_lib(poses, n=10, seed=0, vox=.014):
     """Готовит n сеток с разной позой, одеждой и цветом кожи"""
     global PM
     t = T('people'); c = t.attr('col'); f = t.ramp(t.noise(9, 4), .3, .7, .85, 1.1); PM = t.out(t.bsdf(t.vm('MULTIPLY', c, t.n('CombineXYZ', f, f, f)), t.attr('rnd', 2), 0, t.bump(t.noise(140, 2), .002), .3)); g = rng(seed + 50); out = []
-    top = [(.025, .028, .035), (.045, .06, .10), (.24, .19, .13), (.10, .10, .105), (.60, .60, .60), (.20, .035, .03), (.09, .115, .075), (.30, .20, .11), (.02, .02, .022), (.42, .44, .47)]; bot = [(.02, .025, .04), (.03, .03, .032), (.20, .17, .13), (.045, .06, .10), (.10, .10, .11)]; sk = [(.52, .33, .23), (.42, .26, .17), (.60, .41, .30), (.30, .17, .10)]; ha = [(.012, .009, .007), (.018, .013, .010), (.035, .022, .014), (.22, .21, .20)]
+    top = [(.025, .028, .035), (.045, .06, .10), (.13, .10, .07), (.10, .10, .105), (.46, .46, .46), (.20, .035, .03), (.09, .115, .075), (.16, .17, .19), (.02, .02, .022), (.42, .44, .47)]; bot = [(.02, .025, .04), (.03, .03, .032), (.20, .17, .13), (.045, .06, .10), (.10, .10, .11)]; sk = [(.52, .33, .23), (.42, .26, .17), (.60, .41, .30), (.30, .17, .10)]; ha = [(.012, .009, .007), (.018, .013, .010), (.035, .022, .014), (.22, .21, .20)]
     for i in range(n):
         V, F, p, _ = person(seed + i, poses[i % len(poses)], vox=vox); C = np.array([sk[g.integers(4)], top[g.integers(10)], bot[g.integers(5)], [(.03, .028, .026), (.5, .5, .48)][g.integers(2)], ha[g.choice(4, p=[.4, .3, .2, .1])], (.08, .05, .03)]); r = np.array([.5, .85, .85, .5, .55, .5]); out.append(mesh_obj(f'man{i}', V, F, [PM], None, dict(col=C[p], rnd=r[p]), smooth=180, link=False))
     return out

@@ -41,7 +41,7 @@ function buildExtras(api) {
 
   // ---------- сады: места деревьев, скамей и мостиков из reports/4-envelope-places.md ----------
   const trunk = [], crown = [], crown2 = [], beds = [], people = [], sit = []; let q = 0;
-  const tree = (deg, r, y, h, w = h * .22) => { const p = W(deg, r, y), L = q++ % 3 ? crown : crown2, t = h * .017 + .04; trunk.push([p.x, y + h * .3, p.z, t, h * .6, t]); beds.push([p.x, y + .2, p.z, Math.min(1.3, w * .75), .4, Math.min(1.3, w * .75)]); for (let i = 0; i < 15; i++) { const a = i * 2.4 + q, k = i / 14, rr = w * .62 * Math.sqrt(Math.sin(Math.PI * (.12 + .8 * k))) * (.55 + .45 * rnd()), sz = w * (.36 + .16 * rnd()); L.push([p.x + rr * Math.cos(a), y + h * (.46 + .46 * k), p.z + rr * Math.sin(a), sz, sz * .82, sz, a]); } };
+  const tree = (deg, r, y, h, w = h * .22) => { const p = W(deg, r, y), L = q++ % 3 ? crown : crown2, t = h * .017 + .04; trunk.push([p.x, y + h * .3, p.z, t, h * .6, t]); beds.push([p.x, y + .2, p.z, Math.min(1.3, w * .75), .4, Math.min(1.3, w * .75)]); for (let i = 0; i < 40; i++) { const a = i * 2.4 + q, k = i / 39, rr = w * .62 * Math.sqrt(Math.sin(Math.PI * (.12 + .8 * k))) * (.55 + .45 * rnd()), sz = w * (.21 + .12 * rnd()); L.push([p.x + rr * Math.cos(a), y + h * (.46 + .46 * k), p.z + rr * Math.sin(a), sz, sz * .82, sz, a]); } };
   const arc = (r1, r2, a, b, y, h, m) => { const n = Math.ceil((b - a) / 4), at = t => a + (b - a) * t; strip(t => W(at(t), r1, y + h), t => W(at(t), r2, y + h), n, m); strip(t => W(at(t), r2, y), t => W(at(t), r2, y + h), n, m); strip(t => W(at(t), r1, y), t => W(at(t), r1, y + h), n, m); };
   const rail = (r, a, b, y) => { const l = []; for (let e = a; e < b; e += 4) { l.push([W(e, r, y + 1.05), W(Math.min(b, e + 4), r, y + 1.05), .035]); l.push([W(e, r, y), W(e, r, y + 1.05), .02]); } bar(l, gold); };
   tree(-79, 25, 0, 9, 2); tree(-11, 25, 0, 9, 2); tree(-103, 26.5, 0, 7, 1.9); tree(13, 26.5, 0, 7, 1.9);
@@ -52,7 +52,7 @@ function buildExtras(api) {
   for (const e of [-17, -27, -63, -73]) for (const r of [50, 59, 68]) { const p = W(e, r, 0); if (Math.abs(p.z) < 57 && p.x < 67) tree(e, r, .1, 9, 2.3); }
   // люди: силуэт вращения, сплюснутый спереди назад
   const crowd = (n, a, w, r1, r2, y) => { for (let i = 0; i < n; i++) { const e = a + (rnd() - .5) * 2 * w, p = W(e, r1 + (r2 - r1) * rnd(), y); if (r2 < 40 || (Math.abs(p.z) < 57 && p.x < 67)) people.push([p.x, y, p.z]); } };
-  crowd(14, -45, 50, 18.6, 22, 0); crowd(8, -90, 30, 14, 18, 144); crowd(5, -135, 28, 12, 14.5, 288); for (const z0 of [48, 96, 192, 240, 336]) crowd(2, G.phi(z0), 12, G.core(z0) + 1.2, G.core(z0) + 2, z0); crowd(95, -45, 37, 40, 78, .1); crowd(9, 195, 6, 45, 52, .1);
+  crowd(95, -45, 37, 40, 78, .1); crowd(9, 195, 6, 45, 52, .1);
   for (const s of seats) for (let y = -7.6; y < 8; y += .8) if (rnd() < .28) sit.push([s[0], s[1] + s[4] / 2, y]);
   const lathe = pts => new T.LatheGeometry(pts.map(([x, y]) => new T.Vector2(x, y)), 10), body = lathe([[.0, 0], [.11, .01], [.10, .45], [.15, .82], [.16, .95], [.14, 1.12], [.20, 1.38], [.17, 1.46], [.06, 1.50], [.055, 1.54]]), bust = lathe([[.24, 0], [.24, .12], [.17, .2], [.15, .36], [.20, .62], [.17, .70], [.06, .74], [.055, .78]]);
   const coat = ['#5e3530', '#2f3f52', '#b8a88c', '#3b3f43', '#5c6350', '#8a5d3a', '#cfcac0', '#23272c'].map(lin), white = c('#ffffff'), skinM = c('#b98d6d');

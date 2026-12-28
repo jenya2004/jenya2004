@@ -26,26 +26,24 @@ def res(a, b): return (width, round(width * b / a / 2) * 2) if a >= b else (roun
 
 if n == 1:                                                                                  # вся башня на закате, с дальней крыши на юго-западе, за башней Чаткал
     SK = sky('sunset'); cam, to = np.array([-880., -735., 150.]), np.array([20., -28., 222.]); camera(cam, to, 74, True, res(4, 5)); M['green'] = m_plain('green', (.10, .13, .04), .95, var=.4)
-    city.build(cam, to, 32, 9000 if final else 6000, 650, lit=.30, lamp=1.1, clear=34)
-    tw.facade(M, lamp=.9, night=.42); tw.bones(M); tw.cap(M); tw.podium(M, 1.2); tw.canopy(M); import place as pl; pl.setup(M); pl.site(M); finish('1', SK)
+    city.build(cam, to, 32, 9000 if final else 6000, 650, lit=.30, lamp=1.1, clear=10)
+    tw.facade(M, lamp=.9, night=.42); tw.bones(M); tw.cap(M); tw.podium(M, 1.2); tw.canopy(M); import place as pl; pl.setup(M); pl.site(M); pl.park(M); finish('1', SK)
 import place as pl
 if n > 1: pl.setup(M)
-if n == 2:                                                                                  # с улицы к главному входу, равноденствие, 8:30: высота солнца 27°
-    SK = sky('morning8'); cam = np.array([51., -74.5, 1.72]); to = np.array([13., -9., 24.]); camera(cam, to, 24, True, res(3, 2))
-    city.build(cam, to, 78, 2600, 420, lit=.10, lamp=.5, park_dir=-35)
-    tw.facade(M, lamp=.5, night=.35, zr=(0, 150), detail=lambda P: P[:, 0, 2] < 75); tw.bones(M, (0, 60)); tw.podium(M, 1.3); tw.canopy(M); pl.site(M); pl.hall(M); tr = [life.tree(12., 10.5, 210 + i, .30, .10, 110000, 'platan', f'near{i}') for i in range(2)]; put(tr[0], (43., -75.9, .12), 1.1, 1., 'tree'); put(tr[1], (59.5, -80., .12), 2.6, 1., 'tree')   # платаны на стороне зрителя: ветви сверху и тень на дороге
-    lib = life.people_lib(['walk', 'stand', 'walk', 'phone', 'walk', 'cup', 'stand', 'walk', 'stand', 'walk'], 14, 0); P = pl.extras_points('lathe', 0, (.05, .2)); P[:, 2] = .12; d = np.hypot(P[:, 0] - cam[0], P[:, 1] - cam[1]); P = P[d > 9]; a = np.arctan2(-P[:, 1], -P[:, 0]); r = np.where(g.random(len(P)) < .6, a + g.normal(0, .5, len(P)), g.uniform(0, 6.28, len(P))); life.place_people(lib, P, r)
-    H = pl.extras_points('lathe', 0, (-.1, .02)); H[:, 2] = .13; life.place_people(lib, H, g.uniform(0, 6.28, len(H)), 2); finish('2', SK)
+if n == 2:                                                                                  # с аллеи парка к главному входу, равноденствие, 8:30: высота солнца 27°
+    SK = sky('morning8'); ax = lambda x, y: np.array([.70711 * (x + y), .70711 * (y - x)]); cam = np.array([*ax(116., -2.9), 1.62]); to = np.array([*ax(0., -1.), 36.]); camera(cam, to, 26, True, res(3, 2))
+    city.build(cam, to, 78, 3000, 420, lit=.10, lamp=.5, park_dir=-35)
+    tw.facade(M, lamp=.5, night=.35, zr=(0, 175), detail=lambda P: P[:, 0, 2] < 60); tw.bones(M, (0, 60)); tw.podium(M, 1.3); tw.canopy(M); pl.site(M); pl.hall(M); pl.park(M, cam)
+    lib = life.people_lib(['walk', 'stand', 'walk', 'phone', 'walk', 'cup', 'stand', 'walk'], 12, 0); P = pl.extras_points('lathe', 0, (.05, .2)); P[:, 2] = .12; P = P[np.hypot(P[:, 0] - cam[0], P[:, 1] - cam[1]) > 50]; P = P[g.permutation(len(P))[:12]]; a = np.arctan2(-P[:, 1], -P[:, 0]); life.place_people(lib, P, a + g.normal(0, .7, len(P))); finish('2', SK)      # люди только дальше 50 м
 if n == 3:                                                                                  # борозда вблизи, 187–240 м, солнце низко с запада, кадр с дрона или люльки соседа
     SK = sky('evening'); a_ = -78.; cam = tw.W(a_, 62, 212.); to = tw.W(-114, 21, 208.); camera(cam, to, 45, True, res(3, 2)); city.build(cam, to, 60, 6000, 500, lit=.25, lamp=.8)
     tw.facade(M, lamp=1.1, night=.40, zr=(170, 260), detail=lambda P: np.abs(P[:, 0, 2] - 210) < 40); tw.bones(M, (170, 260)); finish('3', SK)
 if n == 4:                                                                                  # Утренний зал, равноденствие, 9:45: солнце на оси −45°, высота 38°
-    SK = sky('morning'); cam = tw.W(-104, 19.0, 1.70); to = tw.W(-38, 15.9, 9.); camera(cam, to, 20, True, res(4, 5)); city.build(cam, to, 100, 1500, 400, lit=.1, lamp=.4, park_dir=-45); tw.facade(M, lamp=.6, night=.3, zr=(0, 60), detail=lambda P: P[:, 0, 2] < 5); tw.bones(M, (0, 30)); tw.podium(M, 1.); tw.canopy(M); pl.site(M); pl.hall(M)
-    lib = life.people_lib(['walk', 'stand', 'phone', 'walk', 'cup', 'stand', 'walk'], 14, 0); H = pl.extras_points('lathe', 0, (-.1, .02)); H[:, 2] = .13; H = H[np.hypot(H[:, 0] - cam[0], H[:, 1] - cam[1]) > 5]; life.place_people(lib, H, g.uniform(0, 6.28, len(H)), 2); O = pl.extras_points('lathe', 0, (.05, .2)); O[:, 2] = .12; life.place_people(lib, O, g.uniform(0, 6.28, len(O)), 3)
-    sl = life.people_lib(['sit'], 4, 30); [put(sl[k], tw.W(q, 17.5, .13), (q) * D, 1., 'man') for k, q in enumerate((-78., -76.4, -62.))]; finish('4', SK)
+    SK = sky('morning'); cam = tw.W(-104, 19.0, 1.70); to = tw.W(-38, 15.9, 9.); camera(cam, to, 20, True, res(4, 5)); city.build(cam, to, 100, 1500, 400, lit=.1, lamp=.4, park_dir=-45); tw.facade(M, lamp=.6, night=.3, zr=(0, 60), detail=lambda P: P[:, 0, 2] < 5); tw.bones(M, (0, 30)); tw.podium(M, 1.); tw.canopy(M); pl.site(M); pl.hall(M); pl.park(M)
+    lib = life.people_lib(['walk', 'stand', 'walk', 'cup'], 8, 0); O = pl.extras_points('lathe', 0, (.05, .2)); O[:, 2] = .12; O = O[np.hypot(O[:, 0] - cam[0], O[:, 1] - cam[1]) > 42][:14]; life.place_people(lib, O, g.uniform(0, 6.28, len(O)), 3); finish('4', SK)
 if n == 5:                                                                                  # Полуденный сад, равноденствие, солнечный полдень, высота солнца 48,3°
     SK = sky('noon'); cam = tw.W(-126, 16.6, 144 + 1.62); to = tw.W(-78, 16.2, 147.6); camera(cam, to, 22, True, res(3, 2)); city.build(cam, to, 110, 8000, 500, lit=.05, lamp=.3); tw.facade(M, lamp=.5, night=.3, zr=(138, 163), ar=(-90, 80), detail=lambda P: P[:, 0, 2] < 5, rooms=False); tw.bones(M, (143, 159)); pl.garden(M)
-    sl = life.people_lib(['sit'], 5, 30); [put(sl[k], tw.W(q, 13.1, 144.05), q * D, 1., 'man') for k, q in enumerate((-101., -82., -80.2))]; lib = life.people_lib(['stand', 'walk', 'cup', 'phone'], 8, 2); [put(lib[k], tw.W(q, r, z), t, 1., 'man') for k, (q, r, z, t) in enumerate(((-72, 19.2, 144.05, -1.2), (-95, 16.1, 151.22, -1.4), (-69, 16.1, 151.22, .4), (-62, 15.4, 144.05, 2.)))]; finish('5', SK)
+    finish('5', SK)
 if n == 6:                                                                                  # амфитеатр, закат, город внизу
     SK = sky('sunset'); cam = np.array([-4.95, 8.5, 389.9]); to = cam + np.array([-.766, -.643, -.19]) * 10; camera(cam, to, 20, True, res(3, 2)); city.build(cam, to, 88, 9000, 700, lit=.38, lamp=1.4); tw.facade(M, lamp=1., night=.5, zr=(378, 440), rooms=False); tw.bones(M, (383.5, 440)); tw.cap(M); pl.amphi(M)
-    sl = life.people_lib(['sit'], 14, 30); P = pl.extras_points('lathe', 1, (380, 400)); [put(sl[int(g.integers(14))], (p[0] - .22, p[1], p[2] + .05 - .5 + .0), math.pi + g.normal(0, .15), 1., 'man') for p in P]; lib = life.people_lib(['stand', 'phone'], 6, 2); [put(lib[k], p, math.pi + r, 1., 'man') for k, (p, r) in enumerate((((-13.4, -4.6, 384.03), .3), ((-13.1, -5.4, 384.03), -.2), ((-12.7, 6.2, 384.03), .1)))]; finish('6', SK)
+    finish('6', SK)

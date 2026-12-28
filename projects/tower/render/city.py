@@ -73,13 +73,13 @@ def build(cam, look, fov, far=7000., keep=700., lit=.3, lamp=.12, seed=4, near_t
         while b < hi: s = g.choice([20, 24, 24, 38]); w_ = g.uniform(105, 215); o.append((b + s, b + s + w_)); b = o[-1][1]
         while a > lo: s = g.choice([20, 24, 24, 38]); w_ = g.uniform(105, 215); o.insert(0, (a - s - w_, a - s)); a = o[0][0]
         return o
-    xs, ys = lines(-50, 70, -far, far), lines(-60, 60, -far, far); pads = MB(); road = MB(); side = MB(); ary = MB(); Tn, Tf, Ca, Yard = [], [], [], []; used = 0
+    xs, ys = lines(-155, 155, -far, far), lines(-155, 155, -far, far); pads = MB(); road = MB(); side = MB(); ary = MB(); Tn, Tf, Ca, Yard = [], [], [], []; used = 0
     def onriver(p, w_=0): return abs(p[0] - RIV(p[1])) < 60 + w_
     for i, (x0, x1) in enumerate(xs):
         for j, (y0, y1) in enumerate(ys):
             c = warp([(x0 + x1) / 2, (y0 + y1) / 2]); r = np.hypot(*c); hs = max(x1 - x0, y1 - y0) * .6
             if not vis(c, hs) or r > far: continue
-            home = x0 == -50 and y0 == -60; sx, sy = x1 - x0, y1 - y0; q = warp([[x0, y0], [x1, y0], [x1, y1], [x0, y1]]); ax = q[1] - q[0]; rot = math.atan2(ax[1], ax[0]); loc = lambda u, v: warp([x0 + u, y0 + v]) if r > 350 else np.array([x0 + u, y0 + v])
+            home = x0 == -155 and y0 == -155; sx, sy = x1 - x0, y1 - y0; q = warp([[x0, y0], [x1, y0], [x1, y1], [x0, y1]]); ax = q[1] - q[0]; rot = math.atan2(ax[1], ax[0]); loc = lambda u, v: warp([x0 + u, y0 + v]) if r > 350 else np.array([x0 + u, y0 + v])
             # улицы вдоль правой и верхней стороны
             if i + 1 < len(xs) and r < 4500: gp = xs[i + 1][0] - x1; e = warp([[x1, y0], [x1 + gp, y0], [x1 + gp, y1], [x1, y1]]); road.quads(np.array([[*e[1], .02], [*e[2], .02], [*e[3], .02], [*e[0], .02]])[None], 0, rnd=gp, uv=np.array([[0, 0], [sy, 0], [sy, gp], [0, gp]]))
             if j + 1 < len(ys) and r < 4500: gp = ys[j + 1][0] - y1; e = warp([[x0, y1], [x1, y1], [x1, y1 + gp], [x0, y1 + gp]]); road.quads(np.array([[*p, .02] for p in e])[None], 0, rnd=gp, uv=np.array([[0, 0], [sx, 0], [sx, gp], [0, gp]]))
@@ -90,7 +90,7 @@ def build(cam, look, fov, far=7000., keep=700., lit=.3, lamp=.12, seed=4, near_t
                     for ln in range(int(gp // 3.5)):
                         off = gp / 2 + (ln - (gp // 3.5) / 2 + .5) * 3.5; n = g.poisson(L / 48 * dens); s = g.uniform(0, L, n); sg = 0 if off < gp / 2 else math.pi
                         for u in s: p = warp([x0 + u, y1 + off] if ax_ == 0 else [x1 + gp - off, y0 + u]); Ca.append((*p, .02, rot + ax_ * math.pi / 2 + sg + g.normal(0, .02)))
-                if not home:
+                if True:
                     for u in np.arange(6, sx - 4, 9.): [Tf.append((*warp([x0 + u + g.normal(0, .5), v]), .15)) for v in (y0 + 3, y1 - 3) if g.random() < .8]
                     for u in np.arange(6, sy - 4, 9.): [Tf.append((*warp([v, y0 + u + g.normal(0, .5)]), .15)) for v in (x0 + 3, x1 - 3) if g.random() < .8]
             if home: continue
@@ -112,7 +112,8 @@ def build(cam, look, fov, far=7000., keep=700., lit=.3, lamp=.12, seed=4, near_t
                 w_, d_, me = lib; a, b = (d_, w_) if turn else (w_, d_)
                 if u - a / 2 < 5 or u + a / 2 > sx - 5 or v - b / 2 < 5 or v + b / 2 > sy - 5 or not free(u, v, a, b): return
                 p = loc(u, v); qd = p - cam; al = qd @ lk; ds = math.hypot(*p)
-                if clear and me['h'] > clear and ds < 780 and abs(qd @ np.array([-lk[1], lk[0]])) < 75 and al > 0 and ds < np.hypot(*cam): return
+                lt = abs(qd @ np.array([-lk[1], lk[0]]))
+                if clear and me['h'] > max(clear, (lt - 95) * .38) and ds < 900 and al > 0 and ds < np.hypot(*cam): return                 # вид на низ башни и парк открыт
                 B.append((u, v, a, b)); put(me, (*p, .15), rot + (math.pi / 2 if turn else 0) + (math.pi if g.random() < .5 else 0), (1, 1, g.uniform(.9, 1.1)), 'b')
             t = g.random(); ch = lambda L_: L_[int(g.integers(len(L_)))]
             if r < 1200 and t < .22: [add(g.uniform(20, sx - 20), g.uniform(20, sy - 20), ch(Of), g.random() < .5) for _ in range(5)]
@@ -147,7 +148,7 @@ def build(cam, look, fov, far=7000., keep=700., lit=.3, lamp=.12, seed=4, near_t
     t = T('steppe'); c = t.mix(t.ramp(t.noise(.0009, 6), .38, .62), (.105, .110, .045), (.060, .085, .028)); c = t.mix(t.ramp(t.noise(.006, 5), .45, .7, 0, .5), c, (.17, .145, .09)); st = t.out(t.bsdf(c, 1.)); a = np.linspace(0, 2 * math.pi, 97)[:, None]; ring = lambda r_, z: np.concatenate([np.cos(a) * r_, np.sin(a) * r_, 0 * a + z], 1); m = MB(); m.strip(ring(.01, 0), ring(min(far, 4300), 0), 0); m.strip(ring(min(far, 4300), 0), ring(45000, -.0), 1); m.obj('ground', [m_asphalt('plain', False), st])
     ry = np.linspace(-9000, 9000, 500); rx = RIV(ry); t = T('water'); n1 = t.n('TexNoise', _Vector=t.vm('MULTIPLY', t.pos(), (.35, .6, 1)), _Scale=1., _Detail=5.); water = t.out(t.bsdf((.012, .022, .022), .06, 0, t.bump(n1, .22), .5)); m = MB(); e = lambda w_, z: np.stack([rx + w_, ry, 0 * ry + z], 1); m.strip(e(-RW, .30), e(RW, .30), 0); [m.strip(e(s * RW, .28), e(s * (RW + 3), 1.2), 1) for s in (1, -1)]; [m.strip(e(s * (RW + 3), 1.2), e(s * (RW + 7), 1.2), 1) for s in (1, -1)]; m.obj('river', [water, m_plain('quay', (.40, .38, .34), .8, var=.2)])
     far_ = [life.tree(10 + 1.6 * (i % 3), 7.6, i, .20, .46, 1700, ['platan', 'linden', 'platan'][i % 3], f'tf{i}') for i in range(5)]; mid = [life.tree(12.5, 8.6, 20 + i, .22, .20, 15000, ['platan', 'linden'][i % 2], f'tm{i}') for i in range(3)]
-    Tf = np.array(Tf); dc = np.linalg.norm(Tf[:, :2] - cam, axis=1) if len(Tf) else np.zeros(0); pick = g.integers(0, 60, len(Tf)); sc = g.uniform(.55, 1.2, len(Tf)); ro = g.uniform(0, 6.28, len(Tf)); nr = dc < 420
+    Tf = np.array(Tf); la = (Tf[:, 0] + Tf[:, 1]) * .7071; ho = (np.abs(Tf[:, :2]).max(1) < 156) & (np.abs(la) < 11) & (Tf[:, 0] > 0); Tf = Tf[~ho & (np.linalg.norm(Tf[:, :2] - cam, axis=1) > 15)]; dc = np.linalg.norm(Tf[:, :2] - cam, axis=1) if len(Tf) else np.zeros(0); pick = g.integers(0, 60, len(Tf)); sc = g.uniform(.55, 1.2, len(Tf)); ro = g.uniform(0, 6.28, len(Tf)); nr = dc < 420
     for i, me in enumerate(far_): k_ = ~nr & (pick % 5 == i); scatter(me, Tf[k_], ro[k_], sc[k_], f'sf{i}')
     for i, me in enumerate(mid): k_ = nr & (pick % 3 == i); scatter(me, Tf[k_], ro[k_], sc[k_], f'sm{i}')
     Ca = np.array(Ca); Ca = Ca[np.linalg.norm(Ca[:, :2] - cam, axis=1) > 24]; cs = life.cars(); pick = g.integers(0, len(cs), len(Ca))

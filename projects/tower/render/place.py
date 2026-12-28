@@ -28,12 +28,45 @@ def site(M, people=True, seed=3):
         planter(m, 2, [*p, .12], 1.35, .46); put(lib[i % 3], (*p, .50), g.uniform(0, 6), g.uniform(.9, 1.08), 'tree')
         for a in g.uniform(0, 6.28, 7): put(sh[int(a * 9) % 2], (p[0] + .75 * math.cos(a), p[1] + .75 * math.sin(a), .50), a, g.uniform(.7, 1.1), 'shr')
         if i % 2 == 0: arcs = MB(); r = 1.95; e = np.linspace(20, 160, 24) + g.uniform(0, 360); o = np.array([*p, 0]); [arcs.strip(W(e, r + a, z) + o, W(e, r + b, z2) + o, 0) for a, b, z, z2 in ((-.24, .24, .57, .57), (.24, .24, .50, .57), (-.24, -.24, .57, .50))]; arcs.tube(W(e[2::6], r, .12) + o, W(e[2::6], r, .5) + o, .03, 8, 1); arcs.obj('ringbench', [M['wood'], M['graph']])
-    m.quads(np.array([[[-50, -60.75, .06], [70, -60.75, .06], [70, -60.2, .06], [-50, -60.2, .06]]]), 3); [m.box([10, y_, .09], (120, .18, .20), 0, 0, .02) for y_ in (-60.09, -60.86)]; m.box(np.stack([np.arange(-44, 70, 14.), np.full(9, -60.47), np.full(9, .20)], 1), (2.4, 1.1, .08), 0, 0, .02)   # арык вдоль улицы с мостками
-    m.obj('site', [gran, M['bronze'], soil(), m_plain('arykw', (.03, .035, .028), .05, var=.1)])
+    m.obj('site', [gran, M['bronze'], soil()])
     q = MB(); lm = MB()                                                                                                     # фонари, столбики, урны
     for x, y in [(66, -y) for y in range(-54, 58, 12)] + [(x, -57) for x in range(-40, 66, 13)]: p = np.array([x, y, .12]); q.tube(p, p + [0, 0, 6.4], .065, 14, 0, r2=.045); q.tube(p, p + [0, 0, .5], .10, 14, 0); q.box(p + [0, 0, 6.42], (.9, .16, .06), 0 if y == -57 else math.pi / 2, 0, .01); lm.box(p + [0, 0, 6.385], (.7, .10, .012), 0 if y == -57 else math.pi / 2, 0, emi=(.25, .2, .14))
-    bx = [(68.6, y) for y in np.arange(-58, 59, 1.8)] + [(x, -58.8) for x in np.arange(-48, 68, 1.8)]; b = np.array([[*p, .12] for p in bx]); q.tube(b, b + [0, 0, .85], .055, 14, 0); q.tube(b + [0, 0, .85], b + [0, 0, .90], .055, 14, 0, r2=.03); q.obj('posts', [M['graph']], smooth=40); lm.obj('postlamps', [M['lamp']])
+    q.obj('posts', [M['graph']], smooth=40); lm.obj('postlamps', [M['lamp']])
     n = 5000; P = T_[g.integers(0, len(T_), n)] + g.normal(0, 4.5, (n, 2)); k = (P[:, 0] < 69) & (P[:, 1] > -59) & (np.hypot(*P.T) > 38); P = P[k]; n = len(P); a = g.random(n) * 6.28; s = g.uniform(.03, .055, n); d = np.stack([np.cos(a), np.sin(a), g.normal(0, .15, n)], 1) * s[:, None]; e = np.stack([-np.sin(a), np.cos(a), g.normal(0, .25, n)], 1) * s[:, None] * .7; c = np.concatenate([P, np.full((n, 1), .135)], 1); L = MB(); L.quads(np.stack([c - d, c - e + [0, 0, .012], c + d, c + e], 1), 0, rnd=g.random(n)); L.obj('litter', [m_leaf('dryleaf', (.22, .13, .03), (.34, .22, .05), .7, .15)])
+
+def park(M, cam=None, seed=11):
+    """Парк участка 310 × 310 м (стороны в 155 м от оси): мощёная аллея на оси входа, арык вдоль неё, чинары, скамьи, фонари, газон. Место зрителя cam (x, y) держим свободным.
+    Местные оси аллеи: x от башни, y вправо для идущего к башне"""
+    g = rng(seed); c0, s0 = math.cos(-45 * D), math.sin(-45 * D); w = lambda x, y, z=0.: np.stack(np.broadcast_arrays(c0 * np.asarray(x, float) - s0 * np.asarray(y, float), s0 * np.asarray(x, float) + c0 * np.asarray(y, float), z), -1); cl = np.array([1e4, 0.]) if cam is None else np.array([c0 * cam[0] + s0 * cam[1], -s0 * cam[0] + c0 * cam[1]]); X0, X1 = 70., 216.
+    t = T('lawn'); c = t.mix(t.ramp(t.noise(.16, 5), .35, .65), (.050, .080, .020), (.105, .120, .038)); c = t.mix(t.ramp(t.noise(9, 4), .35, .7, 0, .5), c, (.040, .055, .018)); lawn = t.out(t.bsdf(c, .9, 0, t.bump(t.noise(26, 4), .05)))
+    L = MB(); L.quads(np.array([[[-155, -155, .06], [155, -155, .06], [155, 155, .06], [-155, 155, .06]]]), 0); L.obj('lawn', [lawn])
+    pav = m_stone('alley', (.40, .375, .335), (.9, .45), .60, .006, var=.17, vein=.10, dirt=.30); kerb = m_plain('kerbstone', (.42, .40, .36), .8, var=.18, dirt=.25, bump=.002); t = T('arykwater'); wat = t.out(t.bsdf((.018, .026, .020), .03, 0, t.bump(t.noise(5, 4), .018), .5)); bed = m_plain('arykbed', (.10, .09, .07), .9, var=.3)
+    m = MB(); pl = lambda x0, x1, y0, y1, z: np.array([[[x0, y0, z], [x1, y0, z], [x1, y1, z], [x0, y1, z]]]); m.quads(pl(X0, X1, -4.5, 4.5, .125), 0); m.box([(X0 + X1) / 2, 4.62, .10], (X1 - X0, .22, .13), 0, 1, .012)
+    for y in (-4.68, -6.72): x = np.arange(X0, X1, 1.2); m.box(np.stack([x + .6, 0 * x + y, 0 * x + .09], 1), (1.192, .30, .14), 0, 1, .015)                                                     # борта арыка камнями по 1,2 м
+    m.quads(pl(X0, X1, -6.57, -4.83, .112), 2)
+    for x in (84., 129., 171.): m.box([x, -5.70, .20], (2.4, 2.5, .07), 0, 1, .012)                                                          # мостки к газону
+    wd = m_wood('benchwood', (.24, .135, .066), .5, 0, .30); B = MB(); lm = MB(); q = MB(); xb = [x for s in (1, -1) for x in ()]
+    for i, x in enumerate(np.arange(78., 206, 9.)):                                                                                              # скамьи под чинарами через одну, фонари между ними
+        s = 1 if i % 2 else -1; y = 5.75 if s > 0 else -3.75; k = 1 if s > 0 else 1
+        if abs(x - cl[0]) < 3.: continue
+        if i % 4 < 3:
+            back = .34 if s > 0 else -.34; [B.box([x, y + d, .575], (2.2, .085, .04), 0, 0, .006) for d in np.linspace(-.22, .22, 5)]; [B.box([x + e, y, .34], (.09, .46, .43), 0, 1, .008) for e in (-.85, .85)]; [B.box([x, y - back * -1.0 * (1 if s > 0 else 1), z], (2.2, .035, .085), 0, 0, .006) for z in (.76, .89)]; [B.box([x + e, y + back, .72], (.05, .03, .42), 0, 2, .004) for e in (-.85, .85)]
+        p = np.array([x + 4.5, 5.2, .12]); q.tube(p, p + [0, 0, 4.4], .05, 14, 0, r2=.036); q.tube(p, p + [0, 0, .35], .085, 14, 0); q.tube(p + [0, 0, 4.4], p + [0, 0, 4.48], .20, 24, 0, r2=.16); lm.tube(p + [0, 0, 4.385], p + [0, 0, 4.398], .15, 20, 0, emi=(.3, .24, .16))
+    q.box([cl[0] - 14.3, 5.62, .635], (.24, .16, .035), .5, 1, .004) if cam is not None else None                                    # забытая книга
+    R = lambda o: (setattr(o, 'rotation_euler', (0, 0, -45 * D)), o)[1]; [R(o) for o in (m.obj('alley', [pav, kerb, wat, bed]), B.obj('benches', [wd, kerb, M['graph']]), q.obj('alleyposts', [M['graph'], m_plain('bookp', (.30, .06, .04), .6)], smooth=40), lm.obj('alleylamps', [M['lamp']]))]
+    hi = [life.tree(12.5 + i, 9.6, 300 + i, .33, .095, 120000, 'platan', f'chinar{i}') for i in range(3)]; lo = [life.tree(11. + i, 8.4, 320 + i, .22, .17, 22000, ['platan', 'linden', 'platan'][i], f'parktree{i}') for i in range(3)]; sh = [life.shrub(50 + i, .8, .9, .06, 6000) for i in range(3)]; k = 0
+    for x in np.arange(92., 212, 9.):
+        for s, y in ((1, 8.3), (-1, -9.2)):
+            if math.hypot(x - cl[0], y - cl[1]) < 5.5: continue
+            k += 1; put(hi[k % 3] if x > cl[0] - 60 or cam is None else lo[k % 3], w(x + g.normal(0, .3), y + g.normal(0, .25), .06), g.uniform(0, 6.28), g.uniform(.88, 1.1), 'tree')
+    a, r = g.uniform(0, 6.283, 330), 78 + 125 * g.random(330); x, y = r * np.cos(a), r * np.sin(a); o = np.maximum(np.abs(x), np.abs(y)); u, v = c0 * x + s0 * y, -s0 * x + c0 * y; ok = (o > 64) & (o < 146) & ~((u > 0) & (np.abs(v) < 14)) & (np.abs(y) > 5) & (np.hypot(u - cl[0], v - cl[1]) > 14); P = np.stack([x, y, 0 * x + .06], 1)[ok]; pk = g.integers(0, 3, len(P)); ro, sc = g.uniform(0, 6.28, len(P)), g.uniform(.6, 1.12, len(P)); [scatter(lo[i], P[pk == i], ro[pk == i], sc[pk == i], f'pk{i}') for i in range(3)]
+    n = 420; i = g.integers(0, len(P), n); S = P[i] + np.concatenate([g.normal(0, 3., (n, 2)), np.zeros((n, 1))], 1); pk = g.integers(0, 3, n); [scatter(sh[j], S[pk == j], g.uniform(0, 6, (pk == j).sum()), g.uniform(.6, 1.5, (pk == j).sum()), f'psh{j}') for j in range(3)]
+    if cam is not None:                                                                                                       # трава стеблями и сухие листья только рядом со зрителем
+        gm = m_leaf('grass', (.055, .095, .020), (.13, .165, .045), .5, .3); nb = 46; tf = []
+        for i in range(3): b = np.concatenate([g.normal(0, .055, (nb, 2)), np.zeros((nb, 1))], 1); a = g.uniform(0, 6.28, nb); h = g.uniform(.05, .13, nb)[:, None]; e = np.stack([np.cos(a), np.sin(a), 0 * a], 1); f = np.stack([-e[:, 1], e[:, 0], 0 * a], 1); up = np.array([0, 0, 1.]); tf.append(MB().quads(np.stack([b - e * .0028, b + e * .0028, b + e * .002 + up * h * .6 + f * h * .15, b - e * .001 + up * h + f * h * .45], 1), 0, rnd=g.random(nb)).obj(f'tuft{i}', [gm], link=False))
+        for s, y0, y1 in ((1, 4.8, 17.), (-1, 6.95, 18.)):
+            n = 26000; x = cl[0] + 4 - 40 * g.random(n) ** 1.5; y = s * (y0 + (y1 - y0) * g.random(n) ** 1.3); P = w(x, y, .055); pk = g.integers(0, 3, n); [scatter(tf[i], P[pk == i], g.uniform(0, 6.28, (pk == i).sum()), g.uniform(.7, 1.4, (pk == i).sum()), f'grass{s}{i}') for i in range(3)]
+        n = 2600; x = cl[0] + 2 - 50 * g.random(n) ** 1.3; y = np.where(g.random(n) < .75, np.where(g.random(n) < .5, 1, -1) * (4.4 - np.abs(g.normal(0, 1.1, n))), g.uniform(-9, 9, n)); z = np.where(np.abs(y) < 4.5, .137, .11); k_ = ~((y < -4.5) & (y > -6.95)); P = w(x, y, z)[k_]; n = len(P); a = g.random(n) * 6.28; s = g.uniform(.035, .075, n); d = np.stack([np.cos(a), np.sin(a), g.normal(0, .15, n)], 1) * s[:, None]; e = np.stack([-np.sin(a), np.cos(a), g.normal(0, .3, n)], 1) * s[:, None] * .75; F = MB(); F.quads(np.stack([P - d, P - e + [0, 0, .014], P + d, P + e], 1), 0, rnd=g.random(n)); F.obj('alleylitter', [m_leaf('dryleaf2', (.20, .12, .035), (.33, .23, .06), .7, .15)])
 
 def hall(M, seed=4, sun_people=True):
     """Утренний зал 0–27 м: камень, бронзовая черта на оси −45°, галереи, двери-барабаны, скамьи-дуги, мостик, фикусы"""
@@ -49,6 +82,7 @@ def hall(M, seed=4, sun_people=True):
     m.quads(np.stack([W(f, 14.1, 26.05), W(f, ro, 26.05), W(f, ro, 26.5), W(f, 14.1, 26.5)], 1), 3); m.quads(np.stack([W(f + .08, ro, 26.05), W(f + .08, 14.1, 26.05), W(f + .08, 14.1, 26.5), W(f + .08, ro, 26.5)], 1), 3); m.quads(np.stack([W(f, 14.1, 26.05), W(f + .08, 14.1, 26.05), W(f + .08, ro, 26.05), W(f, ro, 26.05)], 1), 3)
     for e0 in (-120, 30):                                                                                                       # торцевые стены: рейки, выше штукатурка
         r = np.arange(14.05, float(tw.skin(e0, 2)) - .4, .12); s = 1 if e0 < 0 else -1; m.quads(np.stack([W(e0, 14, .13), W(e0, 30.6, .13), W(e0, 29.8, 26.5), W(e0, 14, 26.5)])[None], 4); m.box(W(e0 + s * .10, r, 4.5), (.07, .05, 8.8), e0 * D, 3)
+    q = MB(); b = W(-83.6, 17.48, .56); q.box(b + [0, 0, .16], (.36, .15, .30), -83.6 * D + 1.4, 0, .03); q.tube(W(-83.9, 17.48, .86), W(-83.2, 17.48, .90), .010, 8, 0); q.box(W(-81.9, 17.5, .572), (.24, .17, .02), .9, 1, .003); q.box(W(-81.8, 17.52, .592), (.21, .15, .018), 1.3, 2, .003); q.tube(W(-80.9, 17.55, .56), W(-80.9, 17.55, .67), .036, 20, 3, r2=.043); q.obj('hallthings', [m_plain('bagl', (.10, .05, .025), .55, var=.25, bump=.002), m_plain('mag1', (.45, .44, .40), .4), m_plain('mag2', (.05, .10, .16), .4), m_plain('cupw', (.55, .52, .46), .5)])   # сумка, журналы, стакан: люди только что ушли
     # лифтовые порталы в ядре: бронзовая рама, светлая ниша
     lm = MB()
     for q in (-75., -66., -24., -15.):

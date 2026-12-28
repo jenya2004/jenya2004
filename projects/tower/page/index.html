@@ -44,7 +44,7 @@ figure{margin:0;display:grid;gap:10px}figcaption{font-size:14px;color:var(--soft
 .gal figure{scroll-snap-align:start;align-content:start}.gal img{height:min(70vh,640px);width:100%;object-fit:cover}
 .case{border-top:1px solid var(--line);padding:20px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:8px 32px}
 .case p{grid-column:2}.case .win{font-weight:600;color:var(--gold)}
-.gal{grid-auto-columns:max-content}.gal img{height:min(64vh,600px);width:auto;max-width:88vw;aspect-ratio:var(--r);object-fit:cover}
+.gal{display:flex;flex-wrap:wrap;gap:28px 16px;overflow:visible;padding:0}.gal figure{flex:var(--r) 1 calc(var(--r)*28%)}.gal img{height:auto;width:100%;aspect-ratio:var(--r);object-fit:cover}
 .sheet{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;align-items:start}#sheet{background:#fff;max-height:82vh;overflow:auto}#sheet img{width:100%;height:auto;max-width:none}#sheetL{display:grid;gap:12px;max-height:82vh;overflow:auto}
 .leg{list-style:none;margin:0;padding:0;display:grid;gap:4px;font-size:14px;line-height:1.35}.leg li{display:grid;grid-template-columns:34px 1fr auto;gap:10px;align-items:center}.leg b{background:var(--c);color:#14232b;text-align:center;border:1px solid #0003}.way b{height:4px;border:0}.leg i{font-style:normal;color:var(--soft);white-space:nowrap}
 summary{cursor:pointer;min-height:44px;display:list-item;align-content:center;font-weight:600}

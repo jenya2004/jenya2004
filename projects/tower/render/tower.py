@@ -14,7 +14,7 @@ W = lambda deg, r, z=0.: np.stack(np.broadcast_arrays(np.asarray(r) * np.cos(np.
 
 def mats(warm=1.):
     M = {}
-    M['pearl'] = m_metal('pearl', rgb('#E9ECEE'), .34, var=.035, wave=.0016, metal=.55); M['bronze'] = m_metal('bronze', (.50, .275, .105), .37, var=.13, wave=.0016, metal=.96); M['graph'] = m_metal('graphite', (.055, .06, .067), .45, var=.10, metal=.5); M['belt'] = m_metal('belt', (.135, .115, .094), .42, var=.10, metal=.6)
+    M['pearl'] = m_metal('pearl', rgb('#E9ECEE'), .34, var=.035, wave=.0016, metal=.55); M['bronze'] = m_metal('bronze', (.40, .27, .155), .46, var=.13, wave=.0016, metal=.75); M['graph'] = m_metal('graphite', (.055, .06, .067), .45, var=.10, metal=.5); M['belt'] = m_metal('belt', (.082, .086, .094), .45, var=.10, metal=.5)
     M['glass'] = m_glass('glass'); M['spand'] = m_glass('spandrel', .13, (.62, .7, .67)); M['frit'] = m_plain('frit', (.30, .315, .32), .6, var=.05); M['dark'] = m_plain('gasket', (.012, .012, .013), .8, var=.05); M['room'] = m_room(); M['lamp'] = m_emit('lamp'); M['blind'] = m_blind()
     M['white'] = m_plain('white', (.78, .77, .74), .6, var=.05, scale=.6); M['conc'] = m_plain('conc', (.36, .345, .32), .75, var=.22, scale=.8, bump=.003, dirt=.2); M['clear'] = m_clear('clear'); M['steel'] = m_metal('steelpaint', (.70, .71, .71), .4, metal=.1); M['wood'] = m_wood('wood'); M['stone'] = m_stone('stone', polar=(0, 0, 24), tile=(1.2, .6), rough=.24, dirt=.05, vein=.16)
     return M
@@ -28,7 +28,7 @@ def facade(M, lamp=.12, night=.45, seed=3, door=True, zr=(0, 500), detail=lambda
     if ar: aa = np.degrees(np.arctan2(C['p'][:, :, 1].mean(1), C['p'][:, :, 0].mean(1))); keep &= np.abs((aa - ar[0] + 180) % 360 - 180) < ar[1]
     if door: aa = np.degrees(np.arctan2(C['p'][:, :, 1].mean(1), C['p'][:, :, 0].mean(1))); keep &= ~((C['z1'] < 3.1) & (np.abs(aa + 45) < 9.2))
     P = C['p'][keep]; K = {k: v[keep] for k, v in C.items() if k != 'p'}; N = len(P); A, B, Cc, Dd = (P[:, i] for i in range(4)); w = np.linalg.norm(B - A, axis=1); hl, hr = np.linalg.norm(Dd - A, axis=1), np.linalg.norm(Cc - B, axis=1); h = np.maximum((hl + hr) / 2, .05); n = np.cross(B - A, (Dd + Cc - A - B) / 2); n /= np.linalg.norm(n, axis=1)[:, None]
-    gold = K['groove'] > .30; belt = K['belt'] > 0; gar = K['gar'] > 0; ang = np.degrees(np.arctan2(P[:, :, 1].mean(1), P[:, :, 0].mean(1))); west = -n[:, 0] > .62; per = np.where(west, 2, 3); solid = (K['j'] % per == per - 1) & ~belt & ~gar & (K['groove'] < .005) & (K['use'] != 5); gl = ~solid & ~belt; low = h < 1.2; rnd = g.random(N).astype(np.float32)
+    gold = K['groove'] > .28; belt = K['belt'] > 0; gar = K['gar'] > 0; ang = np.degrees(np.arctan2(P[:, :, 1].mean(1), P[:, :, 0].mean(1))); west = -n[:, 0] > .62; per = np.where(west, 2, 3); solid = (K['j'] % per == per - 1) & ~belt & ~gar & (K['groove'] < .005) & (K['use'] != 5); gl = ~solid & ~belt; low = h < 1.2; rnd = g.random(N).astype(np.float32)
     def pt(ix, u, v, d): s, t = np.broadcast_to(u, len(ix))[:, None] / w[ix][:, None], np.broadcast_to(v, len(ix))[:, None] / h[ix][:, None]; return (A[ix] * (1 - s) + B[ix] * s) * (1 - t) + (Dd[ix] * (1 - s) + Cc[ix] * s) * t + n[ix] * np.broadcast_to(d, len(ix))[:, None]
     m = MB()
     def quad(ix, u0, u1, v0, v1, d, mat, tl=0., **k):
@@ -61,6 +61,16 @@ def facade(M, lamp=.12, night=.45, seed=3, door=True, zr=(0, 500), detail=lambda
         if not len(i): continue
         z = 0 * w[i]; wi, hi = w[i], h[i]; panel(i, z + g0, z + .07, z + g0, hi - g0, -.14, .03 if gd else .004, .006, mt); panel(i, wi - .07, wi - g0, z + g0, hi - g0, -.14, .03 if gd else .004, .006, mt); quad(i, z, wi, z, hi, -.45, 3); nb = 11
         for k in range(nb): v = hi * (k + .5) / nb; L = [pt(i, z + .07, v - .10, z - .005), pt(i, wi - .07, v - .10, z - .005), pt(i, wi - .07, v + .055, z - .13), pt(i, z + .07, v + .055, z - .13)]; m.quads(np.stack(L, 1), mt, rnd=rnd[i]); m.quads(np.stack([L[0] - [0, 0, .012], L[1] - [0, 0, .012], L[1], L[0]], 1), mt, rnd=rnd[i])
+    # решётка борозды: рёбра на стойках и полки (reports/9-groove-shade.py)
+    i = I(K['lat0'] > .02)
+    if len(i):
+        d = K['lat0'][i]; z = 0 * w[i]; hi = h[i]; q = lambda a: np.stack(a, 1); r = rnd[i]; t = .025
+        for a, b in ((-t, 0), (t, 1)): m.quads(q([pt(i, z + a, z, z + .01), pt(i, z + a, z, d), pt(i, z + a, hi, d), pt(i, z + a, hi, z + .01)][::1 if b else -1]), 1, rnd=r)
+        m.quads(q([pt(i, z - t, z, d), pt(i, z + t, z, d), pt(i, z + t, hi, d), pt(i, z - t, hi, d)]), 1, rnd=r)
+    i = I((K['lat0'] > .02) & (K['lat1'] > .02)); sh = K['shelf'][i]; one = sh == 1; ns = np.where(one, (K['sub'][i] == K['nsub'][i] - 1) * 1, np.round(sh / K['nsub'][i])).astype(int)
+    for k in range(ns.max() if len(i) else 0):
+        x = i[ns > k]; n_ = ns[ns > k]; v = h[x] * np.where(n_ == 1, .95, (k + .5) / n_); z = 0 * w[x]; a, b, wi, r = K['lat0'][x] * .97, K['lat1'][x] * .97, w[x], rnd[x]; q = lambda a: np.stack(a, 1); e = .03
+        m.quads(q([pt(x, z, v, a), pt(x, wi, v, b), pt(x, wi, v, z + .01), pt(x, z, v, z + .01)]), 1, rnd=r); m.quads(q([pt(x, z, v - e, z + .01), pt(x, wi, v - e, z + .01), pt(x, wi, v - e, b), pt(x, z, v - e, a)]), 1, rnd=r); m.quads(q([pt(x, z, v - e, a), pt(x, wi, v - e, b), pt(x, wi, v, b), pt(x, z, v, a)]), 1, rnd=r)
     m.obj('facade', [M[k] for k in ('pearl', 'bronze', 'belt', 'dark', 'glass', 'spand', 'frit')])
     if not rooms: return
     # ---------- комнаты ----------
@@ -143,6 +153,14 @@ def cap(M, pane=True):
             f = lambda c, y: np.array([c[0], np.clip(y, -abs(c[1]), abs(c[1])), c[2]]); Q = np.stack([f(p, y1), f(p, y0), f(q, y0), f(q, y1)])
             if np.ptp(Q[:, 1]) > .1: m.quads(Q[None], 0, rnd=g.random())
     m.obj('capglass', [M['clear']])
+    # тень среза выше 404 м, где людей нет: гладкие ламели над стеклом, 3 на переплёт, закрывают 80 % (суд, дело о вершине)
+    m = MB(); up = np.array([-.83, 0, .56]) * .10
+    for p, q in zip(cr[:-1], cr[1:]):
+        if min(p[2], q[2]) < 404: continue
+        for k in range(3):
+            f = lambda t, s_: np.array([p[0] + (q[0] - p[0]) * t, s_ * (abs(p[1]) + (abs(q[1]) - abs(p[1])) * t), p[2] + (q[2] - p[2]) * t]) + up; a, b = (k + .1) / 3, (k + .9) / 3
+            for s0, s1 in zip(np.linspace(-1, 1, 7)[:-1], np.linspace(-1, 1, 7)[1:]): m.quads(np.stack([f(a, s1 - .004), f(a, s0 + .004), f(b, s0 + .004), f(b, s1 - .004)])[None], 0, rnd=g.random())
+    m.obj('capshade', [M['pearl']])
 
 # ---------- низ ----------
 def podium(M, lamp=.3):

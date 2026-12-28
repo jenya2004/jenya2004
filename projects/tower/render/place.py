@@ -110,7 +110,7 @@ def hall(M, seed=4, sun_people=True):
         p = W(q, r, .13); planter(m, 8, p, 1.5, .38, 2); put(life.tree(h, cr, 60 + i, .38, .10, 30000, 'ficus', f'fic{i}'), p + [0, 0, .33], g.uniform(0, 6), 1, 'tree'); [put(sh[k % 3], p + [.95 * math.cos(k * .8), .95 * math.sin(k * .8), .32], k, g.uniform(.7, 1.1), 'shr') for k in range(8)]
     m.obj('hall', [fl, M['bronze'], M['limestone'], M['wood'], M['white'], m_plain('acoustic', (.70, .68, .63), .95, var=.04, scale=3), M['clear'], M['bronze'], soil()]); lm.obj('halllamps', [M['lamp']])
 def setup(M):
-    M['stone_v'] = m_stone('stone_v', (.60, .53, .43), (1.8, 1.5), .40, .006, (0, 0, 14), var=.12, vein=.55, dirt=.03, vertical=True); M['limestone'] = m_plain('limestone', (.55, .50, .43), .5, var=.10, scale=2.5, bump=.001); M['green'] = m_plain('green', (.075, .105, .03), .95, var=.45)
+    M['stone_v'] = m_stone('stone_v', (.60, .53, .43), (1.8, 1.5), .40, .006, (0, 0, 14), var=.08, vein=.22, dirt=.03, vertical=True); M['limestone'] = m_plain('limestone', (.55, .50, .43), .5, var=.10, scale=2.5, bump=.001); M['green'] = m_plain('green', (.075, .105, .03), .95, var=.45)
 
 def garden(M, z0=144., seed=5):
     """Полуденный сад 144–158,4 м: каменный пол, грядки, оливы и лавры, скамья у ядра, галереи и мостик-дуга"""

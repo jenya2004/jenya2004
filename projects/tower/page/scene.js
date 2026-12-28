@@ -83,11 +83,11 @@ function makeScene(canvas, G, onFrame) {
       float gd=step(3.5,e.x)*step(e.x,4.5),top=step(4.5,e.x)*step(e.x,5.5);
       if(top>.5){inn=vec3(.30,.24,.17)*(day*.45)+vec3(1.,.62,.28)*night*.55;}
       if(gd>.5){vec3 gr=mix(vec3(.10,.20,.07),vec3(.30,.40,.14),fb(q*vec2(.9,2.3)));inn=gr*(day*.55+night*.75)+vec3(1.,.68,.34)*night*.30;}
-      float gold=smoothstep(.27,.33,e.z);
+      float gold=smoothstep(.27,.29,e.z);
       float F=.10+.90*pow(1.-max(dot(V,N),0.),4.);F=mix(F,F*.75+.12,day);
-      F=mix(F,F*.72,gd);vec3 c=mix(inn*vec3(.90,.98,.96),rf*mix(vec3(.95,.99,1.),vec3(1.20,.80,.40),gold*.85),clamp(F+day*mix(.17,.10,gd),0.,1.));
+      F=mix(F,F*.72,gd);vec3 c=mix(inn*vec3(.90,.98,.96),rf*mix(vec3(.95,.99,1.),vec3(.98,.92,.84),gold*.8),clamp(F+day*mix(.17,.10,gd),0.,1.));
       float dl=max(dot(N,sun),0.)*day,am=.10+.42*day;
-      vec3 metal=mix(vec3(.80,.82,.84),vec3(.80,.45,.12),gold);           // жемчужный алюминий, в борозде золотистая бронза
+      vec3 metal=mix(vec3(.80,.82,.84),vec3(.52,.32,.15),gold);           // жемчужный алюминий, в борозде золотистая бронза
       vec3 ml=metal*(am*.8+dl*1.35+pow(max(dot(R,sun),0.),18.)*1.3*day)+metal*night*.05;
       float fade=1.-smoothstep(700.,2600.,dist);
       float sp=max(step(fract(q.y),.11),step(.955,fract(q.y)));       // край перекрытия
@@ -96,7 +96,7 @@ function makeScene(canvas, G, onFrame) {
         sol*=(1.-gd)*(1.-top)*(1.-step(.5,e.y))*(1.-step(.005,e.z));c=mix(c,ml*vec3(.93,.95,.98)+rf*.10,sol*.92); }   // глухие кассеты: каждая третья, на западе вторая
       c=mix(c,ml,ln(q.x,mix(.026,.115,gold))*mix(.75,.97,gold));
       if(e.y>.5){float s=.5+.5*sin(q.y*6.2831*7.);vec3 gp=mix(vec3(.10,.11,.125),metal,gold);c=gp*(am*.8+dl*1.2)*(.55+.45*mix(1.,s,fade))+rf*.10+night*mix(vec3(.10,.11,.14),vec3(1.,.60,.24)*.55,gold)*(1.-s*.5);}
-      c*=1.-.16*e.z*day;c+=gold*day*vec3(.30,.15,.03)*(.35+.65*dl);
+      c*=1.-.16*e.z*day;
       c+=gold*vec3(1.,.58,.22)*(.10+.42*e.z*e.z)*night;
       if(mode>.5){vec3 u=useC(e.x);c=u*(.34+.55*am+.5*dl)*(1.-.35*sp)*(1.-.25*e.z)+rf*.06;}
       if(back){if(inside>.5){float fr=max(ln(q.x/2.,.022),max(step(fract(q.y),.05),step(.97,fract(q.y))));if(fr<.5)discard;c=metal*(.10+.5*day+.9*max(dot(-N,sun),0.)*day)+night*metal*.35;}else c=mix(vec3(.16,.16,.17),inn,.5);}
@@ -108,6 +108,16 @@ function makeScene(canvas, G, onFrame) {
   const facade = new T.Mesh(fg, GLASS); facade.castShadow = true;
   facade.customDepthMaterial = new T.MeshDepthMaterial({ depthPacking: T.RGBADepthPacking, side: T.DoubleSide });
   const tower = new T.Group(), bones = new T.Group(); scene.add(tower, bones); tower.add(facade);
+
+  // ---------- решётка борозды: рёбра на стойках и полки, тень для летнего солнца ----------
+  const lv = [], li = [], tri = (...p) => { const n = lv.length / 3; for (const v of p) lv.push(v[0], v[2], -v[1]); li.push(n, n + 1, n + 2, n, n + 2, n + 3); };
+  const LP = (j, z, d) => { const a = j / NP * 2 * Math.PI, r = G.r(a, z), e = .004, x = (G.r(a + e, z) - G.r(a - e, z)) / (2 * e), l = Math.hypot(r, x), c = Math.cos(a), s = Math.sin(a), nx = (r * c + x * s) / l, ny = (r * s - x * c) / l; return [r * c + nx * d, r * s + ny * d, z]; };
+  for (const f of G.floors) { if (f.z >= G.WALL) continue; const zb = f.z < 9 ? 7 : f.z + .03, lv0 = G.shelves(f);
+    for (let j = 0; j < NP; j++) { const a = j / NP * 2 * Math.PI, d = G.lattice(a, f.z + f.h / 2), d2 = G.lattice((j + 1) / NP * 2 * Math.PI, f.z + f.h / 2); if (d < .02 && d2 < .02) continue; const t = .035 / G.R(f.z) * NP / 2 / Math.PI;
+      if (d > .02) { tri(LP(j - t, zb, .02), LP(j - t, zb, d), LP(j - t, f.z + f.h, d), LP(j - t, f.z + f.h, .02)); tri(LP(j + t, zb, .02), LP(j + t, zb, d), LP(j + t, f.z + f.h, d), LP(j + t, f.z + f.h, .02)); tri(LP(j - t, zb, d), LP(j + t, zb, d), LP(j + t, f.z + f.h, d), LP(j - t, f.z + f.h, d)); }
+      for (const z of lv0) { const u = d * .97, w = d2 * .97; for (const q of [0, -.05]) tri(LP(j, z + q, .02), LP(j + 1, z + q, .02), LP(j + 1, z + q, w), LP(j, z + q, u)); tri(LP(j, z - .05, u), LP(j + 1, z - .05, w), LP(j + 1, z, w), LP(j, z, u)); } } }
+  let lg = new T.BufferGeometry(); lg.setAttribute('position', new T.Float32BufferAttribute(lv, 3)); lg.setIndex(li); lg = lg.toNonIndexed(); lg.computeVertexNormals();
+  const LATM = new T.MeshStandardMaterial({ color: lin('#a06a3a'), metalness: .35, roughness: .6, side: T.DoubleSide, clippingPlanes: CP, emissive: lin('#ff9c3a'), emissiveIntensity: 0 }), lattice = new T.Mesh(lg, LATM); lattice.castShadow = true; tower.add(lattice);
 
   // ---------- обычные материалы ----------
   const std = (c, o = {}) => new T.MeshStandardMaterial({ color: lin(c), roughness: .85, metalness: 0, ...o });
@@ -211,6 +221,6 @@ function makeScene(canvas, G, onFrame) {
   api.setInside = (on, c) => { api.inside = !!on; U.inside.value = on ? 1 : 0; const w = on ? 55 : 760; sc.left = sc.bottom = -w; sc.right = sc.top = w; sc.updateProjectionMatrix(); api.focus = on ? c : null; facade.castShadow = !on && api.tower.visible; if (on) { tower.visible = bones.visible = true; } M.steel.color.copy(lin(on ? '#cfc8bb' : '#3f6f96')); M.core.color.copy(lin(on ? '#d9cdb8' : '#8d9298')); M.brace.color.copy(lin(on ? '#dfe3e5' : '#c4582c')); if (api.sunArg) api.light(...api.sunArg); };
   // встать в точку и смотреть: угол места, радиус, высота глаз, куда (градусы от востока), наклон
   api.stand = (deg, r, y, head, pitch = 0, fov = 68, now) => { const D = G.D, h = head * D, d = .5, cp = Math.cos(pitch), x = r * Math.cos(deg * D), z = -r * Math.sin(deg * D); api.setInside(1, [x, y, z]); api.go({ a: Math.atan2(-Math.cos(h), Math.sin(h)), p: -pitch, d, fov, t: [x + cp * Math.cos(h) * d, y + Math.sin(pitch) * d, z - cp * Math.sin(h) * d] }, now); };
-  api.uses = on => { U.mode.value = on ? 1 : 0; api.draw(); };
+  api.uses = on => { U.mode.value = on ? 1 : 0; lattice.visible = !on; api.draw(); };
   bones.visible = false; api.size(); return api;
 }

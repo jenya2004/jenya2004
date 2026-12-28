@@ -7,11 +7,11 @@ const out = { floors: G.floors.map(f => ({ ...f, void: G.voidAt(f), core: G.core
 // ---------- кассеты: по одной на этаж, высокие этажи делятся на ряды около 3 м (отчёт 4) ----------
 const NP = G.panels, rows = [...G.floors]; for (let z = G.LAST, i = 100; z < G.H; z += 4, i++) rows.push({ i, z, h: 4, use: 'top', seg: 8, j: 9, belt: false });
 const pt = (j, q) => { const a = j / NP * 2 * Math.PI, z = G.zcap(a, q), r = G.r(a, z); return [r * Math.cos(a), r * Math.sin(a), z]; };
-const C = out.cassettes = { p: [], row: [], sub: [], nsub: [], j: [], use: [], belt: [], groove: [], gar: [], z0: [], z1: [] };
-for (const f of rows) { const n = f.h > 5.9 ? Math.round(f.h / 3) : 1; for (let s = 0; s < n; s++) for (let j = 0; j < NP; j++) {
+const C = out.cassettes = { p: [], row: [], sub: [], nsub: [], shelf: [], j: [], use: [], belt: [], groove: [], gar: [], lat0: [], lat1: [], z0: [], z1: [] };
+for (const f of rows) { const sh = f.use === 'top' ? 0 : G.shelves(f).length && G.wide(f) ? 1 : G.shelves(f).length, n = f.h > 5.9 ? Math.round(f.h / 3) : 1; for (let s = 0; s < n; s++) for (let j = 0; j < NP; j++) {
   const z0 = f.z + f.h * s / n, z1 = f.z + f.h * (s + 1) / n, a = (j + .5) / NP * 2 * Math.PI, q = [pt(j, z0), pt(j + 1, z0), pt(j + 1, z1), pt(j, z1)];
   if (f.z >= G.WALL && q[2][2] - q[1][2] + q[3][2] - q[0][2] < .02) continue;
-  C.p.push(...q.flat().map(r3)); C.row.push(f.i); C.sub.push(s); C.nsub.push(n); C.j.push(j); C.use.push(G.uses[f.use].id); C.belt.push(+f.belt); C.groove.push(r3(G.groove(a, (z0 + z1) / 2))); C.gar.push(+(f.i < 100 && G.inGarden(a, f))); C.z0.push(r3(z0)); C.z1.push(r3(z1)); } }
+  C.p.push(...q.flat().map(r3)); C.row.push(f.i); C.sub.push(s); C.nsub.push(n); C.shelf.push(sh); C.j.push(j); C.use.push(G.uses[f.use].id); C.belt.push(+f.belt); C.groove.push(r3(G.groove(a, (z0 + z1) / 2))); C.lat0.push(r3(G.lattice(j / NP * 2 * Math.PI, Math.max(6.01, (z0 + z1) / 2) * (z0 >= 6)))); C.lat1.push(r3(G.lattice((j + 1) / NP * 2 * Math.PI, (z0 + z1) / 2 * (z0 >= 6)))); C.gar.push(+(f.i < 100 && G.inGarden(a, f))); C.z0.push(r3(z0)); C.z1.push(r3(z1)); } }
 
 // ---------- края перекрытий: то же правило, что в ../page/scene.js ----------
 const K = 360, edge = (f, z, k) => { const a = k / K * 2 * Math.PI; let r = G.r(a, z) - .34; const w = f ? G.voidAt(f) : 0; if (w && Math.abs(G.wrap(a / D - G.phi(f.z))) < w) r = Math.min(r, G.core(z) + 2.5);

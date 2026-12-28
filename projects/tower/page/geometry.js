@@ -21,6 +21,10 @@ const G = (() => {
   const garden = k => k === 0 ? [75, 3] : k === 3 || k === 6 ? [40, 3] : [30, 1];
   const voidAt = f => { const [w, n] = garden(f.seg); return f.seg < 8 && f.j >= 1 && f.j <= n ? w : 0; };
   const inGarden = (a, f) => { const [w, n] = garden(f.seg); return f.seg < 8 && f.j <= n && Math.abs(wrap(a / D - phi(f.z))) < w; };
-  return { D, H, WALL, LAST, lat: 41.3, R, phi, dent, r, groove, rim, rimX, zcap, wrap, uses, floors, core, garden, voidAt, inGarden, panels: 156 };
+  // наружная бронзовая решётка борозды (reports/9-groove-shade.py): вынос рёбер и полок, м; высоты полок на этаже
+  const lat_ = (a, z) => { const t = Math.min(1, Math.max(0, (groove(a, z) - .28) / .16)); return z < 6 || z > WALL ? 0 : .4 * t * t * (3 - 2 * t); };
+  const wide = f => f.use === 'pub' || f.seg < 8 && f.j <= garden(f.seg)[1];                       // сады: одна полка под швом, вид открыт; над главным входом до 48 м полок нет: лёд
+  const shelves = f => { if (f.z >= WALL) return []; if (f.seg === 0) return []; if (wide(f)) { return [f.z + f.h - .15]; } const n = Math.round(f.h / (f.z < 288 ? .6 : f.z < 331 ? .5 : .4)); return [...Array(n).keys()].map(k => f.z + f.h * (k + .5) / n); };   // полки мимо уровня глаз
+  return { D, H, WALL, LAST, lat: 41.3, R, phi, dent, r, groove, rim, rimX, zcap, wrap, uses, floors, core, garden, voidAt, inGarden, lattice: lat_, shelves, wide, panels: 156 };
 })();
 if (typeof module !== 'undefined') module.exports = G;

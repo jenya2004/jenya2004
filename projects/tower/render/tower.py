@@ -14,7 +14,7 @@ W = lambda deg, r, z=0.: np.stack(np.broadcast_arrays(np.asarray(r) * np.cos(np.
 
 def mats(warm=1.):
     M = {}
-    M['pearl'] = m_metal('pearl', rgb('#E9ECEE'), .34, var=.035, wave=.0016, metal=.55); M['bronze'] = m_metal('bronze', (.50, .275, .105), .37, var=.13, wave=.0016, metal=.96); M['graph'] = m_metal('graphite', (.055, .06, .067), .45, var=.10, metal=.5)
+    M['pearl'] = m_metal('pearl', rgb('#E9ECEE'), .34, var=.035, wave=.0016, metal=.55); M['bronze'] = m_metal('bronze', (.50, .275, .105), .37, var=.13, wave=.0016, metal=.96); M['graph'] = m_metal('graphite', (.055, .06, .067), .45, var=.10, metal=.5); M['belt'] = m_metal('belt', (.135, .115, .094), .42, var=.10, metal=.6)
     M['glass'] = m_glass('glass'); M['spand'] = m_glass('spandrel', .13, (.62, .7, .67)); M['frit'] = m_plain('frit', (.30, .315, .32), .6, var=.05); M['dark'] = m_plain('gasket', (.012, .012, .013), .8, var=.05); M['room'] = m_room(); M['lamp'] = m_emit('lamp'); M['blind'] = m_blind()
     M['white'] = m_plain('white', (.78, .77, .74), .6, var=.05, scale=.6); M['conc'] = m_plain('conc', (.36, .345, .32), .75, var=.22, scale=.8, bump=.003, dirt=.2); M['clear'] = m_clear('clear'); M['steel'] = m_metal('steelpaint', (.70, .71, .71), .4, metal=.1); M['wood'] = m_wood('wood'); M['stone'] = m_stone('stone', polar=(0, 0, 24), tile=(1.2, .6), rough=.24, dirt=.05, vein=.16)
     return M
@@ -61,7 +61,7 @@ def facade(M, lamp=.12, night=.45, seed=3, door=True, zr=(0, 500), detail=lambda
         if not len(i): continue
         z = 0 * w[i]; wi, hi = w[i], h[i]; panel(i, z + g0, z + .07, z + g0, hi - g0, -.14, .03 if gd else .004, .006, mt); panel(i, wi - .07, wi - g0, z + g0, hi - g0, -.14, .03 if gd else .004, .006, mt); quad(i, z, wi, z, hi, -.45, 3); nb = 11
         for k in range(nb): v = hi * (k + .5) / nb; L = [pt(i, z + .07, v - .10, z - .005), pt(i, wi - .07, v - .10, z - .005), pt(i, wi - .07, v + .055, z - .13), pt(i, z + .07, v + .055, z - .13)]; m.quads(np.stack(L, 1), mt, rnd=rnd[i]); m.quads(np.stack([L[0] - [0, 0, .012], L[1] - [0, 0, .012], L[1], L[0]], 1), mt, rnd=rnd[i])
-    m.obj('facade', [M[k] for k in ('pearl', 'bronze', 'graph', 'dark', 'glass', 'spand', 'frit')])
+    m.obj('facade', [M[k] for k in ('pearl', 'bronze', 'belt', 'dark', 'glass', 'spand', 'frit')])
     if not rooms: return
     # ---------- комнаты ----------
     q = MB(); lm = MB(); bl = MB(); det = detail(P); floors = J['floors']; byrow = {}

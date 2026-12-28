@@ -21,6 +21,6 @@ const G = (() => {
   const garden = k => k === 0 ? [75, 3] : k === 3 || k === 6 ? [40, 3] : [30, 1];
   const voidAt = f => { const [w, n] = garden(f.seg); return f.seg < 8 && f.j >= 1 && f.j <= n ? w : 0; };
   const inGarden = (a, f) => { const [w, n] = garden(f.seg); return f.seg < 8 && f.j <= n && Math.abs(wrap(a / D - phi(f.z))) < w; };
-  return { D, H, WALL, LAST, lat: 51.1, R, phi, dent, r, groove, rim, rimX, zcap, wrap, uses, floors, core, garden, voidAt, inGarden, panels: 156 };
+  return { D, H, WALL, LAST, lat: 41.3, R, phi, dent, r, groove, rim, rimX, zcap, wrap, uses, floors, core, garden, voidAt, inGarden, panels: 156 };
 })();
 if (typeof module !== 'undefined') module.exports = G;

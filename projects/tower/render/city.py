@@ -97,6 +97,10 @@ def build(cam, look, fov, far=7000., keep=700., lit=.3, lamp=.12, seed=4, near_t
             pk = onriver(c, 30) or g.random() < (.10 if r > 300 else 0) or (r < 420 and abs((math.degrees(math.atan2(c[1], c[0])) - park_dir + 180) % 360 - 180) < 28); pads.quads(np.array([[*p, .15] for p in q])[None], 1 if pk else 0); [side.strip(np.array([[*q[a], z_] for z_ in (.0,)] + [[*q[(a + 1) % 4], .0]]), np.array([[*q[a], .15], [*q[(a + 1) % 4], .15]]), 0) for a in range(4)] if r < 900 else None; used += 1
             if r < 900:
                 for a in range(4): p0, p1 = q[a], q[(a + 1) % 4]; d_ = (p1 - p0) / np.linalg.norm(p1 - p0); nr_ = np.array([-d_[1], d_[0]]); Z = lambda p, w_, z: np.array([*(p + nr_ * w_), z]); ary.quads(np.array([[Z(p0 + d_ * 3, 1.3, .16), Z(p1 - d_ * 3, 1.3, .16), Z(p1 - d_ * 3, 1.8, .16), Z(p0 + d_ * 3, 1.8, .16)]]), 1); [ary.quads(np.array([[Z(p0 + d_ * 3, w0, .25), Z(p1 - d_ * 3, w0, .25), Z(p1 - d_ * 3, w0 + .16, .25), Z(p0 + d_ * 3, w0 + .16, .25)], [Z(p0 + d_ * 3, w0, .15), Z(p1 - d_ * 3, w0, .15), Z(p1 - d_ * 3, w0, .25), Z(p0 + d_ * 3, w0, .25)], [Z(p0 + d_ * 3, w0 + .16, .25), Z(p1 - d_ * 3, w0 + .16, .25), Z(p1 - d_ * 3, w0 + .16, .15), Z(p0 + d_ * 3, w0 + .16, .15)]]), 0) for w0 in (1.14, 1.8)]
+            if r < 5200:                                                                                                    # платаны вдоль улицы и арыка, с пропусками
+                for L_, f_ in ((sx, lambda u: (u, 2.6)), (sx, lambda u: (u, sy - 2.6)), (sy, lambda u: (2.6, u)), (sy, lambda u: (sx - 2.6, u))):
+                    for u in np.arange(7, L_ - 5, 8. if r < 2600 else 11.):
+                        if g.random() < .86: Tf.append((*loc(*(np.array(f_(u + g.normal(0, .5))))), .15))
             if pk:
                 n = int(sx * sy / (150 if r < 2500 else 400) * dens); P = np.stack([g.uniform(4, sx - 4, n), g.uniform(4, sy - 4, n)], 1); v = np.sin(P[:, 0] / 23 + r) + np.cos(P[:, 1] / 19); P = P[v > -.35]
                 for p in P:
@@ -125,8 +129,8 @@ def build(cam, look, fov, far=7000., keep=700., lit=.3, lamp=.12, seed=4, near_t
                 if g.random() < .4: add(sx / 2, sy / 2, ch(Lo[2:]))
             elif t < .93: [add(g.uniform(18, sx - 18), g.uniform(18, sy - 18), ch(Pt), g.random() < .5) for _ in range(5)]
             else: [add(sx / 2, v, ch(S), False) for v in np.arange(20, sy - 12, 34)]
-            if r < 3500:
-                n = int(sx * sy / (120 if r < 1800 else 190) * dens); P = np.stack([g.uniform(8, sx - 8, n), g.uniform(8, sy - 8, n)], 1)
+            if r < 4500:
+                n = int(sx * sy / (105 if r < 1800 else 145) * dens); P = np.stack([g.uniform(8, sx - 8, n), g.uniform(8, sy - 8, n)], 1)
                 for u, v in P:
                     if all(abs(u - U) > A / 2 + 2.5 or abs(v - V) > B_ / 2 + 2.5 for U, V, A, B_ in B): Tf.append((*loc(u, v), .15))
                 for _ in range(int(3 * dens)):                                                                          # стоянка во дворе

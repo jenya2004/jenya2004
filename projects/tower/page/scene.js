@@ -9,7 +9,7 @@ function makeScene(canvas, G, onFrame) {
   const cut = new T.Plane(new T.Vector3(0, -1, 0), 1e4), side = new T.Plane(new T.Vector3(0, 0, -1), 1e4), CP = [cut, side];
   const lin = c => new T.Color(c).convertSRGBToLinear(), V3 = (x, y, z) => new T.Vector3(x, y, z);
   let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
-  const U = { sun: { value: V3(0, 1, 0) }, night: { value: 0 }, winter: { value: 1 }, eye: { value: cam.position }, mode: { value: 0 }, haze: { value: new T.Color() }, warm: { value: 0 } };
+  const U = { sun: { value: V3(0, 1, 0) }, night: { value: 0 }, winter: { value: 1 }, eye: { value: cam.position }, mode: { value: 0 }, haze: { value: new T.Color() }, inside: { value: 0 } };
 
   // ---------- небо: одна формула для фона и для отражений в стекле ----------
   const SKY = `
@@ -26,10 +26,10 @@ function makeScene(canvas, G, onFrame) {
     float tw=low*smoothstep(-.22,.03,sun.y);
     c=mix(c,vec3(1.,.47,.20),tw*pow(az,2.)*exp(-up*5.)*.85);
     c=mix(c,vec3(.62,.36,.50),tw*(1.-az*.6)*exp(-up*7.)*.35);
-    c+=vec3(1.,.86,.62)*(pow(s,900.)*28.+pow(s,24.)*.22)*smoothstep(-.03,.04,sun.y);
+    c+=vec3(1.,.86,.62)*(pow(s,5200.)*30.+pow(s,420.)*.55+pow(s,24.)*.16)*smoothstep(-.03,.04,sun.y);
     if(d.y>.015){vec2 q=d.xz/(d.y+.12);float k=smoothstep(.50,.86,fb(q*1.15+vec2(3.1,1.7)))*smoothstep(.015,.16,d.y);
       vec3 cl=mix(vec3(.05,.06,.10),mix(vec3(.96,.97,1.),vec3(1.,.62,.42),tw*.8),max(day,tw*.5));c=mix(c,cl,k*.62);
-      c+=stars*night*step(.9985,h1(floor(d.xz/(d.y+.4)*190.)))*vec3(.8,.85,1.)*(1.-k);}
+      c+=stars*smoothstep(.75,1.,night)*step(.9985,h1(floor(d.xz/(d.y+.4)*190.)))*vec3(.8,.85,1.)*(1.-k);}
     return c;}`;
   const sky = new T.Mesh(new T.SphereGeometry(6000, 48, 24), new T.ShaderMaterial({ side: T.BackSide, depthWrite: false, uniforms: U,
     vertexShader: 'varying vec3 d;void main(){d=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
@@ -38,13 +38,15 @@ function makeScene(canvas, G, onFrame) {
 
   // ---------- фасад: плоские панели по этажам ----------
   const NP = G.panels, pos = [], nor = [], uv = [], ex = [];
-  const P = (j, z) => { const a = j / NP * 2 * Math.PI, r = G.r(a, z); return V3(r * Math.cos(a), z, -r * Math.sin(a)); };
+  const P = (j, q) => { const a = j / NP * 2 * Math.PI, z = G.zcap(a, q), r = G.r(a, z); return V3(r * Math.cos(a), z, -r * Math.sin(a)); };
   const quad = (a, b, c, d, u, v, e) => { // a,b низ; c,d верх (c над b)
     const n = b.clone().sub(a).cross(d.clone().sub(a)).normalize(), q = [[a, u, v], [b, u + 1, v], [c, u + 1, v + 1], [a, u, v], [c, u + 1, v + 1], [d, u, v + 1]];
     for (const [p, x, y] of q) { pos.push(p.x, p.y, p.z); nor.push(n.x, n.y, n.z); uv.push(x, y); ex.push(...e); } };
-  for (const f of G.floors) for (let j = 0; j < NP; j++) {
-    const a = (j + .5) / NP * 2 * Math.PI, g = G.groove(a, f.z);
-    quad(P(j, f.z), P(j + 1, f.z), P(j + 1, f.z + f.h), P(j, f.z + f.h), j, f.i, [G.uses[f.use].id, f.belt ? 1 : 0, g]); }
+  const rows = [...G.floors]; for (let z = G.LAST, i = 100; z < G.H; z += 4, i++) rows.push({ i, z, h: 4, use: 'top', seg: 8, j: 9, belt: false });
+  for (const f of rows) for (let j = 0; j < NP; j++) {
+    const a = (j + .5) / NP * 2 * Math.PI, q = [P(j, f.z), P(j + 1, f.z), P(j + 1, f.z + f.h), P(j, f.z + f.h)];
+    if (f.z >= G.WALL && q[2].y - q[1].y + q[3].y - q[0].y < .02) continue;                 // выше среза стены нет
+    quad(...q, j, f.i, [G.uses[f.i < 100 && G.inGarden(a, f) ? 'gar' : f.use].id, f.belt ? 1 : 0, G.groove(a, f.z + f.h / 2)]); }
   const fg = new T.BufferGeometry(); fg.setAttribute('position', new T.Float32BufferAttribute(pos, 3)); fg.setAttribute('normal', new T.Float32BufferAttribute(nor, 3)); fg.setAttribute('uv', new T.Float32BufferAttribute(uv, 2)); fg.setAttribute('ex', new T.Float32BufferAttribute(ex, 3));
   const useCol = Object.values(G.uses).sort((a, b) => a.id - b.id).map(u => { const c = lin(u.color); return `if(k<${u.id}.5)return vec3(${c.r.toFixed(3)},${c.g.toFixed(3)},${c.b.toFixed(3)});`; }).join('');
   const GLASS = new T.ShaderMaterial({ uniforms: U, clipping: true, clippingPlanes: CP, side: T.DoubleSide,
@@ -53,7 +55,7 @@ function makeScene(canvas, G, onFrame) {
     void main(){e=ex;q=uv;wn=normal;wp=position;vec4 mvPosition=modelViewMatrix*vec4(position,1.);gl_Position=projectionMatrix*mvPosition;
     #include <clipping_planes_vertex>
     }`,
-    fragmentShader: SKY + `uniform vec3 eye;uniform float mode;varying vec3 wp,wn,e;varying vec2 q;
+    fragmentShader: SKY + `uniform vec3 eye;uniform float mode,inside;varying vec3 wp,wn,e;varying vec2 q;
     #include <clipping_planes_pars_fragment>
     vec3 useC(float k){${useCol}return vec3(1.);}
     float ln(float x,float w){float f=max(fwidth(x),1e-4),d=abs(fract(x+.5)-.5);return mix(clamp((w+f*.5-d)/f,0.,1.)*min(1.,2.*w/f+.25),2.*w,smoothstep(.25,.7,f));}
@@ -78,21 +80,26 @@ function makeScene(canvas, G, onFrame) {
       float on=step(e.x<1.5?.46:.40,k)*smoothstep(.35,-.02,sun.y);
       on=mix(on,.52*smoothstep(.35,-.02,sun.y),smoothstep(.35,1.1,fwidth(q.x)));vec3 lamp=mix(vec3(1.,.72,.42),vec3(.92,.92,.95),step(.72,k2)*step(e.x,1.5));
       vec3 inn=wall*(day*.16+on*lamp*(1.05+.7*step(.82,hit.y)))+e.z*vec3(1.,.55,.22)*.10*night;
-      if(e.x>3.5&&e.x<4.5){vec3 gr=mix(vec3(.10,.20,.07),vec3(.30,.40,.14),fb(q*vec2(.9,2.3)));inn=gr*(day*.55+night*.75)+vec3(1.,.68,.34)*night*.22;}
+      float gd=step(3.5,e.x)*step(e.x,4.5),top=step(4.5,e.x)*step(e.x,5.5);
+      if(top>.5){inn=vec3(.30,.24,.17)*(day*.45)+vec3(1.,.62,.28)*night*.55;}
+      if(gd>.5){vec3 gr=mix(vec3(.10,.20,.07),vec3(.30,.40,.14),fb(q*vec2(.9,2.3)));inn=gr*(day*.55+night*.75)+vec3(1.,.68,.34)*night*.30;}
+      float gold=smoothstep(.27,.33,e.z);
       float F=.10+.90*pow(1.-max(dot(V,N),0.),4.);F=mix(F,F*.75+.12,day);
-      vec3 c=mix(inn*vec3(.86,.97,.94),rf*vec3(.93,.99,1.),clamp(F+day*.16,0.,1.));
+      F=mix(F,F*.72,gd);vec3 c=mix(inn*vec3(.90,.98,.96),rf*mix(vec3(.95,.99,1.),vec3(1.20,.80,.40),gold*.85),clamp(F+day*mix(.17,.10,gd),0.,1.));
       float dl=max(dot(N,sun),0.)*day,am=.10+.42*day;
-      vec3 metal=vec3(.72,.44,.27);                                   // бронза поясов и переплётов
+      vec3 metal=mix(vec3(.80,.82,.84),vec3(.80,.45,.12),gold);           // жемчужный алюминий, в борозде золотистая бронза
       vec3 ml=metal*(am*.8+dl*1.35+pow(max(dot(R,sun),0.),18.)*1.3*day)+metal*night*.05;
       float fade=1.-smoothstep(700.,2600.,dist);
       float sp=max(step(fract(q.y),.11),step(.955,fract(q.y)));       // край перекрытия
       float vf=fwidth(q.y);sp=mix(sp,.16,smoothstep(.3,.8,vf));c=mix(c,vec3(.36,.40,.43)*(am*.55+dl*.8)+rf*.22,sp*.78);
-      c=mix(c,ml,ln(q.x,.032)*.85);
-      if(e.y>.5){float s=.5+.5*sin(q.y*6.2831*7.);c=ml*(.45+.55*mix(1.,s,fade))+night*vec3(1.,.55,.22)*.42*(1.-s*.6);}
-      c*=1.-.34*e.z*(1.-.4*night);
-      c+=e.z*vec3(1.,.62,.32)*.16*night;
+      { float west=step(.62,-N.x),per=mix(3.,2.,west),sol=step(per-1.5,mod(id.x,per)),av=1./per;sol=mix(sol,av,smoothstep(.35,1.,fwidth(q.x)));
+        sol*=(1.-gd)*(1.-top)*(1.-step(.5,e.y))*(1.-step(.005,e.z));c=mix(c,ml*vec3(.93,.95,.98)+rf*.10,sol*.92); }   // глухие кассеты: каждая третья, на западе вторая
+      c=mix(c,ml,ln(q.x,mix(.026,.115,gold))*mix(.75,.97,gold));
+      if(e.y>.5){float s=.5+.5*sin(q.y*6.2831*7.);vec3 gp=mix(vec3(.10,.11,.125),metal,gold);c=gp*(am*.8+dl*1.2)*(.55+.45*mix(1.,s,fade))+rf*.10+night*mix(vec3(.10,.11,.14),vec3(1.,.60,.24)*.55,gold)*(1.-s*.5);}
+      c*=1.-.16*e.z*day;c+=gold*day*vec3(.30,.15,.03)*(.35+.65*dl);
+      c+=gold*vec3(1.,.58,.22)*(.10+.42*e.z*e.z)*night;
       if(mode>.5){vec3 u=useC(e.x);c=u*(.34+.55*am+.5*dl)*(1.-.35*sp)*(1.-.25*e.z)+rf*.06;}
-      if(back)c=mix(vec3(.10,.10,.11),inn,.5);
+      if(back){if(inside>.5){float fr=max(ln(q.x/2.,.022),max(step(fract(q.y),.05),step(.97,fract(q.y))));if(fr<.5)discard;c=metal*(.10+.5*day+.9*max(dot(-N,sun),0.)*day)+night*metal*.35;}else c=mix(vec3(.16,.16,.17),inn,.5);}
       c=mix(c,haze,1.-exp(-dist*dist*2.2e-8));
       gl_FragColor=vec4(c,1.);
       #include <tonemapping_fragment>
@@ -104,19 +111,23 @@ function makeScene(canvas, G, onFrame) {
 
   // ---------- обычные материалы ----------
   const std = (c, o = {}) => new T.MeshStandardMaterial({ color: lin(c), roughness: .85, metalness: 0, ...o });
-  const M = { conc: std('#b9b4aa', { side: T.DoubleSide, clippingPlanes: CP }), slab: std('#ddd6c8', { side: T.DoubleSide, clippingPlanes: CP }), steel: std('#b5673a', { metalness: .35, roughness: .5, clippingPlanes: CP }), core: std('#8d9298', { side: T.DoubleSide, clippingPlanes: CP }), stone: std('#cfc8ba'), bronze: std('#a5623a', { metalness: .55, roughness: .42, side: T.DoubleSide }), wood: std('#a86f3f'), leaf: std('#4d6a37', { flatShading: true }), pine: std('#2f4a35', { flatShading: true }), bark: std('#5b4636'), dark: std('#22262b'), water: std('#5f8fa3', { roughness: .12, metalness: .2 }), glow: new T.MeshBasicMaterial({ color: lin('#ffc98a') }) };
+  const M = { conc: std('#b9b4aa', { side: T.DoubleSide, clippingPlanes: CP }), slab: std('#ffffff', { vertexColors: true, side: T.DoubleSide, clippingPlanes: CP }), steel: std('#3f6f96', { metalness: .25, roughness: .5, clippingPlanes: CP }), post: std('#dfe3e6', { metalness: .3, roughness: .5, clippingPlanes: CP }), brace: std('#c4582c', { metalness: .25, roughness: .5, clippingPlanes: CP }), core: std('#8d9298', { side: T.DoubleSide, clippingPlanes: CP }), stone: std('#cfc8ba'), bronze: std('#b9812f', { metalness: .55, roughness: .42, side: T.DoubleSide }), wood: std('#a86f3f'), leaf: std('#4d6a37', { flatShading: true }), pine: std('#2f4a35', { flatShading: true }), bark: std('#5b4636'), dark: std('#22262b'), water: std('#5f8fa3', { roughness: .12, metalness: .2 }), glow: new T.MeshBasicMaterial({ color: lin('#ffc98a') }) };
+  const api0 = {};
   const mesh = (g, m, p, o = {}) => { const x = new T.Mesh(g, m); if (o.at) x.position.set(...o.at); x.castShadow = o.cast !== false; x.receiveShadow = true; p.add(x); return x; };
   const inst = (g, m, list, p, cast = true) => { const x = new T.InstancedMesh(g, m, list.length), o = new T.Object3D(); list.forEach((l, i) => { o.position.set(l[0], l[1], l[2]); o.scale.set(l[3], l[4], l[5]); o.rotation.set(0, l[6] || 0, 0); o.updateMatrix(); x.setMatrixAt(i, o.matrix); if (l[7]) x.setColorAt(i, l[7]); }); x.castShadow = cast; x.receiveShadow = true; p.add(x); return x; };
 
   // ---------- перекрытия, ядро, колонны, пояса ----------
-  { const v = [], idx = [], K = 120; const rim = (z, k) => { const a = k / K * 2 * Math.PI, r = G.r(a, z) - .35; return [r * Math.cos(a), z, -r * Math.sin(a)]; };
-    for (const f of [...G.floors, { z: G.top }]) for (const y of [0, -.45]) { const s = v.length / 3; v.push(0, f.z + y, 0); for (let k = 0; k <= K; k++) { const p = rim(f.z, k); v.push(p[0], f.z + y, p[2]); } for (let k = 1; k <= K; k++) y ? idx.push(s, s + k + 1, s + k) : idx.push(s, s + k, s + k + 1); if (y) { const t = s - K - 2; for (let k = 1; k <= K; k++) idx.push(t + k, s + k, s + k + 1, t + k, s + k + 1, t + k + 1); } }
-    const g = new T.BufferGeometry(); g.setAttribute('position', new T.Float32BufferAttribute(v, 3)); g.setIndex(idx); g.computeVertexNormals(); mesh(g, M.slab, bones, { cast: false }); }
+  { const v = [], c = [], idx = [], K = 180, tint = Object.fromEntries(Object.entries(G.uses).map(([k, u]) => [k, lin('#e6dfd2').lerp(lin(u.color), .42)]));
+    const edge = (f, z, k) => { const a = k / K * 2 * Math.PI; let r = G.r(a, z) - .3; const w = f ? G.voidAt(f) : 0; if (w && Math.abs(G.wrap(a / G.D - G.phi(f.z))) < w) r = Math.min(r, G.core(z) + 2.5);
+      if (f && (f.z === 388 || f.z === 392) && Math.cos(a) < 0 && Math.abs(5.3 * Math.tan(a)) < 9.2) r = Math.min(r, -5.3 / Math.cos(a)); if (z > G.WALL) { const lim = G.rimX(z + (f ? f.h : 0)); if (r * Math.cos(a) < lim) r = Math.cos(a) < 0 && lim < 0 ? lim / Math.cos(a) : Math.max(0, .1); } return [Math.max(.1, r) * Math.cos(a), -Math.max(.1, r) * Math.sin(a)]; };
+    for (const f of [...G.floors, null]) { const z = f ? f.z : G.LAST, col = tint[f ? f.use : 'top'], S = []; for (const y of [0, -.42]) { S.push(v.length / 3); v.push(0, z + y, 0); c.push(col.r, col.g, col.b); for (let k = 0; k <= K; k++) { const p = edge(f, z, k); v.push(p[0], z + y, p[1]); c.push(col.r, col.g, col.b); } }
+      for (let k = 1; k <= K; k++) { const [t, u] = S; idx.push(t, t + k, t + k + 1, u, u + k + 1, u + k, t + k, u + k, u + k + 1, t + k, u + k + 1, t + k + 1); } }
+    let g = new T.BufferGeometry(); g.setAttribute('position', new T.Float32BufferAttribute(v, 3)); g.setAttribute('color', new T.Float32BufferAttribute(c, 3)); g.setIndex(idx); g = g.toNonIndexed(); g.computeVertexNormals(); api0.slabs = mesh(g, M.slab, bones); }
   const cyl = new T.CylinderGeometry(1, 1, 1, 14), box = new T.BoxGeometry(1, 1, 1);
   const line = (a, b, r, m, p) => { const d = b.clone().sub(a), x = new T.Mesh(cyl, m); x.position.copy(a).addScaledVector(d, .5); x.scale.set(r, d.length(), r); x.quaternion.setFromUnitVectors(V3(0, 1, 0), d.normalize()); x.castShadow = true; p.add(x); return x; };
-  for (const s of G.coreParts) { const sh = new T.Shape(s.poly.map(p => new T.Vector2(p[0], p[1]))); if (s.hole) sh.holes.push(new T.Path(s.hole.map(p => new T.Vector2(p[0], p[1])))); const g = new T.ExtrudeGeometry(sh, { depth: s.z1 - s.z0, bevelEnabled: false }); const m = mesh(g, M.core, bones); m.rotation.x = -Math.PI / 2; m.position.y = s.z0; }
-  for (const c of G.columns) for (const s of c.segs) line(V3(s.a[0], s.a[2], -s.a[1]), V3(s.b[0], s.b[2], -s.b[1]), s.r, M.steel, bones);
-  for (const b of G.braces) line(V3(b.a[0], b.a[2], -b.a[1]), V3(b.b[0], b.b[2], -b.b[1]), b.r, M.steel, bones);
+  for (const k of STRUCT.core) { const sh = new T.Shape(); sh.absarc(k.cx, k.cy, k.r, 0, 2 * Math.PI); const h = new T.Path(); h.absarc(k.cx, k.cy, k.r - k.t, 0, 2 * Math.PI, true); sh.holes.push(h); const m = mesh(new T.ExtrudeGeometry(sh, { depth: k.z1 - k.z0, bevelEnabled: false, curveSegments: 40 }), M.core, bones); m.rotation.x = -Math.PI / 2; m.position.y = k.z0; }
+  { const all = (l, m) => { const x = new T.InstancedMesh(new T.CylinderGeometry(1, 1, 1, 10), m, l.length), o = new T.Object3D(); l.forEach((e, i) => { const a = V3(e.a[0], e.a[2], -e.a[1]), d = V3(e.b[0], e.b[2], -e.b[1]).sub(a), n = d.length(); o.position.copy(a).addScaledVector(d, .5); o.scale.set(e.r, n, e.r); o.quaternion.setFromUnitVectors(V3(0, 1, 0), d.normalize()); o.updateMatrix(); x.setMatrixAt(i, o.matrix); }); x.castShadow = x.receiveShadow = true; bones.add(x); return x; };
+    all(STRUCT.columns.flatMap(c => c.segs), M.steel); api0.posts = all(STRUCT.posts.flatMap(c => c.segs), M.post); all(STRUCT.braces, M.brace); }
 
   // ---------- город: условные кварталы, река, снег ----------
   const patch = (m, body) => { m.onBeforeCompile = s => { s.uniforms.night = U.night; s.uniforms.winter = U.winter; s.uniforms.sunv = U.sun;
@@ -138,7 +149,7 @@ function makeScene(canvas, G, onFrame) {
   for (let i = -9; i <= 9; i++) for (let j = -9; j <= 9; j++) { if (!i && !j) continue; const x = i * PITCH, z = j * PITCH, D = Math.hypot(x, z); if (D > 1420 || Math.abs(z - river(x)) < 130) continue;
     if (rnd() < .13) { greens.push([x, z]); for (let k = 0; k < 26; k++) trees.push([x + (rnd() - .5) * 116, z + (rnd() - .5) * 116]); continue; }
     const tall = Math.max(0, 1 - D / 1300), south = j > 0 && Math.abs(i) < 3 && j < 3, n = 2 + (rnd() * 3 | 0);
-    for (let a = 0; a < n; a++) for (let b = 0; b < n; b++) { if (rnd() < .22) continue; const s = 118 / n, w = s * (.55 + rnd() * .27), d = s * (.55 + rnd() * .27), h = Math.min(south ? 38 : 98, 13 + Math.pow(rnd(), 2.6) * (28 + 120 * tall) + (n === 2 ? 16 * tall : 0)); const c = pal[rnd() * pal.length | 0].clone().multiplyScalar(.72 + rnd() * .3);
+    for (let a = 0; a < n; a++) for (let b = 0; b < n; b++) { if (rnd() < .22) continue; const s = 118 / n, w = s * (.55 + rnd() * .27), d = s * (.55 + rnd() * .27), h = Math.min(south ? 38 : 98, 13 + Math.pow(rnd(), 2.6) * (28 + 120 * tall) + (n === 2 ? 16 * tall : 0)); const c = pal[rnd() * pal.length | 0].clone().multiplyScalar(.42 + rnd() * .30);
       blocks.push([x - 59 + s * (a + .5), h / 2, z - 59 + s * (b + .5), w, h, d, 0, c]); if (h > 45 && rnd() < .7) blocks.push([x - 59 + s * (a + .5), h + 2.5, z - 59 + s * (b + .5), w * .5, 5, d * .5, 0, c]); } }
   inst(box, cityM, blocks, city);
   const gm = patch(std('#8b8576', { roughness: .95 }), [`vec2 g=abs(fract(wP.xz/${PITCH}.+.5)-.5)*${PITCH}.;float rd=${PITCH / 2}.-max(g.x,g.y);float D=length(wP.xz);
@@ -155,19 +166,19 @@ function makeScene(canvas, G, onFrame) {
   const plant = (list, pine, p) => { inst(cyl, M.bark, list.map(([x, z, s = 1, y = 0]) => [x, y + 1.6 * s, z, .16 * s, 3.2 * s, .16 * s]), p, false); if (pine) { inst(cone, M.pine, list.flatMap(([x, z, s = 1, y = 0], i) => [0, 1, 2].map(k => [x, y + (3 + k * 2.1) * s, z, (2.5 - k * .65) * s, 3.6 * s, (2.5 - k * .65) * s, i + k])), p); } else return inst(ball, M.leaf, list.map(([x, z, s = 1, y = 0], i) => [x, y + 4.8 * s, z, 2.2 * s, 2.7 * s, 2.2 * s, i]), p); };
   const cityTrees = trees.map((t, i) => [t[0], t[1], .9 + (i * 37 % 10) / 14]); plant(cityTrees.filter((_, i) => i % 2), true, city); const leafy = [plant(cityTrees.filter((_, i) => !(i % 2)), false, city)];
   const api = { T, M, U, G, scene, cam, ren, mesh, inst, line, plant, leafy, lin, rnd, box, cyl, cone, ball, bones, tower, city, facade, std, patch, V3, CP, SKY };
-  api.extra = new T.Group(); scene.add(api.extra); if (typeof buildExtras === 'function') buildExtras(api);
+  Object.assign(api, api0); api.extra = new T.Group(); scene.add(api.extra); buildExtras(api);
 
   // ---------- свет ----------
   const key = new T.DirectionalLight(0xffffff, 3), hemi = new T.HemisphereLight(0xffffff, 0x888888, 1), fill = new T.DirectionalLight(0xaecbff, .25);
-  key.castShadow = true; key.shadow.mapSize.set(coarse ? 2048 : 4096, coarse ? 2048 : 4096); key.shadow.bias = -.0006; key.shadow.normalBias = 1.2; const sc = key.shadow.camera; sc.left = sc.bottom = -760; sc.right = sc.top = 760; sc.near = 50; sc.far = 3400; scene.add(key, key.target, hemi, fill); fill.position.set(-1, .6, -1); scene.fog = new T.FogExp2(0xffffff, .000155);
+  key.castShadow = true; key.shadow.mapSize.set(coarse ? 2048 : 4096, coarse ? 2048 : 4096); key.shadow.bias = -.0006; key.shadow.normalBias = .6; const sc = key.shadow.camera; sc.left = sc.bottom = -760; sc.right = sc.top = 760; sc.near = 50; sc.far = 3400; scene.add(key, key.target, hemi, fill); fill.position.set(-1, .6, -1); scene.fog = new T.FogExp2(0xffffff, .000155);
   const mix = (a, b, t) => a + (b - a) * Math.min(1, Math.max(0, t));
-  api.light = (dec, hour) => { const L = G.lat * Math.PI / 180, H = (hour - 12) * Math.PI / 12, d = dec * Math.PI / 180;
+  api.light = (dec, hour) => { api.sunArg = [dec, hour]; const L = G.lat * Math.PI / 180, H = (hour - 12) * Math.PI / 12, d = dec * Math.PI / 180;
     const y = Math.sin(L) * Math.sin(d) + Math.cos(L) * Math.cos(d) * Math.cos(H), x = -Math.cos(d) * Math.sin(H), n = Math.cos(L) * Math.sin(d) - Math.sin(L) * Math.cos(d) * Math.cos(H);
     const s = V3(x, y, -n); U.sun.value.copy(s); const day = mix(0, 1, (y + .10) / .26), low = 1 - mix(0, 1, (y - .02) / .4); U.night.value = 1 - mix(0, 1, (y + .12) / .16);
-    const c = new T.Color(1, mix(.95, .56, low), mix(.86, .28, low)); key.color.copy(c); key.intensity = 3.6 * mix(0, 1, (y + .01) / .12); key.position.copy(s).multiplyScalar(1700); key.target.position.set(0, 60, -120 * (y < .5 ? 1 : .3));
-    hemi.color.setRGB(mix(.075, .62, day), mix(.085, .74, day), mix(.125, .95, day)); hemi.groundColor.setRGB(mix(.05, .42, day), mix(.04, .40, day), mix(.04, .38, day)); hemi.intensity = mix(.55, .95, day); fill.intensity = .25 * day;
+    const c = new T.Color(1, mix(.95, .56, low), mix(.86, .28, low)); key.color.copy(c); key.intensity = 3.3 * mix(0, 1, (y + .01) / .12); key.position.copy(s).multiplyScalar(1700); if (api.focus) key.target.position.set(...api.focus); else key.target.position.set(0, 60, -120 * (y < .5 ? 1 : .3)); key.position.add(key.target.position); key.target.updateMatrixWorld();
+    hemi.color.setRGB(mix(.075, .62, day), mix(.085, .74, day), mix(.125, .95, day)); hemi.groundColor.setRGB(mix(.05, .42, day), mix(.04, .40, day), mix(.04, .38, day)); hemi.intensity = mix(.55, .62, day) * (api.inside ? 2.1 : 1); fill.intensity = .25 * day;
     const tw = low * mix(0, 1, (y + .2) / .22); U.haze.value.setRGB(mix(mix(.035, .60, day), .72, tw * .55), mix(mix(.045, .71, day), .50, tw * .55), mix(mix(.085, .84, day), .46, tw * .55)); scene.fog.color.copy(U.haze.value);
-    ren.toneMappingExposure = mix(1.25, .82, day); if (api.onLight) api.onLight(U.night.value); ren.shadowMap.needsUpdate = true; api.draw(); return { alt: Math.asin(y) * 180 / Math.PI, az: (Math.atan2(x, n) * 180 / Math.PI + 360) % 360 }; };
+    ren.toneMappingExposure = mix(1.25, .74, day); if (api.onLight) api.onLight(U.night.value); ren.shadowMap.needsUpdate = true; api.draw(); return { alt: Math.asin(y) * 180 / Math.PI, az: (Math.atan2(x, n) * 180 / Math.PI + 360) % 360 }; };
   api.season = w => { U.winter.value = w; M.leaf.color.copy(lin(w ? '#8b8378' : '#54733a')); M.water.color.copy(lin(w ? '#c3d3de' : '#4b8096')); M.water.roughness = w ? .55 : .1; for (const l of leafy) l.visible = true; if (api.onSeason) api.onSeason(w); ren.shadowMap.needsUpdate = true; api.draw(); };
 
   // ---------- камера: свои жесты, чтобы страница прокручивалась на телефоне ----------
@@ -178,7 +189,7 @@ function makeScene(canvas, G, onFrame) {
   const still = matchMedia('(prefers-reduced-motion:reduce)').matches;
   api.go = (v, now) => { for (const k of ['p', 'd', 'fov']) if (v[k] !== undefined) goal[k] = v[k]; if (v.a !== undefined) { const t = 2 * Math.PI; goal.a = S.a + ((v.a - S.a + Math.PI) % t + t) % t - Math.PI; } if (v.t) goal.t.set(...v.t); if (now || still) { Object.assign(S, { a: goal.a, p: goal.p, d: goal.d, fov: goal.fov }); S.t.copy(goal.t); } api.draw(); };
   api.spin = v => { spin = still ? 0 : v; api.draw(); };
-  api.zoom = k => { goal.d = Math.min(2600, Math.max(api.inside ? 3 : 45, goal.d * k)); api.draw(); };
+  api.zoom = k => { if (api.inside) goal.fov = Math.min(85, Math.max(28, goal.fov * k)); else goal.d = Math.min(2600, Math.max(45, goal.d * k)); api.draw(); };
   const pts = new Map(); let pinch = 0;
   canvas.addEventListener('pointerdown', e => { pts.set(e.pointerId, [e.clientX, e.clientY]); if (e.pointerType === 'mouse') canvas.setPointerCapture(e.pointerId); api.spin(0); if (api.onTouch) api.onTouch(); });
   canvas.addEventListener('pointermove', e => { const o = pts.get(e.pointerId); if (!o) return; const dx = e.clientX - o[0], dy = e.clientY - o[1]; pts.set(e.pointerId, [e.clientX, e.clientY]); if (pts.size > 1) { const [a, b] = [...pts.values()], q = Math.hypot(a[0] - b[0], a[1] - b[1]); if (pinch) api.zoom(pinch / q); pinch = q; return; } const k = api.inside ? .0025 : .005; goal.a -= dx * k * (api.inside ? -1 : 1); goal.p = Math.min(1.45, Math.max(api.inside ? -.9 : -.12, goal.p + dy * k * (api.inside ? -1 : 1))); api.draw(); });
@@ -192,6 +203,9 @@ function makeScene(canvas, G, onFrame) {
   api.layers = (f, b) => { tower.visible = f; bones.visible = b; facade.castShadow = f; ren.shadowMap.needsUpdate = true; api.draw(); };
   api.build = z => { cut.constant = z; ren.shadowMap.needsUpdate = true; api.draw(); };
   api.slice = on => { side.normal.set(0, 0, -1); side.constant = on ? .01 : 1e4; api.draw(); };
+  api.setInside = (on, c) => { api.inside = !!on; U.inside.value = on ? 1 : 0; const w = on ? 55 : 760; sc.left = sc.bottom = -w; sc.right = sc.top = w; sc.updateProjectionMatrix(); api.focus = on ? c : null; facade.castShadow = !on && api.tower.visible; if (on) { tower.visible = bones.visible = true; } M.steel.color.copy(lin(on ? '#cfc8bb' : '#3f6f96')); M.core.color.copy(lin(on ? '#d9cdb8' : '#8d9298')); M.brace.color.copy(lin(on ? '#dfe3e5' : '#c4582c')); if (api.sunArg) api.light(...api.sunArg); };
+  // встать в точку и смотреть: угол места, радиус, высота глаз, куда (градусы от востока), наклон
+  api.stand = (deg, r, y, head, pitch = 0, fov = 68, now) => { const D = G.D, h = head * D, d = .5, cp = Math.cos(pitch), x = r * Math.cos(deg * D), z = -r * Math.sin(deg * D); api.setInside(1, [x, y, z]); api.go({ a: Math.atan2(-Math.cos(h), Math.sin(h)), p: -pitch, d, fov, t: [x + cp * Math.cos(h) * d, y + Math.sin(pitch) * d, z - cp * Math.sin(h) * d] }, now); };
   api.uses = on => { U.mode.value = on ? 1 : 0; api.draw(); };
   bones.visible = false; api.size(); return api;
 }

@@ -1,0 +1,13 @@
+#!/bin/bash
+# Всё с нуля: экспорт формы, небо для Ташкента (41,3° с. ш., равноденствие), кадры. Нужны node + three@0.128 и python с bpy, numpy, scipy, scikit-image, numba, OpenImageIO, pillow.
+cd "$(dirname "$0")"; export RENDER_WORK=${RENDER_WORK:-/tmp/claude-0/s/084188723586/scratchpad/render} PYTHONWARNINGS=ignore NODE_PATH=${THREE_PATH:-/tmp/claude-0/s/084188723586/scratchpad/three/node_modules}; PY=${PY:-/tmp/claude-0/s/084188723586/scratchpad/bl/bin/python}
+if [ "$1" = prep ]; then mkdir -p $RENDER_WORK/{sky,exr,d,cache}; node export.js $RENDER_WORK/tower.json
+  # имя, высота солнца, угол от востока против часовой, облачность, зерно, перистые
+  $PY sky.py $RENDER_WORK/sky sunset 4.2 -175.7 .22 23 .35; $PY sky.py $RENDER_WORK/sky morning8 26.9 -27.2 .26 5 .35; $PY sky.py $RENDER_WORK/sky morning 38.3 -44.9 .30 5 .4; $PY sky.py $RENDER_WORK/sky noon 48.3 -90 .24 8 .5; $PY sky.py $RENDER_WORK/sky evening 10.9 -169.7 .28 31 .4; fi
+# ./run.sh final 1 2 3 : чистовые кадры по очереди; ./run.sh dev 1 : только проявка
+declare -A W=([1]=2000 [2]=1920 [3]=1920 [4]=2000 [5]=1920 [6]=1920) N=([1]=1-vsya-bashnya-zakat [2]=2-ulica-glavnyi-vhod-utro [3]=3-borozda-vblizi [4]=4-utrennii-zal [5]=5-poludennyi-sad-144m [6]=6-amfiteatr-zakat)
+declare -A P=([1]="ev=-2.8 contrast=1.36 sat=1.12 wb=.94,1,1.12" [2]="ev=-3.85 contrast=1.32 sat=1.10" [3]="ev=-3.4 contrast=1.34 sat=1.05" [4]="ev=-3.25 contrast=1.26 sat=1.08" [5]="ev=-2.95 contrast=1.24 sat=1.08" [6]="ev=-3.0 contrast=1.32 sat=1.0 wb=.90,1,1.18")
+m=$1; shift || true
+if [ "$m" = final ] || [ "$m" = dev ]; then for i in "$@"; do
+  if [ $m = final ]; then $PY shots.py $i ${W[$i]} ${SPP:-220} final 2>&1 | grep "КАДР\|город:\|rror" | grep -v CUEW; cp $RENDER_WORK/exr/$i.exr $RENDER_WORK/exr/f$i.exr; cp $RENDER_WORK/exr/$i.json $RENDER_WORK/exr/f$i.json; fi
+  $PY post.py $RENDER_WORK/exr/f$i.exr out/${N[$i]}.jpg ${P[$i]}; done; fi

@@ -60,10 +60,11 @@ fn kunBuild = (
   local tg = targetObject name:"KUN_SunTarget" pos:([0, 0, 150] * M)
   local s = CoronaSun name:"KUN_Sun" pos:(([0, 0, 150] + dv * 1800) * M); kunSetp s #targeted true; try (s.target = tg) catch (); s.dir = dv
   local sk = CoronaSky(); kunSetp sk #cloudsEnable true; kunSetp sk #cloudsAmount 0.42; environmentMap = sk; useEnvironmentMap = true
-  local cam = targetCamera name:"KUN_Cam1" pos:([-560, -760, 60] * M) target:(targetObject name:"KUN_Cam1T" pos:([0, 0, 222] * M)) fov:29
+  local cam = targetCamera name:"KUN_Cam1" pos:([-560, -760, 60] * M) target:(targetObject name:"KUN_Cam1T" pos:([0, 0, 222] * M)) fov:22
   local ca2 = targetCamera name:"KUN_Cam2" pos:([-150, -150, 1.7] * M) target:(targetObject name:"KUN_Cam2T" pos:([0, 0, 95] * M)) fov:62
-  renderers.current = Corona(); kunSetp renderers.current #progressive_passLimit (if kunBatch then 25 else 80)
+  renderers.current = Corona(); kunSetp renderers.current #progressive_passLimit (if kunBatch then 12 else 40); kunSetp renderers.current #shading_maxRayDepth 12; kunSetp renderers.current #shading_giToAaRatio 8; kunSetp renderers.current #autoAdjust_on true
   renderWidth = 1000; renderHeight = 1500
   if not kunBatch do (viewport.setCamera cam; completeRedraw())
   kunSay ("objects " + (n as string)))
 if objects.count > 0 then messageBox "KUN: open an empty scene first. Nothing was changed." else (undo off (kunBuild()); saveMaxFile (kunDir + (if kunBatch then "kun_test.max" else "kun_tower.max")) quiet:true)
+if not kunBatch and (getNodeByName "KUN_Cam1") != undefined do render camera:(getNodeByName "KUN_Cam1") outputwidth:800 outputheight:1200 vfb:on outputfile:(kunDir + "kun_corona_1.png")

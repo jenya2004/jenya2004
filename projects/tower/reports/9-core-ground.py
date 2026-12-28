@@ -18,7 +18,7 @@ def lifts(fl):
             t = sd + str(i); y = cell(i); low = t in ('W3', 'E6', 'E7'); out = t in ('W3', 'E6', 'E7')
             if fl < 0 and not low: o.append(dict(id=t, name=NAME[t] + ': приямок', kind='pit', z0=PIT[t], poly=B(k * 1.6, y, k * 4.4, y + DY), doors=[])); continue
             o.append(dict(id=t, name=NAME[t], kind='fire' if t in ('W3', 'E6', 'E4') else 'freight' if t == 'E7' else 'lift', z0=PIT[t], poly=B(k * 1.6, y, k * 4.4, y + DY), doors=[door(t, k * (4.4 if out else 1.6), y + DY / 2, 1.1, 'холл')]))
-    o.append(dict(id='Г1', name='Грузовой лифт Г1', kind='freight', z0=-8.6, poly=B(-6.9, 3.55, -4.4, 6.05), doors=[door('Г1', -6.9, 4.8, 1.5, 'тамбур Г1')] if fl < 0 else []))
+    o.append(dict(id='Г1', name='Грузовой лифт Г1', kind='freight', z0=-8.8, poly=B(-6.9, 3.55, -4.4, 6.05), doors=[door('Г1', -6.9, 4.8, 1.5, 'тамбур Г1')] if fl < 0 else []))
     o.append(dict(id='Г2', name='Грузовой лифт Г2', kind='freight', z0=-8.6, poly=B(4.4, -6.05, 6.9, -3.55), doors=[door('Г2', 6.9, -4.8, 1.5, 'тамбур Г2')] if fl < 0 else []))
     for g, pit, S in (('ОН', -3.4, (42.5, 60, 102.5, 120)), ('ОВ', -3.4, (222.5, 240, 282.5, 300))):
         for n, a in enumerate(S): o.append(dict(id=f'{g}{n + 1}', name=('Офисы 9–18' if g == 'ОН' else 'Офисы 20–28') + ', две палубы' + (': приямок' if fl < 0 else ''), kind='pit' if fl < 0 else 'lift', z0=pit, poly=A(a, a + 17.5), doors=[] if fl < 0 else [ring(f'{g}{n + 1}', a + 8.75, 1.2, 'зал, уровни 0 и +4,2', False)]))

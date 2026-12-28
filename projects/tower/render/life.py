@@ -77,7 +77,7 @@ def tree(h=9., crown=4.5, seed=0, trunk=.30, leaf=.075, nleaf=26000, kind='linde
 LM = {}
 def leafmats(kind):
     if kind not in LM:
-        c = {'platan': ((.075, .115, .022), (.165, .19, .04)), 'linden': ((.050, .095, .016), (.115, .15, .026)), 'birch': ((.12, .16, .03), (.30, .26, .04)), 'olive': ((.15, .17, .105), (.31, .33, .24)), 'ficus': ((.025, .065, .014), (.065, .13, .025))}[kind]; LM[kind] = [m_plain('bark' + kind, {'birch': (.45, .43, .39), 'platan': (.30, .28, .21)}.get(kind, (.13, .10, .075)), .9, var=.35, scale=9, bump=.02), m_leaf('leaf' + kind, *c, rough=.30 if kind == 'ficus' else .45)]
+        c = {'platan': ((.075, .115, .022), (.165, .19, .04)), 'linden': ((.050, .095, .016), (.115, .15, .026)), 'birch': ((.12, .16, .03), (.30, .26, .04)), 'olive': ((.15, .17, .105), (.31, .33, .24)), 'ficus': ((.050, .085, .026), (.115, .170, .048))}[kind]; LM[kind] = [m_plain('bark' + kind, {'birch': (.45, .43, .39), 'platan': (.30, .28, .21)}.get(kind, (.13, .10, .075)), .9, var=.35, scale=9, bump=.02), m_leaf('leaf' + kind, *c, rough=.30 if kind == 'ficus' else .45)]
     return LM[kind]
 def shrub(seed=0, r=.5, h=.6, leaf=.05, n=5000, kind='ficus'):
     g = rng(seed); a = g.random(n) * 6.283; q = np.sqrt(g.random(n)) * r; z = g.random(n) ** .7 * h * np.sqrt(np.maximum(0, 1 - (q / r) ** 2) + .05); c = np.stack([q * np.cos(a), q * np.sin(a), z], 1); d = g.normal(0, .6, (n, 3)) + c / r * [1, 1, .5]; d[:, 2] += .5; d /= np.linalg.norm(d, axis=1)[:, None]; nn = g.normal(0, .5, (n, 3)); nn[:, 2] += 1; s = np.cross(d, nn); s /= np.linalg.norm(s, axis=1)[:, None]; k = leaf * g.uniform(.6, 1.3, (n, 1)); rn = g.random(n)

@@ -6,7 +6,7 @@ fn kcProps o pat = (for p in (getPropNames o) where matchPattern (p as string) p
 fn kcTry = (try (
   kcBuild 6 600 400
   local cm = getNodeByName "KC_Cam", r = renderers.current, k = 0; r.autoAdjust_on = false
-  for t in #(#(-0.107, 20.0), #(-10.713, 6.0)) do (k += 1; cm.verticalShift = t[1]; r.bg_texmapDirect.output.output_amount = t[2]
-    render camera:cm outputwidth:600 outputheight:400 vfb:off outputfile:(kcRunDir + "probe_" + k as string + ".png") quiet:true; kcLog ("probe " + t as string)))
+  for t in #(#(200.0, 1.0), #(400.0, 2.0), #(400.0, 6.0), #(800.0, 6.0), #(800.0, 14.0), #(1600.0, 14.0)) do (k += 1; r.colorMap_shutterSpeed = t[1]; r.bg_texmapDirect.output.output_amount = t[2]
+    render camera:cm outputwidth:450 outputheight:300 vfb:off outputfile:(kcRunDir + "probe_" + k as string + ".png") quiet:true; kcLog ("probe " + t as string)))
   catch (kcLog ("ERROR " + getCurrentException())))
 kcTry()

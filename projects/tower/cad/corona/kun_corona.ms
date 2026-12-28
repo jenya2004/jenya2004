@@ -48,7 +48,7 @@ fn kcBuild passes w h = (
   if doesFileExist (kcDir + "plate.jpg") do (local pl = CoronaBitmap filename:(kcDir + "plate.jpg"); try (pl.enviroMapping = 3) catch (kcLog "no screen map"); local om = output(); om.map1 = pl; om.output.output_amount = kcPlateGain; kcSet r #bg_overrideDirect true; kcSet r #bg_texmapUseDirect true; kcSet r #bg_texmapDirect om)
   -- камера без завала вертикалей: направление горизонтально, сдвиг кадра вниз
   local d = normalize [-8.541 - 12.891, -19.184 + 60.645, 0], cm = CoronaCam name:"KC_Cam" pos:(c * M1)
-  local z = -d, y = [0, 0, 1], x = normalize (cross y z); kcSet cm #targeted false; cm.transform = matrix3 x y z (c * M1); kcLog ("camera looks " + (cm.dir as string) + (cm.pos as string)); kcSet cm #sensorWidth 36.0; kcSet cm #focalLength 45.0; kcSet cm #verticalShift kcShift; kcSet cm #clippingOn false
+  local z = -d, y = [0, 0, 1], x = normalize (cross y z); kcSet cm #targeted false; cm.transform = matrix3 x y z (c * M1); kcLog ("camera looks " + (cm.dir as string) + (cm.pos as string)); kcSet cm #sensorWidth 36.0; kcSet cm #focalLength 45.0; kcSet cm #verticalShift kcShift
   renderWidth = w; renderHeight = h; viewport.setLayout #layout_1; viewport.setCamera cm; completeRedraw()
   kcSet r #progressive_passLimit passes; kcSet r #autoAdjust_on true; kcSet r #autoAdjust_expStrength 1.0; kcSet r #denoise_filterType 2
   rendTimeType = 1; kcLog "ready")

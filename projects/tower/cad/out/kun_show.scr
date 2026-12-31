@@ -14634,4 +14634,4 @@ _.-TEXT _non 595000,34000,0 1500 0 KUN  Floor 95  +379.2 m
 _.DELAY 1200
 _.-VIEW _SWISO
 _.ZOOM _E
-_.SAVEAS 2018 "C:/Users/kinle/Desktop/claude code/kun/kun_tower_v2.dwg"
+_.SAVEAS 2018 "kun_tower_v2.dwg"
